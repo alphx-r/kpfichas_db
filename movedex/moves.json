@@ -470,8 +470,10 @@
     "power": null,
     "accuracy": null,
     "contest_style": "beautify",
-    "approved": false,
-    "updated_at": "2026-11-22T14:12:34.222Z"
+    "approved": true,
+    "updated_at": "2026-11-28T20:10:25.526Z",
+    "is_tm": false,
+    "tm_number": null
   },
   {
     "name": "aromatherapy",
@@ -6454,20 +6456,6 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:25:42.162+00:00"
-  },
-  {
-    "name": "luminescent-rush",
-    "descricao": "O usuário avança em um movimento coberto de luz e, quando o faz, sua velocidade aumenta (+1 estágio) antes de colidir com o alvo. Se a Speed do usuário estiver em +6, o ataque ignora evasões.",
-    "type": "light",
-    "type2": null,
-    "damage_class": "physical",
-    "power": 60,
-    "accuracy": 100,
-    "contest_style": "cool",
-    "approved": true,
-    "updated_at": "2026-11-28T20:09:17.306Z",
-    "is_tm": true,
-    "tm_number": 236
   },
   {
     "name": "lunar-blessing",

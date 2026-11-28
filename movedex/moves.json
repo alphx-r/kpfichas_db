@@ -512,10 +512,8 @@
     "power": null,
     "accuracy": null,
     "contest_style": "cute",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:08.574Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T13:58:54.266Z"
   },
   {
     "name": "assist",
@@ -1856,10 +1854,8 @@
     "power": 80,
     "accuracy": 100,
     "contest_style": "beautify",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:10.753Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-18T23:20:13.095Z"
   },
   {
     "name": "clear-smog",
@@ -1884,10 +1880,8 @@
     "power": null,
     "accuracy": null,
     "contest_style": "cool",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:12.481Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T13:57:14.474Z"
   },
   {
     "name": "close-combat",
@@ -1912,10 +1906,8 @@
     "power": 25,
     "accuracy": 100,
     "contest_style": "cool",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:14.518Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:02:48.566Z"
   },
   {
     "name": "coaching",
@@ -3424,10 +3416,8 @@
     "power": 130,
     "accuracy": 90,
     "contest_style": "beautify",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:17.006Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:09:12.146Z"
   },
   {
     "name": "essence-siphon",
@@ -3438,10 +3428,8 @@
     "power": 75,
     "accuracy": null,
     "contest_style": "clever",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:19.198Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:06:29.422Z"
   },
   {
     "name": "eternabeam",
@@ -4026,10 +4014,8 @@
     "power": 70,
     "accuracy": 100,
     "contest_style": "cute",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:20.951Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:07:27.454Z"
   },
   {
     "name": "fleur-cannon",
@@ -4894,10 +4880,8 @@
     "power": null,
     "accuracy": 90,
     "contest_style": "cute",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:22.869Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T15:08:43.758Z"
   },
   {
     "name": "gunk-shot",
@@ -5272,10 +5256,8 @@
     "power": null,
     "accuracy": 201,
     "contest_style": "cool",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:25.429Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-28T15:32:22.338Z"
   },
   {
     "name": "high-horsepower",
@@ -5762,10 +5744,8 @@
     "power": null,
     "accuracy": null,
     "contest_style": "clever",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:27.776Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:10:50.973Z"
   },
   {
     "name": "incinerate",
@@ -6182,10 +6162,8 @@
     "power": null,
     "accuracy": 70,
     "contest_style": "beautify",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:29.882Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:10:00.103Z"
   },
   {
     "name": "leaf-blade",
@@ -6210,10 +6188,8 @@
     "power": 90,
     "accuracy": 100,
     "contest_style": "tough",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:32.349Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-18T22:35:47.823Z"
   },
   {
     "name": "leaf-storm",
@@ -7624,10 +7600,8 @@
     "power": 120,
     "accuracy": 100,
     "contest_style": "tough",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:36.335Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:04:20.417Z"
   },
   {
     "name": "mystical-fire",
@@ -8632,10 +8606,8 @@
     "power": 85,
     "accuracy": 100,
     "contest_style": "tough",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:41.318Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-20T23:29:17.116Z"
   },
   {
     "name": "prismatic-laser",
@@ -9248,10 +9220,8 @@
     "power": null,
     "accuracy": 100,
     "contest_style": "cool",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:44.271Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:13:32.114Z"
   },
   {
     "name": "rest",
@@ -9808,10 +9778,8 @@
     "power": null,
     "accuracy": null,
     "contest_style": "tough",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:46.567Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:11:36.538Z"
   },
   {
     "name": "scorching-sands",
@@ -10844,10 +10812,8 @@
     "power": 60,
     "accuracy": 90,
     "contest_style": "tough",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:49.530Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:00:07.607Z"
   },
   {
     "name": "smog",
@@ -10984,10 +10950,8 @@
     "power": 50,
     "accuracy": null,
     "contest_style": "clever",
-    "approved": true,
-    "updated_at": "2026-11-28T20:13:51.774Z",
-    "is_tm": false,
-    "tm_number": null
+    "approved": false,
+    "updated_at": "2026-11-22T14:08:17.438Z"
   },
   {
     "name": "soft-boiled",
@@ -11996,6 +11960,18 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:20:41.635+00:00"
+  },
+  {
+    "name": "sweet-sho",
+    "descricao": "20% de chance de fazer o alvo recuar (flinch). O aroma acumulado no corpo é condensado em flechas adocicadas e disparado contra o alvo. O impacto repentino do cheiro pode fazê-lo hesitar.",
+    "type": "scent",
+    "type2": null,
+    "damage_class": "special",
+    "power": 80,
+    "accuracy": 100,
+    "contest_style": "cute",
+    "approved": false,
+    "updated_at": "2026-11-22T13:58:06.230Z"
   },
   {
     "name": "sweet-shot",
@@ -13168,8 +13144,10 @@
     "power": 40,
     "accuracy": 100,
     "contest_style": "cool",
-    "approved": false,
-    "updated_at": "2026-11-22T14:02:12.467Z"
+    "approved": true,
+    "updated_at": "2026-11-28T20:14:25.057Z",
+    "is_tm": false,
+    "tm_number": null
   },
   {
     "name": "wake-up-slap",
@@ -13572,8 +13550,10 @@
     "power": 80,
     "accuracy": 100,
     "contest_style": "tough",
-    "approved": false,
-    "updated_at": "2026-11-19T00:29:18.390Z"
+    "approved": true,
+    "updated_at": "2026-11-28T20:14:28.366Z",
+    "is_tm": false,
+    "tm_number": null
   },
   {
     "name": "x-scissor",

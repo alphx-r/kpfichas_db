@@ -5252,10 +5252,10 @@
     "type2": null,
     "damage_class": "status",
     "power": null,
-    "accuracy": 101,
+    "accuracy": 201,
     "contest_style": "cool",
     "approved": false,
-    "updated_at": "2026-11-28T17:01:26.429Z"
+    "updated_at": "2026-11-28T15:32:22.338Z"
   },
   {
     "name": "high-horsepower",

@@ -1048,6 +1048,18 @@
     "updated_at": "2026-07-04T02:25:42.521+00:00"
   },
   {
+    "name": "blinding-faith",
+    "descricao": "O usuário passa a confiar completamente na sua luz interior, fechando os olhos para o inimigo. Aumenta a Evasion e a Sp. Def do usuário em 1 estágio, mas reduz a própria Accuracy em 1 estágio.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "clever",
+    "approved": false,
+    "updated_at": "2026-11-28T19:55:26.529Z"
+  },
+  {
     "name": "blizzard",
     "descricao": "Has a chance to freeze the target.",
     "type": "ice",
@@ -1664,6 +1676,32 @@
     "updated_at": "2026-07-04T02:25:31.226+00:00"
   },
   {
+    "name": "celestial-flare",
+    "descricao": "O usuário canaliza energia solar pura em uma chama etérea e brilhante. Sob Sunny, tem 30% de chance de causar queimadura. Sob Sunset, tem 30% de chance de reduzir a Accuracy do alvo em 1 estágio.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "special",
+    "power": 70,
+    "accuracy": 90,
+    "contest_style": "beautify",
+    "approved": true,
+    "updated_at": "2026-11-28T20:08:29.222Z",
+    "is_tm": true,
+    "tm_number": 237
+  },
+  {
+    "name": "celestial-shift",
+    "descricao": "Como uma bênção bem-intencionada, uma onda de luz é liberada pelo campo e altera a tipagem dos dois Pokémon em campo (usuário e alvo) para Light unicamente, deixando dormentes os tipos anteriores.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "clever",
+    "approved": false,
+    "updated_at": "2026-11-28T19:52:27.160Z"
+  },
+  {
     "name": "charge",
     "descricao": "Raises the user’s Special Defense by one stage.  User’s Electric moves have doubled power next turn.",
     "type": "electric",
@@ -2162,6 +2200,18 @@
     "updated_at": "2026-07-04T02:25:31.904+00:00"
   },
   {
+    "name": "corona-bind",
+    "descricao": "Cria um anel de luz sólida para prender diretamente o oponente, dificultando seus movimentos. O anel causa dano (1/16 do HP máximo) durante 3 turnos antes de se dissipar.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "special",
+    "power": 25,
+    "accuracy": 100,
+    "contest_style": "clever",
+    "approved": false,
+    "updated_at": "2026-11-28T19:51:44.921Z"
+  },
+  {
     "name": "corrosive-gas",
     "descricao": "Inflicts regular damage with no additional effect.",
     "type": "poison",
@@ -2428,6 +2478,30 @@
     "updated_at": "2026-07-04T02:25:33.621+00:00"
   },
   {
+    "name": "dawn's-oath",
+    "descricao": "Um juramento de luz é feito pelo usuário, aumentando sua força (+1 Attack e +1 Sp. Atk). Sob o efeito de Sunset ativado pelo usuário, o golpe cura 50% do HP máximo em vez de aumentar o poder.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "tough",
+    "approved": false,
+    "updated_at": "2026-11-28T19:49:23.153Z"
+  },
+  {
+    "name": "dazzle-veil",
+    "descricao": "Uma onda de energia em cores de arco-íris refrata a imagem do Pokémon temporariamente, dificultando a visão sobre ele e criando uma cobertura luminosa e distorcida que engana os oponentes. +1 estágio de Evasion para os aliados em campo.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "beautify",
+    "approved": false,
+    "updated_at": "2026-11-28T19:50:26.197Z"
+  },
+  {
     "name": "dazzling-gleam",
     "descricao": "Inflicts regular damage with no additional effect.",
     "type": "fairy",
@@ -2650,6 +2724,18 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:20:43.602+00:00"
+  },
+  {
+    "name": "divinity-mark",
+    "descricao": "Libera uma saraivada de agulhas de luz que marcam o oponente e o deixam mais sensível a golpes do tipo Light. O próximo dano recebido por um ataque Light é aumentado em 10%.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "physical",
+    "power": 50,
+    "accuracy": 95,
+    "contest_style": "clever",
+    "approved": false,
+    "updated_at": "2026-11-28T19:58:43.137Z"
   },
   {
     "name": "dizzy-punch",
@@ -3528,6 +3614,18 @@
     "is_tm": true,
     "tm_number": 25,
     "updated_at": "2026-10-12T04:55:16.944+00:00"
+  },
+  {
+    "name": "fade-out",
+    "descricao": "Reduz grandemente a presença do Pokémon no campo de batalha, apagando completamente a sua luz. Recebe +2 estágios de Evasion e +2 de Speed, mas o Pokémon perde a própria tipagem. O usuário precisa ser Light inicialmente.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "cute",
+    "approved": false,
+    "updated_at": "2026-11-28T19:54:33.881Z"
   },
   {
     "name": "fairy-lock",
@@ -4676,6 +4774,18 @@
     "updated_at": "2026-07-04T02:25:37.135+00:00"
   },
   {
+    "name": "glorious-veil",
+    "descricao": "O usuário libera uma onda de luz dourada a partir de si, removendo efeitos \"malignos\" sobre si mesmo e sobre seus aliados. A onda mantém um efeito residual que inibe por 1 turno novos efeitos negativos.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "beautify",
+    "approved": false,
+    "updated_at": "2026-11-28T19:47:23.789Z"
+  },
+  {
     "name": "grass-knot",
     "descricao": "Inflicts more damage to heavier targets, with a maximum of 120 power.",
     "type": "grass",
@@ -4858,6 +4968,18 @@
     "updated_at": "2026-07-04T02:25:34.065+00:00"
   },
   {
+    "name": "guiding-beam",
+    "descricao": "Esferas de luz brilhantes envolvem o adversário, impedindo que ele use técnicas para se esconder e permitindo que o próximo ataque o atinja. O próximo golpe de um aliado (ou do próprio usuário, no turno seguinte) contra o alvo nunca erra e ignora a Evasion do alvo.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "clever",
+    "approved": false,
+    "updated_at": "2026-11-28T19:55:44.123Z"
+  },
+  {
     "name": "guillotine",
     "descricao": "Causes a one-hit KO.",
     "type": "normal",
@@ -4870,6 +4992,18 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:20:35.6+00:00"
+  },
+  {
+    "name": "guiltflare",
+    "descricao": "Uma rajada de luz julgadora é emitida e se expande enquanto um som de lamento pode ser ouvido. Enfraquece mentalmente o alvo, reduzindo suas defesas (−1 estágio de Sp. Def e Def). O uso prolongado pode gerar depressão temporária.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "clever",
+    "approved": false,
+    "updated_at": "2026-11-28T19:52:58.257Z"
   },
   {
     "name": "gum-trap",
@@ -6318,6 +6452,18 @@
     "updated_at": "2026-07-04T02:25:39.355+00:00"
   },
   {
+    "name": "light-beam",
+    "descricao": "Converge uma grande quantidade de energia luminosa e a dispara em forma de feixe de alto poder destrutivo. Em Sunset, o poder do golpe é ampliado: ele cobre uma área maior, sem redução de dano.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "special",
+    "power": 85,
+    "accuracy": 100,
+    "contest_style": "beautify",
+    "approved": false,
+    "updated_at": "2026-11-28T20:00:15.977Z"
+  },
+  {
     "name": "light-of-ruin",
     "descricao": "User receives 1/2 the damage inflicted in recoil.",
     "type": "fairy",
@@ -6358,6 +6504,18 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:25:37.212+00:00"
+  },
+  {
+    "name": "lightborn-oath",
+    "descricao": "O usuário usa toda a sua energia para gerar uma proteção para o time contra um dano fatal, evitando que os companheiros sejam derrotados naquele movimento. Em troca, o usuário consome todo o HP restante.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "beautify",
+    "approved": false,
+    "updated_at": "2026-11-28T19:49:47.896Z"
   },
   {
     "name": "liquidation",
@@ -6444,6 +6602,18 @@
     "updated_at": "2026-07-04T02:20:47.807+00:00"
   },
   {
+    "name": "lumen-shield",
+    "descricao": "Convoca um escudo luminescente que circunda o conjurador, lembrando uma tela de vidro. O escudo acompanha seu portador durante os próximos 3 turnos e reduz em 30% o dano especial causado a ele.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "beautify",
+    "approved": false,
+    "updated_at": "2026-11-28T19:48:56.093Z"
+  },
+  {
     "name": "lumina-crash",
     "descricao": "",
     "type": "psychic",
@@ -6456,6 +6626,18 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:25:42.162+00:00"
+  },
+  {
+    "name": "luminescent-rush",
+    "descricao": "O usuário avança em um movimento coberto de luz e, quando o faz, sua velocidade aumenta (+1 estágio) antes de colidir com o alvo. Se a Speed do usuário estiver em +6, o ataque ignora evasões.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "contest_style": "cool",
+    "approved": false,
+    "updated_at": "2026-11-28T19:57:12.341Z"
   },
   {
     "name": "lunar-blessing",
@@ -7340,6 +7522,18 @@
     "updated_at": "2026-07-04T02:20:42.204+00:00"
   },
   {
+    "name": "mirror-dawn",
+    "descricao": "O usuário cria um espelho que transmite luz na direção do adversário, impedindo que ele conclua sua movimentação direta. O primeiro golpe físico que o adversário usar contra o usuário neste turno falha. Falha se usado em turnos seguidos [Prioridade +4].",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "beautify",
+    "approved": false,
+    "updated_at": "2026-11-28T19:48:35.092Z"
+  },
+  {
     "name": "mirror-move",
     "descricao": "Uses the target’s last used move.",
     "type": "flying",
@@ -7997,17 +8191,17 @@
   },
   {
     "name": "overexpose",
-    "descricao": "O usuário expande energia luminosa de maneira súbita e transferindo para o adversário. Até o fim da batalha ou troca, o Pokémon oposto torna-se Light Type e não pode utilizar golpes que aumentam sua Evasion ou diminuem a Accuracy do oponente, tornando-se um alvo fácil.",
+    "descricao": "Emite uma explosão de luz a partir de si. Depois disso, o alvo passa a brilhar intensamente e se torna o centro das atenções: reduz a Evasion do alvo em 1 estágio, e todos os ataques devem ser direcionados a esse Pokémon.",
     "type": "light",
-    "type2": "",
-    "damage_class": "status",
-    "power": null,
+    "type2": null,
+    "damage_class": "special",
+    "power": 40,
     "accuracy": 100,
-    "approved": true,
+    "approved": false,
     "contest_style": "beautify",
     "is_tm": false,
     "tm_number": null,
-    "updated_at": "2026-07-22T22:12:40.177+00:00"
+    "updated_at": "2026-11-28T19:54:54.538Z"
   },
   {
     "name": "overheat",
@@ -8178,6 +8372,18 @@
     "updated_at": "2026-10-12T04:55:16.944+00:00"
   },
   {
+    "name": "photon-duplicate",
+    "descricao": "Cria uma cópia de luz viva do usuário, gastando 1/4 do HP máximo dele. No turno seguinte a cópia fica no campo e causa 50% do dano do usuário original, replicando o ataque do turno seguinte.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "clever",
+    "approved": false,
+    "updated_at": "2026-11-28T19:54:14.021Z"
+  },
+  {
     "name": "photon-geyser",
     "descricao": "Inflicts regular damage with no additional effect.",
     "type": "psychic",
@@ -8190,6 +8396,18 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:25:36.862+00:00"
+  },
+  {
+    "name": "photon-silence",
+    "descricao": "Gera um ambiente de abafamento, repleto de energia, que dificulta a propagação de sons. Reduz em 50% o poder de golpes Psychic e de golpes de som.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "beautify",
+    "approved": false,
+    "updated_at": "2026-11-28T19:50:44.928Z"
   },
   {
     "name": "pika-papow",
@@ -8890,6 +9108,18 @@
     "updated_at": "2026-07-04T02:20:47.467+00:00"
   },
   {
+    "name": "pure-focus",
+    "descricao": "O Pokémon canaliza toda a energia luminosa para um ponto, expandindo sua clareza interior. O usuário entra em concentração por 1 turno e falha se for atingido por um golpe nesse turno. Se concluir a concentração, durante os 2 turnos seguintes seus golpes ignoram os aumentos de Defense e Sp. Defense do alvo.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "clever",
+    "approved": false,
+    "updated_at": "2026-11-28T19:56:03.391Z"
+  },
+  {
     "name": "purify",
     "descricao": "Cures the target of a major status ailment and heals the user for 50% of its max HP.",
     "type": "poison",
@@ -8902,6 +9132,18 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:25:34.32+00:00"
+  },
+  {
+    "name": "purse-beam",
+    "descricao": "Dispara uma rajada de luz purificadora. Causa dano aumentado (+20%) sobre oponentes sob condição de status (envenenamento, paralisia, queimadura, sono), mas cura o oponente dessa condição.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "special",
+    "power": 90,
+    "accuracy": 100,
+    "contest_style": "clever",
+    "approved": false,
+    "updated_at": "2026-11-28T19:59:08.704Z"
   },
   {
     "name": "pursuit",
@@ -8986,6 +9228,18 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:20:50.231+00:00"
+  },
+  {
+    "name": "radiant-burst",
+    "descricao": "Libera uma onda de luz comprimida que atinge os oponentes rapidamente quando se expande. Embora seja um ataque de energia, produz pouca força de impacto. Em Sunset, ganha 10% de chance de causar flinch [Prioridade +1].",
+    "type": "light",
+    "type2": null,
+    "damage_class": "special",
+    "power": 60,
+    "accuracy": null,
+    "contest_style": "cool",
+    "approved": false,
+    "updated_at": "2026-11-28T19:59:52.021Z"
   },
   {
     "name": "rage",
@@ -9198,6 +9452,18 @@
     "updated_at": "2026-07-04T02:20:43.962+00:00"
   },
   {
+    "name": "rejoicing-blade",
+    "descricao": "Cool Cria uma lâmina de luz intensa produzida com a energia do próprio Pokémon, ignora mudanças de status. Quando usado com menos de 15% do HP máximo, o dano é ampliado em 50%. Causa recuo de 1/6 do dano.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "contest_style": "beautify",
+    "approved": false,
+    "updated_at": "2026-11-28T19:58:05.525Z"
+  },
+  {
     "name": "relic-song",
     "descricao": "Has a chance to put the target to sleep.",
     "type": "normal",
@@ -9264,6 +9530,20 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-10-12T04:55:16.944+00:00"
+  },
+  {
+    "name": "revelation-aura",
+    "descricao": "Emite uma onda de luz purificadora que desfaz enganações e revela a verdade sobre a natureza dos presentes no campo, desfazendo ilusões e permitindo que o que estava escondido ou invisível seja visto. Remove os efeitos de evasão e camuflagem do campo (Double Team, Minimize, Camouflage, Transform e semelhantes) e impede que sejam usados por 3 turnos.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "clever",
+    "approved": true,
+    "updated_at": "2026-11-28T20:08:45.034Z",
+    "is_tm": false,
+    "tm_number": null
   },
   {
     "name": "revelation-dance",
@@ -9572,6 +9852,18 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:25:43.23+00:00"
+  },
+  {
+    "name": "sacred-effort",
+    "descricao": "O Pokémon converte a maior parte da sua energia luminosa em energia bruta de defesa. Entregando metade da vida atual, o usuário conjura uma energia defensiva sagrada ao redor de si e aumenta Sp. Def e Def em 3 estágios cada.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "tough",
+    "approved": false,
+    "updated_at": "2026-11-28T19:50:08.345Z"
   },
   {
     "name": "sacred-fire",
@@ -10996,6 +11288,18 @@
     "updated_at": "2026-10-12T04:55:16.944+00:00"
   },
   {
+    "name": "solar-hymn",
+    "descricao": "O usuário entoa uma canção em homenagem ao sol e à luz, fazendo o campo irradiar energia curativa. Cura todos os aliados por 4 turnos: 20% do HP máximo no primeiro turno, diminuindo 5 pontos a cada turno (20%, 15%, 10% e 5%, num total de 50%). Sob Sunny ou Sunset, a cura começa em 25% (25%, 20%, 15% e 10%, num total de 70%). Não pode ser usado de novo enquanto o efeito estiver ativo.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "beautify",
+    "approved": false,
+    "updated_at": "2026-11-28T19:47:48.301Z"
+  },
+  {
     "name": "sonic-boom",
     "descricao": "Inflicts 20 points of damage.",
     "type": "normal",
@@ -11333,17 +11637,17 @@
   },
   {
     "name": "starfall-strike",
-    "descricao": "Uma saraivada de luzes sólidas semelhantes a pequenos meteoros é invocada, caindo no campo de batalha.",
+    "descricao": "Dispara uma saraivada de fragmentos de luz sólida como pequenos meteoros. Sob Sunset, pode causar queimadura (50%). Em outras condições, a chance é de 10%.",
     "type": "light",
-    "type2": "",
-    "damage_class": "special",
-    "power": 50,
+    "type2": null,
+    "damage_class": "physical",
+    "power": 80,
     "accuracy": 100,
-    "approved": true,
+    "approved": false,
     "contest_style": "beautify",
     "is_tm": false,
     "tm_number": null,
-    "updated_at": "2026-07-22T22:45:51.067+00:00"
+    "updated_at": "2026-11-28T19:57:33.261Z"
   },
   {
     "name": "stealth-rock",
@@ -11627,9 +11931,9 @@
   },
   {
     "name": "strobe",
-    "descricao": "Esse movimento tem uso diferente a depender da luminosidade. Em locais claros, o usuário emite pequenos feixes coloridos de luz sequencialmente contra o adversário, com 20% de chance de lhe causar Flinch. Em locais escuros, o usuário emite brilho provindo do próprio corpo, aproveitando a falta de luminosidade para causar um efeito estroboscópico, com 20% de chance de diminuir a Accuracy do alvo em 1x.",
+    "descricao": "Emite múltiplos feixes de luz de cores diferentes que causam pequenas explosões contra o corpo do alvo. Tem 30% de chance de causar flinch e 30% de chance de reduzir a Accuracy do alvo em 1 estágio.",
     "type": "light",
-    "type2": "",
+    "type2": null,
     "damage_class": "status",
     "power": null,
     "accuracy": 100,
@@ -11637,7 +11941,7 @@
     "contest_style": "beautify",
     "is_tm": true,
     "tm_number": 231,
-    "updated_at": "2026-10-12T04:55:16.944+00:00"
+    "updated_at": "2026-11-28T20:06:41.654Z"
   },
   {
     "name": "struggle",
@@ -11792,6 +12096,18 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:25:35.573+00:00"
+  },
+  {
+    "name": "sunstroke",
+    "descricao": "Emite explosões de luz não física que causam distorção visual, desorientando e causando uma forte confusão, e eventualmente dores de cabeça. Quando usado em Sunset, a confusão tem efeito máximo de 5 turnos.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "tough",
+    "approved": false,
+    "updated_at": "2026-11-28T19:53:52.489Z"
   },
   {
     "name": "super-fang",
@@ -12857,17 +13173,17 @@
   },
   {
     "name": "twilight-skies",
-    "descricao": "",
+    "descricao": "O usuário libera energia a partir de si, intervindo diretamente no clima local e evocando o clima Sunset. O entardecer cobre o local rapidamente.",
     "type": "light",
-    "type2": "",
-    "damage_class": null,
+    "type2": null,
+    "damage_class": "",
     "power": null,
-    "accuracy": null,
+    "accuracy": 101,
     "approved": true,
-    "contest_style": null,
+    "contest_style": "clever",
     "is_tm": true,
     "tm_number": 230,
-    "updated_at": "2026-10-12T18:34:20.55+00:00"
+    "updated_at": "2026-11-28T19:51:12.078Z"
   },
   {
     "name": "twin-beam",

@@ -6636,8 +6636,10 @@
     "power": 60,
     "accuracy": 100,
     "contest_style": "cool",
-    "approved": false,
-    "updated_at": "2026-11-28T19:57:12.341Z"
+    "approved": true,
+    "updated_at": "2026-11-28T21:18:47.309Z",
+    "is_tm": false,
+    "tm_number": null
   },
   {
     "name": "lunar-blessing",

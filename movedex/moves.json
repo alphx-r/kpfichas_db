@@ -5246,6 +5246,18 @@
     "updated_at": "2026-10-12T04:55:16.944+00:00"
   },
   {
+    "name": "high-bet",
+    "descricao": "O usuário abençoa a si e um Pokémon oponente com uma carga potente de energia. Entre os Pokémon do campo são distribuídos aleatoriamente aumentos de atributo, um para cada atributo (Attack, Defense, Sp. Attack, Sp. Defense e Speed), sem repetir: um dos dois fica com três aumentos e o outro com dois, escolhidos ao acaso. Pode ser usado apenas uma vez por batalha.",
+    "type": "normal",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "cool",
+    "approved": false,
+    "updated_at": "2026-11-28T17:01:26.429Z"
+  },
+  {
     "name": "high-horsepower",
     "descricao": "Inflicts regular damage with no additional effect.",
     "type": "ground",

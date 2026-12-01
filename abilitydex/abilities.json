@@ -427,7 +427,8 @@
   },
   {
     "name": "honey-gather",
-    "ab_desc": "The Pokémon may pick up Honey after battle."
+    "ab_desc": "Fora de Batalha. Uma vez por dia, pode encontrar Honey ao fim de batalhas em que participou, para isso deve rolar 1d100 para encontrar item. A chance de encontrar o mel começa em 5% do LVL 1 a 10, e aumenta em +5% a cada 10 níveis, fechando em 50% de chance quando o Pokémon for nível 91~100. Caso o Pokémon possua algum item (Hold Item) não poderá usar a Ability.",
+    "approved": true
   },
   {
     "name": "hospitality",

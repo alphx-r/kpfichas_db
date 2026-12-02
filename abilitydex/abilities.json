@@ -67,7 +67,8 @@
   {
     "name": "ball-fetch",
     "ab_desc": "Fora de Batalha. Quando um pokémon com essa habilidade for utilizado em batalha tem uma chance de encontrar um item ao fim da mesma. Importante ressaltar que este Pokémon tem que participar da batalha e não estar equipado com outro item. No fim da batalha, o jogador deve rolar 1d100. E, de acordo com o resultado, um item pode ser encontrado.",
-    "approved": true
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "battery",
@@ -122,7 +123,8 @@
   {
     "name": "child-seeker",
     "ab_desc": "Quando auxiliar em captura, o Pokémon capturado virá sempre com um Egg Move.",
-    "approved": true
+    "approved": true,
+    "original": true
   },
   {
     "name": "chilling-neigh",

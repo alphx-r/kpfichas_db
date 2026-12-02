@@ -151,7 +151,8 @@
   },
   {
     "name": "comatose",
-    "ab_desc": "This Pokémon always  acts as though it were Asleep."
+    "ab_desc": "O Pokémon sempre é tratado como possuindo o Status Condition Sleep, mesmo sem o ter. Pode atacar mesmo sem acordar. Todos os efeitos especiais de movimentos baseados no Sleep Condition afetam este Pokémon como Snore e Sleep Talk e o dobro de dano de Hex e Wake-up Slap, Dream Eater e Nightmare e mesmo habilidades como Bad Dreams; não pode usar Rest. No entanto, devido a não ter realmente Sleep, o Pokémon com esta habilidade pode usar Purify e Chesto Berries normalmente. Não pode ser afligido por nenhum non-volatile status conditions. Comatose não é afetado por Mold Breaker, Turboblaze, e Teravolt. Role Play, Gastro Acid, Worry Seed, Simple Beam, e Entrainment falham se usados contra um Pokémon com habilidade Comatose. Skill Swap também falha. Comatose não pode ser copiado por Trace, Power of Alchemy, ou Receiver. Comatose não pode ser substituído por Mummy ou suprimido por Core Enforcer. Se um Pokémon já um status condition ganha Comatose (i.e. Transform ou Imposter), não irá ser curado do status condition.",
+    "approved": true
   },
   {
     "name": "commander",

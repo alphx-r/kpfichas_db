@@ -41,7 +41,7 @@
   },
   {
     "name": "arena-trap",
-    "ab_desc": "Impede que todo pokémon que tocar o solo da arena de escapar (inclui Teleport), devido a uma armadilha de areia que se forma no solo. A areia prende o alvo e o impede de escapar ou trocar. Pokémon flying-type e Pokémon com Levitate ou que não toquem o solo em nenhum momento não são afetados. No entanto, uma vez que o pokémon com Arena Trap saia da batalha a armadilha se desfaz. Arena Trap não afeta Baton Pass, U-turn, Volt Switch, Flip Turn, ou Parting Shot, assim o adversário ainda pode trocar. Segurar um Shed Shell permite ao pokémon trocar, mas não permite fugas ou Teleport. Ter a habilidade Run Away ou segurar uma Smoke Ball permite ao Pokémon fugir ou Teleport, mas não trocar.\n\nFora da Batalha. Confere +1 rolagem em qualquer bioma à escolha do jogador, exceto em pescaria.",
+    "ab_desc": "Impede que todo pokémon que tocar o solo da arena de escapar (inclui Teleport), devido a uma armadilha de areia que se forma no solo. A areia prende o alvo e o impede de escapar ou trocar. Pokémon flying-type e Pokémon com Levitate ou que não toquem o solo em nenhum momento não são afetados. No entanto, uma vez que o pokémon com Arena Trap saia da batalha a armadilha se desfaz. Arena Trap não afeta Baton Pass, U-turn, Volt Switch, Flip Turn, ou Parting Shot, assim o adversário ainda pode trocar. Segurar um Shed Shell permite ao pokémon trocar, mas não permite fugas ou Teleport. Ter a habilidade Run Away ou segurar uma Smoke Ball permite ao Pokémon fugir ou Teleport, mas não trocar.\n\nFora da Batalha. Confere +1 rolagem em qualquer local à escolha do jogador, exceto em pescaria.",
     "approved": true
   },
   {
@@ -56,80 +56,98 @@
   },
   {
     "name": "aura-break",
-    "ab_desc": "Makes Dark Aura and Fairy Aura weaken moves of their respective types.",
+    "ab_desc": "Faz com que Dark Aura e Fairy Aura enfraqueçam movimentos de seus respectivos tipos em 25%. Também afeta movimentos Fairy e Dark utilizados por quem possui Mold Breaker, Teravolt, ou Turboblaze.",
     "approved": true
   },
   {
     "name": "bad-dreams",
-    "ab_desc": "Damages sleeping opponents for 1/8 their max HP after each turn."
+    "ab_desc": "No fim de cada turno, todo oponente que esteja dormindo (SLP) sofre dano igual a 1/8 do seu HP máximo.",
+    "approved": true
   },
   {
     "name": "ball-fetch",
-    "ab_desc": "Fora de Batalha. Quando um pokémon com essa habilidade for utilizado em batalha tem uma chance de encontrar um item ao fim da mesma. Importante ressaltar que este Pokémon tem que participar da batalha e não estar equipado com outro item. No fim da batalha, o jogador deve rolar 1d100. E, de acordo com o resultado, um item pode ser encontrado."
+    "ab_desc": "Fora de Batalha. Quando um pokémon com essa habilidade for utilizado em batalha tem uma chance de encontrar um item ao fim da mesma. Importante ressaltar que este Pokémon tem que participar da batalha e não estar equipado com outro item. No fim da batalha, o jogador deve rolar 1d100. E, de acordo com o resultado, um item pode ser encontrado.",
+    "approved": true
   },
   {
     "name": "battery",
-    "ab_desc": "Aumenta em 30% o poder de movimentos especiais de aliados."
+    "ab_desc": "Aumenta em 30% o poder de movimentos especiais de aliados.",
+    "approved": true
   },
   {
     "name": "battle-armor",
-    "ab_desc": "Uma carapaça dura impede de receber critical hits mesmo de Frost Breath, Storm Throw, Wicked Blow, Surging Strikes ou com Merciless."
+    "ab_desc": "Uma carapaça dura impede de receber critical hits mesmo de Frost Breath, Storm Throw, Wicked Blow, Surging Strikes ou com Merciless.",
+    "approved": true
   },
   {
     "name": "battle-bond",
-    "ab_desc": "Quando faz outro Pokémon (incluindo aliados) desmaiar usando um movimento de dano, a menos que isso termine a batalha, se transformará em uma versão de ligação com seus treinador. Quando isso acontece o Pokémon recebe +50 pontos para separar no Base Stats na hora e o poder de seu golpe assinatura fica +10% mais poderoso (se possuir um). Gastro Acid, Worry Seed, Simple Beam, Entrainment, Role Play, Skill Swap, Trace, Power of Alchemy, Receiver, Mummy, Core Enforcer falham com Battle Bond. Se Battle Bond é obtido com Imposter ou Transform, o Pokémon não alcança a transformação."
+    "ab_desc": "Quando faz outro Pokémon (incluindo aliados) desmaiar usando um movimento de dano, a menos que isso termine a batalha, se transformará em uma versão de ligação com seus treinador. Quando isso acontece o Pokémon recebe +50 pontos para separar no Base Stats na hora e o poder de seu golpe assinatura fica +10% mais poderoso (se possuir um). Gastro Acid, Worry Seed, Simple Beam, Entrainment, Role Play, Skill Swap, Trace, Power of Alchemy, Receiver, Mummy, Core Enforcer falham com Battle Bond. Se Battle Bond é obtido com Imposter ou Transform, o Pokémon não alcança a transformação.",
+    "approved": true
   },
   {
     "name": "beads-of-ruin",
-    "ab_desc": "Lowers Special Defense of all Pokémon except itself."
+    "ab_desc": "Ao entrar em batalha, reduz em 25% a sDEF de todos os outros Pokémon em campo, exceto os que também têm Beads of Ruin. O efeito não acumula e dura enquanto algum Pokémon com essa habilidade estiver em campo.",
+    "approved": true
   },
   {
     "name": "beast-boost",
-    "ab_desc": "Quando um Pokémon com Beast Boost faz com que outro Pokémon (incluindo aliados) desmaie usando um movimento de dano, seu status mais alto (exceto HP) é aumentado em +1 para cada Pokémon desmaiado pela execução do movimento. Se o Stat já estiver em +6, o Beast Boost não será ativado (nem mesmo no caso de um empate de duas ou mais estatísticas). Para determinar a estatística mais alta, Beast Boost leva em conta apenas o Base Stat; no entanto, considera os efeitos de Power Split, Guard Split, Power Trick, Wonder Room e Speed ​​Swap. No caso de empate entre várias estatísticas, priorizada nesta ordem: ATK, DEF, SAT, SDEF, SPEED. Se o desmaio Pokémon terminar a batalha, Beast Boost não será ativado. Beast Boost é ativado depois que o Pokémon ganha ATK de Fell Stinger. Se um Pokémon com Beast Boost derrotar um Pokémon com Mummy usando um movimento de contato, a habilidade do Pokémon se tornará Mummy antes que Beast Boost tenha a oportunidade de ativar."
+    "ab_desc": "Quando um Pokémon com Beast Boost faz com que outro Pokémon (incluindo aliados) desmaie usando um movimento de dano, seu status mais alto (exceto HP) é aumentado em +1 para cada Pokémon desmaiado pela execução do movimento. Se o Stat já estiver em +6, o Beast Boost não será ativado (nem mesmo no caso de um empate de duas ou mais estatísticas). Para determinar a estatística mais alta, Beast Boost leva em conta apenas o Base Stat; no entanto, considera os efeitos de Power Split, Guard Split, Power Trick, Wonder Room e Speed ​​Swap. No caso de empate entre várias estatísticas, priorizada nesta ordem: ATK, DEF, SAT, SDEF, SPEED. Se o desmaio Pokémon terminar a batalha, Beast Boost não será ativado. Beast Boost é ativado depois que o Pokémon ganha ATK de Fell Stinger. Se um Pokémon com Beast Boost derrotar um Pokémon com Mummy usando um movimento de contato, a habilidade do Pokémon se tornará Mummy antes que Beast Boost tenha a oportunidade de ativar.",
+    "approved": true
   },
   {
     "name": "berserk",
-    "ab_desc": "Quando o HP for reduzido a metade, aumenta +1 SATK. Se o HP do pokémon cair abaixo da metade mas foi restaurado, Berserk é ativado antes do HP ser restaurado. No entanto, se o HP baixar devido a movimentos multi-strike, o item será consumido imediatamente após o golpe que baixar o HP logo não ativa Berserk a menos que o HP esteja abaixo da metade ao fim de todos os golpes. Se o HP cair abaixo da metade devido a dano indireto, Berserk não ativa. Também não ativa se o movimento que o deixar com HP abaixo da metade for afetado por Sheer Force."
+    "ab_desc": "Quando o HP for reduzido a metade, aumenta +1 SATK. Se o HP do pokémon cair abaixo da metade mas foi restaurado, Berserk é ativado antes do HP ser restaurado. No entanto, se o HP baixar devido a movimentos multi-strike, o item será consumido imediatamente após o golpe que baixar o HP logo não ativa Berserk a menos que o HP esteja abaixo da metade ao fim de todos os golpes. Se o HP cair abaixo da metade devido a dano indireto, Berserk não ativa. Também não ativa se o movimento que o deixar com HP abaixo da metade for afetado por Sheer Force.",
+    "approved": true
   },
   {
     "name": "big-pecks",
-    "ab_desc": "Impede que o pokémon seja afetado por movimentos que diminuam sua DEF de outros pokémon, no entanto o Pokémon com Big Pecks pode diminuir sua própria DEF. Efeitos de movimentos como Guard Swap, Heart Swap, ou Guard Split, não são afetados por Big Pecks. Esta habilidade pode ser ignorada por Pokémon com Mold Breaker, Teravolt, e Turboblaze."
+    "ab_desc": "Impede que o pokémon seja afetado por movimentos que diminuam sua DEF de outros pokémon, no entanto o Pokémon com Big Pecks pode diminuir sua própria DEF. Efeitos de movimentos como Guard Swap, Heart Swap, ou Guard Split, não são afetados por Big Pecks. Esta habilidade pode ser ignorada por Pokémon com Mold Breaker, Teravolt, e Turboblaze.",
+    "approved": true
   },
   {
     "name": "blaze",
-    "ab_desc": "Quando um Pokémon com Blaze usa um movimento Fire estando com metade ou menos do seu HP máximo restante, o seu ATK e SATK aumenta em 50%."
+    "ab_desc": "Quando um Pokémon com Blaze usa um movimento Fire estando com metade ou menos do seu HP máximo restante, o seu ATK e SATK aumenta em 50%.",
+    "approved": true
   },
   {
     "name": "bulletproof",
-    "ab_desc": "Protege o pokémon de movimento de ball e bomb. Esta habilidade torna imune aos seguintes movimentos: Acid Spray, Aura Sphere, Barrage, Beak Blast, Bullet Seed, Egg Bomb, Electro Ball, Energy Ball, Focus Blast, Gyro Ball, Ice Ball, Magnet Bomb, Mist Ball, Mud Bomb, Octazooka, Pollen Puff, Pyro Ball, Rock Blast, Rock Wrecker, Searing Shot, Seed Bomb, Shadow Ball, Sludge Bomb, Weather Ball e Zap Cannon."
+    "ab_desc": "Protege o pokémon de movimento de ball e bomb. Esta habilidade torna imune aos seguintes movimentos: Acid Spray, Aura Sphere, Barrage, Beak Blast, Bullet Seed, Egg Bomb, Electro Ball, Energy Ball, Focus Blast, Gyro Ball, Ice Ball, Magnet Bomb, Mist Ball, Mud Bomb, Octazooka, Pollen Puff, Pyro Ball, Rock Blast, Rock Wrecker, Searing Shot, Seed Bomb, Shadow Ball, Sludge Bomb, Weather Ball e Zap Cannon.",
+    "approved": true
   },
   {
     "name": "cheek-pouch",
-    "ab_desc": "Restores HP upon eating a Berry, in addition to the Berry's effect."
+    "ab_desc": "Restaura 33% do HP máximo ao consumir uma Berry, depois que o efeito da Berry é aplicado. Também ativa ao comer a Berry de outro Pokémon através de Bug Bite, Pluck ou Fling, desde que ela seja realmente consumida. Não ativa com Natural Gift, ao usar Fling, nem com Berry dada pelo Treinador da Bag, e é bloqueado por Heal Block.",
+    "approved": true
   },
   {
     "name": "child-seeker",
-    "ab_desc": "Quando auxiliar em captura, o Pokémon capturado virá sempre com um Egg Move."
+    "ab_desc": "Quando auxiliar em captura, o Pokémon capturado virá sempre com um Egg Move.",
+    "approved": true
   },
   {
     "name": "chilling-neigh",
-    "ab_desc": "Boosts Attack after knocking out a Pokémon."
+    "ab_desc": "Ao nocautear outro Pokémon (inclusive aliado) diretamente com um movimento de dano, aumenta o ATK em 1 nível. Não ativa se o ATK já estiver em +6.",
+    "approved": true
   },
   {
     "name": "chlorophyll",
-    "ab_desc": "Doubles Speed during strong sunlight."
+    "ab_desc": "Quando o clima se torna Ensolarado (Sunny Day), o Pokémon dobra a velocidade (SPD).",
+    "approved": true
   },
   {
     "name": "clear-body",
-    "ab_desc": "Prevents stats from being lowered by other Pokémon."
+    "ab_desc": "Evita a redução de Stats causada por movimentos e habilidades de outros Pokémon (como Scary Face e Intimidate), incluindo Sticky Web. Clear Body não impede reduções autoinfligidas, como Superpower ou Shell Smash. Clear Body apenas protege dos efeitos que diminuem estágios de Stats, portanto, não impede a redução de itens como a Iron Ball, paralisis ou burn ou os movimentos Guard Split ou Power Split. Clear Body não impede diminuição de Stats por Heart Swap, Guard Swap, Power Swap, Baton Pass ou Topsy-Turvy. Essa habilidade é ignorada por movimentos e habilidades que ignoram habilidades, como Mold Breaker.",
+    "approved": true
   },
   {
     "name": "cloud-nine",
-    "ab_desc": "Negates all effects of weather, but does not prevent the weather itself."
+    "ab_desc": "Elimina os efeitos de climas (embora o clima em si não desapareça).",
+    "approved": true
   },
   {
     "name": "color-change",
-    "ab_desc": "Changes type to match when hit by a damaging move."
+    "ab_desc": "uando o Pokémon com Color Change sofre dano, o type do Pokémon se torna o type do movimento que o acertou (exceto Struggle e Shadow moves). Color Change não ativa se o Pokémon estiver atrás de Substitute. Color Change ativa após o último golpe de um movimento multi-strike. Revelation Dance, Pain Split não ativa Color Change. Também não ativa se for acertado por Forest's Curse ou Trick-or-Treat, e for acertado por movimentos Grass ou Ghost-type, respectivamente. Status conditions são infligidas antes de Color Change ativar. Como resultado, mesmo se Color Change permitisse que o Pokémon ficasse imune ao status condition, o Pokémon pode ainda ser afligido por um status condition; por exemplo, um Pokémon com Color Change que é acertado por um Poison Sting tem a chance de ser Poisoned antes de se tornar Poison-type.\n\nFora de Batalha. Quando ajudar na captura, um dos pokémon sorteado terá 5% de chance de vir Shiny (role 1d100 para o “nome do pokémon + data” e se der 1 a 5 sucessos, ele será shiny). Não cumulativo com perícias e outras habilidade Pokémon",
+    "approved": true
   },
   {
     "name": "comatose",

@@ -1,43 +1,53 @@
 [
   {
     "name": "adaptability",
-    "ab_desc": "Movimentos do mesmo tipo que o usuário que forem usados ganham o dobro de poder."
+    "ab_desc": "Movimentos do mesmo tipo que o usuário que forem usados ganham o dobro de poder.",
+    "approved": true
   },
   {
     "name": "aerilate",
-    "ab_desc": "Movimentos Normal-type se tornam movimento Flying-type, e aumentam seu poder em 20%."
+    "ab_desc": "Movimentos Normal-type se tornam movimento Flying-type, e aumentam seu poder em 20%.",
+    "approved": true
   },
   {
     "name": "aftermath",
-    "ab_desc": "Quando um Pokémon com essa habilidade desmaia devido ao dano de um movimento que faz contato, o Pokémon atacante recebe dano igual a 25% do seu próprio HP máximo. Esta habilidade não será ativada se um Pokémon com Damp estiver em campo."
+    "ab_desc": "Quando um Pokémon com essa habilidade desmaia devido ao dano de um movimento que faz contato, o Pokémon atacante recebe dano igual a 25% do seu próprio HP máximo. Esta habilidade não será ativada se um Pokémon com Damp estiver em campo.",
+    "approved": true
   },
   {
     "name": "air-lock",
-    "ab_desc": "Nega todos os efeitos do clima, mas não impede o clima em si."
+    "ab_desc": "Nega todos os efeitos do clima, mas não impede o clima em si.",
+    "approved": true
   },
   {
     "name": "analytic",
-    "ab_desc": "Quando é o Pokémon com essa habilidade é o último a se mover, tem um aumento de poder de ataque de 30%."
+    "ab_desc": "Quando é o Pokémon com essa habilidade é o último a se mover, tem um aumento de poder de ataque de 30%.",
+    "approved": true
   },
   {
     "name": "anger-point",
-    "ab_desc": "O Pokémon fica irritado quando recebe um acerto crítico, e isso eleva seu ATK até o seu máximo (+6) independente do valor atual."
+    "ab_desc": "O Pokémon fica irritado quando recebe um acerto crítico, e isso eleva seu ATK até o seu máximo (+6) independente do valor atual.",
+    "approved": true
   },
   {
     "name": "anger-shell",
-    "ab_desc": "Quando o HP do Pokémon cai abaixo da metade, Anger Shell diminui sua Defesa e Defesa Especial em 1 estágio, mas seu Ataque, Ataque Especial e Velocidade aumentam em 1 estágio."
+    "ab_desc": "Quando o HP do Pokémon cai abaixo da metade, Anger Shell diminui sua Defesa e Defesa Especial em 1 estágio, mas seu Ataque, Ataque Especial e Velocidade aumentam em 1 estágio.",
+    "approved": true
   },
   {
     "name": "anticipation",
-    "ab_desc": "O pokémon sente movimentos superefetivos contra si. Tem +10% de evasiva (Evasion) contra movimentos superefetivos ou de 1-hit KO usados diretamente contra si em batalha. \n\nFora de Batalha. Quando um pokémon com uma dessas Ability ajudar na captura, o pokémon capturado terá 10% de chance de vir com EM (role 1d100 se der 1 a 10 sucessos, o pokémon terá um Egg Move acrescentado quando for para a ficha (rolado de acordo com a espécie))."
+    "ab_desc": "O pokémon sente movimentos superefetivos contra si. Tem +10% de evasiva (Evasion) contra movimentos superefetivos ou de 1-hit KO usados diretamente contra si em batalha. \n\nFora de Batalha. Quando um pokémon com uma dessas Ability ajudar na captura, o pokémon capturado terá 10% de chance de vir com EM (role 1d100 se der 1 a 10 sucessos, o pokémon terá um Egg Move acrescentado quando for para a ficha (rolado de acordo com a espécie)).",
+    "approved": true
   },
   {
     "name": "arena-trap",
-    "ab_desc": "Impede que todo pokémon que tocar o solo da arena de escapar (inclui Teleport), devido a uma armadilha de areia que se forma no solo. A areia prende o alvo e o impede de escapar ou trocar. Pokémon flying-type e Pokémon com Levitate ou que não toquem o solo em nenhum momento não são afetados. No entanto, uma vez que o pokémon com Arena Trap saia da batalha a armadilha se desfaz. Arena Trap não afeta Baton Pass, U-turn, Volt Switch, Flip Turn, ou Parting Shot, assim o adversário ainda pode trocar. Segurar um Shed Shell permite ao pokémon trocar, mas não permite fugas ou Teleport. Ter a habilidade Run Away ou segurar uma Smoke Ball permite ao Pokémon fugir ou Teleport, mas não trocar.\n\nFora da Batalha. Confere +1 rolagem em qualquer bioma à escolha do jogador, exceto em pescaria."
+    "ab_desc": "Impede que todo pokémon que tocar o solo da arena de escapar (inclui Teleport), devido a uma armadilha de areia que se forma no solo. A areia prende o alvo e o impede de escapar ou trocar. Pokémon flying-type e Pokémon com Levitate ou que não toquem o solo em nenhum momento não são afetados. No entanto, uma vez que o pokémon com Arena Trap saia da batalha a armadilha se desfaz. Arena Trap não afeta Baton Pass, U-turn, Volt Switch, Flip Turn, ou Parting Shot, assim o adversário ainda pode trocar. Segurar um Shed Shell permite ao pokémon trocar, mas não permite fugas ou Teleport. Ter a habilidade Run Away ou segurar uma Smoke Ball permite ao Pokémon fugir ou Teleport, mas não trocar.\n\nFora da Batalha. Confere +1 rolagem em qualquer bioma à escolha do jogador, exceto em pescaria.",
+    "approved": true
   },
   {
     "name": "armor-tail",
-    "ab_desc": "Impede que o oponente use quaisquer movimentos que tenham prioridade aumentada. Mold Breaker, Turboblaze e Teravolt ignoram essa habilidade."
+    "ab_desc": "Impede que o oponente use quaisquer movimentos que tenham prioridade aumentada. Mold Breaker, Turboblaze e Teravolt ignoram essa habilidade.",
+    "approved": true
   },
   {
     "name": "aroma-veil",
@@ -46,7 +56,8 @@
   },
   {
     "name": "aura-break",
-    "ab_desc": "Makes Dark Aura and Fairy Aura weaken moves of their respective types."
+    "ab_desc": "Makes Dark Aura and Fairy Aura weaken moves of their respective types.",
+    "approved": true
   },
   {
     "name": "bad-dreams",

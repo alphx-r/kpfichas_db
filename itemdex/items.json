@@ -8382,7 +8382,7 @@
   {
     "name": "Escape Rope",
     "category": "Trainer Items",
-    "item_desc": "Costuma ser carregado por Rangers. Permite uma re-rolagem em eventos e narrações.",
+    "item_desc": "Permite uma re-rolagem em eventos e narrações. A nova rolagem substitui a anterior.",
     "sprite": "/sprites/items/trainer-items/escape-rope.png?v=0f589a5",
     "flags": {
       "evento": {
@@ -8400,6 +8400,9 @@
         "enabled": false
       },
       "consumivel": {
+        "enabled": false
+      },
+      "venda": {
         "enabled": false
       }
     },

@@ -39,8 +39,8 @@
     "mapa": "Ambrosia Academy",
     "capturavel": "Sim",
     "repetivel": "Sim",
-    "descricao": "O estoque de frutas e ingredientes doces do refeitório tem sumido misteriosamente durante as madrugadas. Pegadas gosmentas e um rastro açucarado levam até os dutos de ventilação, indicando que um Munchlax descobriu o caminho para a despensa. A equipe de culinária está desesperada e oferece uma recompensa para o aluno que conseguir rastrear o Pokémon através do aroma de comida, capturá-lo ou convencê-lo a trabalhar ajudando a limpar os restos orgânicos da cozinha em troca de refeições regulares.",
-    "recompensas": "700C$; 15 Pontos de Ranking; 20 pontos; 3x Sitrus Berry; 2x Pecha Berry, 1x Enigma Berry",
+    "descricao": "O estoque de frutas e ingredientes doces do refeitório tem sumido misteriosamente durante as madrugadas. Pegadas gosmentas e um rastro açucarado levam até os dutos de ventilação, indicando que algum Pokémon salvagem descobriu o caminho para a despensa. A equipe de culinária está desesperada e oferece uma recompensa para o aluno que conseguir rastrear o Pokémon através do aroma de comida e convencê-lo a trabalhar ajudando a limpar os restos orgânicos da cozinha em troca de refeições regulares.",
+    "recompensas": "700C$; 20 pontos; 3x Cherri Berry; 2x Sitrus Berry, 1x Enigma Berry;  15 Pontos de Ranking.",
     "ordem": 2,
     "repeticao": "semanal"
   },

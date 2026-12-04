@@ -141,5 +141,32 @@
     "recompensas": "700C$, 20 pontos; 3x Sitrus Berry, 2x Pecha Berry, 1x Enigma Berry, 20 Ranking Points.",
     "ordem": 6,
     "repeticao": "semanal"
+  },
+  {
+    "id": "qmx9k0pcw",
+    "titulo": "Vasos Quebrados",
+    "ranking": "1",
+    "estilo": "Autonarrada",
+    "pre_requisitos": "Ser vinculado à Ambrosia Academy",
+    "local": "Estufa",
+    "mapa": "Estufa",
+    "capturavel": "Sim",
+    "repetivel": "Sim",
+    "descricao": "Durante a limpeza de inverno, um voluntário da estufa da Ambrosia Academy encontrou cinco vasos de cultivo quebrados e suas respectivas plantas espalhadas pelo chão. Ao investigar o local, descobriu que três Budew estavam utilizando os vasos maiores como abrigo, escondendo-se entre a terra e as raízes das plantas. Ao tentarem se acomodar nos recipientes, acabaram derrubando e quebrando outros vasos próximos. O treinador deverá recolher as mudas danificadas, transferi-las para recipientes provisórios e encontrar uma maneira de retirar os Budew dos vasos restantes sem machucá-los.",
+    "recompensas": "500C$; 20 Pontos de Ranking; 20 pontos; 3x Oran Berry; 2x Cheri Berry.",
+    "repeticao": "quinzenal"
+  },
+  {
+    "id": "qmx9mm292",
+    "titulo": "A Encomenda de Inverno",
+    "ranking": "1",
+    "estilo": "Autonarrada",
+    "pre_requisitos": "Ser vinculado à Ambrosia Academy",
+    "local": "Ambrosia Academy",
+    "capturavel": "Não",
+    "repetivel": "Sim",
+    "descricao": "Uma encomenda contendo seis mantas térmicas foi recebida na entrada da Ambrosia Academy, mas o funcionário responsável pelo recebimento percebeu que as etiquetas de identificação foram danificadas durante o transporte. Os produtos deveriam ser distribuídos entre três setores: a enfermaria, o alojamento de funcionários e o domo de vidro. O treinador deverá conferir as solicitações registradas, identificar a quantidade destinada a cada setor e realizar as entregas. Uma das mantas também precisa ser recuperada, pois foi levada por um Yamper que estava próximo à recepção.",
+    "recompensas": "600C$; 20 Pontos de Ranking; 20 pontos; 2x Potion; 1x Ice Heal; 1x Poké Ball.",
+    "repeticao": "semanal"
   }
 ]

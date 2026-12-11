@@ -18123,6 +18123,36 @@
     "lojas": []
   },
   {
+    "name": "Pill",
+    "category": "Trainer Items",
+    "item_desc": "Uma pílula que possui a essência de um movimento. Pode ser consumido por um Pokémon compatível.",
+    "sprite": "/sprites/items/trainer-items/pill.png?v=mxj6li5w",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": false
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
     "name": "Pinap Berry",
     "category": "Forage",
     "item_desc": "Aumenta a chance de sucesso da habilidade Pick Up em +20% após consumida. Essa Berry é incomum e azeda.",
@@ -18608,7 +18638,7 @@
   {
     "name": "PokéBall",
     "category": "PokéBall",
-    "item_desc": "CONSUMÍVEL Um dispositivo para captura e armazenamento de Pokémon. Permite capturar Pokémon na forma básica.",
+    "item_desc": "CONSUMÍVEL Um dispositivo para captura e armazenamento de Pokémon.",
     "sprite": "/sprites/items/pok%C3%A9ball/pokeball.png?v=14325c0",
     "flags": {
       "evento": {
@@ -18625,6 +18655,13 @@
       },
       "consumivel": {
         "enabled": true
+      },
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "venda": {
+        "enabled": false
       }
     },
     "price": 300,
@@ -30545,7 +30582,7 @@
   {
     "name": "Ultra Ball",
     "category": "PokéBall",
-    "item_desc": "CONSUMÍVEL. Um dispositivo para captura e armazenamento de Pokémon. Permite capturar Pokémon até a forma final no Ranking 3.",
+    "item_desc": "CONSUMÍVEL. Um dispositivo para captura e armazenamento de Pokémon.",
     "sprite": "/sprites/items/pok%C3%A9ball/ultra-ball.png?v=10d3d40",
     "flags": {
       "evento": {
@@ -30564,6 +30601,9 @@
       },
       "consumivel": {
         "enabled": true
+      },
+      "venda": {
+        "enabled": false
       }
     },
     "price": 1000,

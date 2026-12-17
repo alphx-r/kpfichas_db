@@ -1,9 +1,15 @@
 {
  "banco": "chrysos",
  "nome": "III",
- "saldo": 1000,
+ "saldo": 1100,
  "criada": "2036-12-17",
  "movs": [
+  {
+   "t": "Zach",
+   "i": "Transferência recebida · Para você <3",
+   "v": 100,
+   "data": "2036-12-17"
+  },
   {
    "t": "Saldo inicial",
    "i": "Dinheiro que já estava no banco",
@@ -19,14 +25,19 @@
  },
  "principal": true,
  "est": {
-  "ent": 0,
+  "ent": 100,
   "sai": 0,
   "tomado": 0,
-  "n": 0,
+  "n": 1,
   "pagas": 0,
   "quitados": 0,
   "multas": 0,
-  "mensal": {}
+  "mensal": {
+   "2036-12": {
+    "e": 100,
+    "s": 0
+   }
+  }
  },
  "cartoes": [
   {

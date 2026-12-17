@@ -8,25 +8,29 @@
    "t": "III",
    "i": "Transferência enviada · Devolução de Óbolo",
    "v": -100,
-   "data": "2036-12-17"
+   "data": "2036-12-17",
+   "id": "c9d82e975580"
   },
   {
    "t": "III",
    "i": "Transferência recebida · Devolução de Óbolo",
    "v": 100,
-   "data": "2036-12-17"
+   "data": "2036-12-17",
+   "id": "139f6fd4c819"
   },
   {
    "t": "III",
    "i": "Transferência enviada · Para você <3",
    "v": -100,
-   "data": "2036-12-17"
+   "data": "2036-12-17",
+   "id": "c27626db9170"
   },
   {
    "t": "Saldo inicial",
    "i": "Dinheiro que já estava no banco",
    "v": 46000,
-   "data": "2036-12-17"
+   "data": "2036-12-17",
+   "id": "8c35cf8375ea"
   }
  ],
  "emp": null,

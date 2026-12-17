@@ -1,0 +1,42 @@
+{
+ "banco": "chrysos",
+ "nome": "III",
+ "saldo": 1000,
+ "criada": "2036-12-17",
+ "movs": [
+  {
+   "t": "Saldo inicial",
+   "i": "Dinheiro que já estava no banco",
+   "v": 1000,
+   "data": "2036-12-17"
+  }
+ ],
+ "emp": null,
+ "inicial": {
+  "aqui": 1000,
+  "resto": 0,
+  "total": 1000
+ },
+ "principal": true,
+ "est": {
+  "ent": 0,
+  "sai": 0,
+  "tomado": 0,
+  "n": 0,
+  "pagas": 0,
+  "quitados": 0,
+  "multas": 0,
+  "mensal": {}
+ },
+ "cartoes": [
+  {
+   "id": "cab0f3c1",
+   "nome": "Cartão principal",
+   "final": "8539",
+   "cor": "ouro",
+   "principal": true,
+   "bloqueado": false,
+   "criado": "2036-12-17"
+  }
+ ]
+}

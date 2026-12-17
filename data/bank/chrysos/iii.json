@@ -51,7 +51,7 @@
    "nome": "Cartão principal",
    "final": "8539",
    "cor": "ouro",
-   "principal": true,
+   "principal": false,
    "bloqueado": false,
    "criado": "2036-12-17"
   },
@@ -60,7 +60,7 @@
    "nome": "Farm",
    "final": "5451",
    "cor": "ouro",
-   "principal": false,
+   "principal": true,
    "bloqueado": false,
    "criado": "2036-12-17"
   }

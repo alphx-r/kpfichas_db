@@ -54,6 +54,15 @@
    "principal": true,
    "bloqueado": false,
    "criado": "2036-12-17"
+  },
+  {
+   "id": "3669290a",
+   "nome": "New",
+   "final": "2893",
+   "cor": "ouro",
+   "principal": false,
+   "bloqueado": false,
+   "criado": "2036-12-17"
   }
  ]
 }

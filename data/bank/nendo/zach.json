@@ -1,9 +1,16 @@
 {
  "banco": "nendo",
  "nome": "Zach",
- "saldo": 112,
+ "saldo": 109,
  "criada": "2036-12-17",
  "movs": [
+  {
+   "id": "5dc01a59e264",
+   "t": "Empréstimo",
+   "i": "Parcela antecipada",
+   "v": -3,
+   "data": "2036-12-17"
+  },
   {
    "id": "4aed0baa3c2a",
    "t": "Empréstimo",
@@ -33,16 +40,7 @@
    "id": "884f7799c00a"
   }
  ],
- "emp": {
-  "total": 11,
-  "resta": 3,
-  "parcela": 4,
-  "dia": 1,
-  "ano": 2036,
-  "mes": 14,
-  "multadas": 0,
-  "multa": 0.05
- },
+ "emp": null,
  "inicial": {
   "aqui": 110,
   "resto": 0,
@@ -51,16 +49,16 @@
  "principal": false,
  "est": {
   "ent": 10,
-  "sai": 8,
+  "sai": 11,
   "tomado": 10,
-  "n": 3,
-  "pagas": 2,
-  "quitados": 0,
+  "n": 4,
+  "pagas": 3,
+  "quitados": 1,
   "multas": 0,
   "mensal": {
    "2036-12": {
     "e": 10,
-    "s": 8
+    "s": 11
    }
   }
  },

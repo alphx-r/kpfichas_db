@@ -8,25 +8,29 @@
    "t": "Zach",
    "i": "Transferência recebida · Devolução de Óbolo",
    "v": 100,
-   "data": "2036-12-17"
+   "data": "2036-12-17",
+   "id": "2406c195cb11"
   },
   {
    "t": "Zach",
    "i": "Transferência enviada · Devolução de Óbolo",
    "v": -100,
-   "data": "2036-12-17"
+   "data": "2036-12-17",
+   "id": "ad91e87131a6"
   },
   {
    "t": "Zach",
    "i": "Transferência recebida · Para você <3",
    "v": 100,
-   "data": "2036-12-17"
+   "data": "2036-12-17",
+   "id": "f7856006e159"
   },
   {
    "t": "Saldo inicial",
    "i": "Dinheiro que já estava no banco",
    "v": 1000,
-   "data": "2036-12-17"
+   "data": "2036-12-17",
+   "id": "267e747fd0d4"
   }
  ],
  "emp": null,

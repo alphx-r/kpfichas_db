@@ -12955,7 +12955,7 @@
     "name": "Ice Lane Sprint Medal",
     "category": "Rewards",
     "item_desc": null,
-    "sprite": "/sprites/rewards/randoms/ice-lane-sprint-medal.png?v=mxt5jwj9",
+    "sprite": "/sprites/rewards/randoms/ice-lane-sprint-medal.png?v=mxt5w56g",
     "flags": {
       "conquista": {
         "enabled": true,

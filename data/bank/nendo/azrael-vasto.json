@@ -1,0 +1,34 @@
+{
+ "banco": "nendo",
+ "nome": "Azrael Vasto",
+ "saldo": 835,
+ "criada": "2036-12-18",
+ "movs": [
+  {
+   "t": "Saldo inicial",
+   "i": "Dinheiro que já estava no banco",
+   "v": 835,
+   "data": "2036-12-18"
+  }
+ ],
+ "emp": null,
+ "inicial": {
+  "aqui": 835,
+  "resto": 0,
+  "total": 835
+ },
+ "principal": true,
+ "est": {
+  "ent": 0,
+  "sai": 0,
+  "tomado": 0,
+  "n": 0,
+  "pagas": 0,
+  "quitados": 0,
+  "multas": 0,
+  "mensal": {}
+ },
+ "cartoes": [],
+ "caixinhas": [],
+ "cobrancas": []
+}

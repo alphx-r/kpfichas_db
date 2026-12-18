@@ -1,9 +1,16 @@
 {
  "banco": "nendo",
  "nome": "Lincoln Tu Perie",
- "saldo": 36670,
+ "saldo": 16670,
  "criada": "2036-12-18",
  "movs": [
+  {
+   "id": "f9660e382713",
+   "t": "Caixinha · Investimento",
+   "i": "Guardado",
+   "v": -20000,
+   "data": "2036-12-18"
+  },
   {
    "id": "1b5769011da3",
    "t": "Premiação",
@@ -42,7 +49,20 @@
   }
  },
  "cartoes": [],
- "caixinhas": [],
+ "caixinhas": [
+  {
+   "id": "335ebc17",
+   "nome": "Investimento",
+   "tipo": "travada",
+   "prazo": 12,
+   "taxa": 0.018,
+   "saldo": 20000,
+   "criada": "2036-12-18",
+   "libera": "2037-12-18",
+   "ult": "2036-12",
+   "rend": 0
+  }
+ ],
  "faturas": [],
  "cobrancas": []
 }

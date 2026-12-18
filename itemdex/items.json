@@ -12952,6 +12952,36 @@
     ]
   },
   {
+    "name": "Ice Lane Sprint Medal",
+    "category": "Rewards",
+    "item_desc": null,
+    "sprite": "/sprites/rewards/randoms/ice-lane-sprint-medal.png?v=mxt5jwj9",
+    "flags": {
+      "conquista": {
+        "enabled": true,
+        "tipo": "premiacao"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": false
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
     "name": "Ice Memory",
     "category": "Hold Items",
     "item_desc": "Um disco de memória com informações de um determinado type. Quando segurado por Silvally muda o type do move Multi-Attack.",

@@ -1,9 +1,16 @@
 {
  "banco": "nendo",
  "nome": "Axl Sterling Boone",
- "saldo": 608,
+ "saldo": 5608,
  "criada": "2036-12-18",
  "movs": [
+  {
+   "id": "2e90bdc04b2c",
+   "t": "Premiação",
+   "i": "Prêmio recebido",
+   "v": 5000,
+   "data": "2036-12-18"
+  },
   {
    "t": "Saldo inicial",
    "i": "Dinheiro que já estava no banco",
@@ -20,14 +27,19 @@
  },
  "principal": true,
  "est": {
-  "ent": 0,
+  "ent": 5000,
   "sai": 0,
   "tomado": 0,
-  "n": 0,
+  "n": 1,
   "pagas": 0,
   "quitados": 0,
   "multas": 0,
-  "mensal": {}
+  "mensal": {
+   "2036-12": {
+    "e": 5000,
+    "s": 0
+   }
+  }
  },
  "cartoes": [],
  "caixinhas": [],

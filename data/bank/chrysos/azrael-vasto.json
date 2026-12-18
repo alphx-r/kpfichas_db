@@ -1,9 +1,17 @@
 {
  "banco": "chrysos",
  "nome": "Azrael Vasto",
- "saldo": 0,
+ "saldo": 3500,
  "criada": "2036-12-18",
- "movs": [],
+ "movs": [
+  {
+   "id": "fcfbd61ea3c9",
+   "t": "Premiação",
+   "i": "Prêmio recebido",
+   "v": 3500,
+   "data": "2036-12-18"
+  }
+ ],
  "emp": null,
  "inicial": {
   "aqui": 0,
@@ -12,14 +20,19 @@
  },
  "principal": false,
  "est": {
-  "ent": 0,
+  "ent": 3500,
   "sai": 0,
   "tomado": 0,
-  "n": 0,
+  "n": 1,
   "pagas": 0,
   "quitados": 0,
   "multas": 0,
-  "mensal": {}
+  "mensal": {
+   "2036-12": {
+    "e": 3500,
+    "s": 0
+   }
+  }
  },
  "cartoes": [
   {

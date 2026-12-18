@@ -21,5 +21,20 @@
   "multas": 0,
   "mensal": {}
  },
- "cartoes": []
+ "cartoes": [],
+ "caixinhas": [
+  {
+   "id": "a1087d36",
+   "nome": "Evolutionary Stone",
+   "tipo": "livre",
+   "prazo": 0,
+   "taxa": 0.005,
+   "saldo": 0,
+   "criada": "2036-12-18",
+   "libera": "",
+   "ult": "2036-12",
+   "rend": 0
+  }
+ ],
+ "cobrancas": []
 }

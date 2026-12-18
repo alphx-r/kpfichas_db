@@ -47,5 +47,7 @@
     {"nome":"Water-type Ribbon","sprite":"ribbons/water-type-ribbon.png"}
   ],
   "pins": [],
-  "randoms": []
+  "randoms": [
+    {"nome":"Ice Lane Sprint Medal","sprite":"randoms/ice-lane-sprint-medal.png"}
+  ]
 }

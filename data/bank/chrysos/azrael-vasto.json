@@ -1,0 +1,37 @@
+{
+ "banco": "chrysos",
+ "nome": "Azrael Vasto",
+ "saldo": 0,
+ "criada": "2036-12-18",
+ "movs": [],
+ "emp": null,
+ "inicial": {
+  "aqui": 0,
+  "resto": 0,
+  "total": 0
+ },
+ "principal": false,
+ "est": {
+  "ent": 0,
+  "sai": 0,
+  "tomado": 0,
+  "n": 0,
+  "pagas": 0,
+  "quitados": 0,
+  "multas": 0,
+  "mensal": {}
+ },
+ "cartoes": [
+  {
+   "id": "27750ae9",
+   "nome": "Cartão principal",
+   "final": "6213",
+   "cor": "ouro",
+   "principal": true,
+   "bloqueado": false,
+   "criado": "2036-12-18"
+  }
+ ],
+ "caixinhas": [],
+ "cobrancas": []
+}

@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-20T01:16:25.562Z",
+ "atualizado_em": "2026-12-20T01:16:36.157Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -549,32 +549,6 @@
     "cor": ""
    },
    "origem": "mapa+wc",
-   "criado_em": "2026-12-20T01:13:44.088Z"
-  },
-  {
-   "id": "monteaether",
-   "nome": "Monte Aether",
-   "sigla": "MOA",
-   "apelidos": [],
-   "tipo": "",
-   "pai": "",
-   "x": null,
-   "y": null,
-   "clima": {
-    "weathercast": true,
-    "camada": "superficie",
-    "altitude": null,
-    "zona": ""
-   },
-   "rolador": {
-    "ativo": false,
-    "grupo": ""
-   },
-   "npc": {
-    "emoji": "",
-    "cor": ""
-   },
-   "origem": "wc",
    "criado_em": "2026-12-20T01:13:44.088Z"
   },
   {

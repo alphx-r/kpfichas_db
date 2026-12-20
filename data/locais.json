@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-20T01:18:22.762Z",
+ "atualizado_em": "2026-12-20T01:18:59.624Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -216,7 +216,7 @@
    "nome": "Duststone Mines",
    "sigla": "DUM",
    "apelidos": [],
-   "tipo": "",
+   "tipo": "especial",
    "pai": "",
    "x": 42.136,
    "y": 68.421,
@@ -236,7 +236,7 @@
    },
    "origem": "rolador",
    "criado_em": "2026-12-20T01:13:44.088Z",
-   "atualizado_em": "2026-12-20T01:16:06.800Z"
+   "atualizado_em": "2026-12-20T01:18:59.624Z"
   },
   {
    "id": "eternalswamp",

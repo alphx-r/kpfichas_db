@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-20T01:15:05.084Z",
+ "atualizado_em": "2026-12-20T01:15:27.360Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -218,8 +218,8 @@
    "apelidos": [],
    "tipo": "",
    "pai": "",
-   "x": null,
-   "y": null,
+   "x": 52.01,
+   "y": 70.08,
    "clima": {
     "weathercast": false,
     "camada": "superficie",
@@ -235,7 +235,8 @@
     "cor": ""
    },
    "origem": "rolador",
-   "criado_em": "2026-12-20T01:13:44.088Z"
+   "criado_em": "2026-12-20T01:13:44.088Z",
+   "atualizado_em": "2026-12-20T01:15:27.360Z"
   },
   {
    "id": "eternalswamp",

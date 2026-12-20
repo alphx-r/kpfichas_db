@@ -1,13 +1,13 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-20T01:14:11.692Z",
+ "atualizado_em": "2026-12-20T01:15:05.084Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
    "nome": "Ambrosia Academy",
    "sigla": "AAY",
    "apelidos": [],
-   "tipo": "",
+   "tipo": "area",
    "pai": "",
    "x": 48.985,
    "y": 78.883,
@@ -27,7 +27,7 @@
    },
    "origem": "wc+rolador",
    "criado_em": "2026-12-20T01:13:44.088Z",
-   "atualizado_em": "2026-12-20T01:14:11.692Z"
+   "atualizado_em": "2026-12-20T01:15:05.084Z"
   },
   {
    "id": "aurorabeach",

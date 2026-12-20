@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-20T01:19:59.733Z",
+ "atualizado_em": "2026-12-20T01:21:17.812Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -1364,7 +1364,7 @@
    "nome": "Z's Farm",
    "sigla": "Z'F",
    "apelidos": [],
-   "tipo": "",
+   "tipo": "area",
    "pai": "",
    "x": 41.16,
    "y": 79.25,
@@ -1384,7 +1384,7 @@
    },
    "origem": "wc+rolador",
    "criado_em": "2026-12-20T01:13:44.088Z",
-   "atualizado_em": "2026-12-20T01:19:59.733Z"
+   "atualizado_em": "2026-12-20T01:21:17.812Z"
   },
   {
    "id": "zarudedome",

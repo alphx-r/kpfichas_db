@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-20T01:17:34.102Z",
+ "atualizado_em": "2026-12-20T01:17:39.911Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -1173,32 +1173,6 @@
     "cor": ""
    },
    "origem": "mapa+rolador",
-   "criado_em": "2026-12-20T01:13:44.088Z"
-  },
-  {
-   "id": "skycrest",
-   "nome": "Skycrest",
-   "sigla": "SKY",
-   "apelidos": [],
-   "tipo": "",
-   "pai": "",
-   "x": null,
-   "y": null,
-   "clima": {
-    "weathercast": true,
-    "camada": "superficie",
-    "altitude": null,
-    "zona": ""
-   },
-   "rolador": {
-    "ativo": false,
-    "grupo": ""
-   },
-   "npc": {
-    "emoji": "",
-    "cor": ""
-   },
-   "origem": "wc",
    "criado_em": "2026-12-20T01:13:44.088Z"
   },
   {

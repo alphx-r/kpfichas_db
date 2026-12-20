@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-20T01:15:37.639Z",
+ "atualizado_em": "2026-12-20T01:16:06.800Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -218,8 +218,8 @@
    "apelidos": [],
    "tipo": "",
    "pai": "",
-   "x": 52.01,
-   "y": 70.08,
+   "x": 42.136,
+   "y": 68.421,
    "clima": {
     "weathercast": false,
     "camada": "superficie",
@@ -236,7 +236,7 @@
    },
    "origem": "rolador",
    "criado_em": "2026-12-20T01:13:44.088Z",
-   "atualizado_em": "2026-12-20T01:15:27.360Z"
+   "atualizado_em": "2026-12-20T01:16:06.800Z"
   },
   {
    "id": "eternalswamp",
@@ -375,8 +375,8 @@
    "apelidos": [],
    "tipo": "",
    "pai": "",
-   "x": 54.51,
-   "y": 74.03,
+   "x": 43.59,
+   "y": 86.474,
    "clima": {
     "weathercast": false,
     "camada": "superficie",
@@ -393,7 +393,7 @@
    },
    "origem": "rolador",
    "criado_em": "2026-12-20T01:13:44.088Z",
-   "atualizado_em": "2026-12-20T01:15:37.639Z"
+   "atualizado_em": "2026-12-20T01:16:06.800Z"
   },
   {
    "id": "krakatown",

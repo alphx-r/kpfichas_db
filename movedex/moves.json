@@ -378,6 +378,19 @@
     "updated_at": "2026-07-04T02:25:43.731+00:00"
   },
   {
+    "name": "aqua-fang",
+    "descricao": "O usuário morde o alvo com presas envoltas em água pressurizada. Tem 10% de chance de fazer o alvo recuar (flinch) e 10% de chance de reduzir a Speed do alvo em 1 estágio, encharcado pelo golpe. É fortalecido por Strong Jaw.",
+    "type": "water",
+    "type2": null,
+    "damage_class": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "contest_style": "tough",
+    "approved": true,
+    "updated_at": "2026-12-20T05:51:45.242Z",
+    "original": true
+  },
+  {
     "name": "aqua-jet",
     "descricao": "Inflicts regular damage with no additional effect.",
     "type": "water",
@@ -9120,6 +9133,19 @@
     "contest_style": "clever",
     "approved": true,
     "updated_at": "2026-11-28T21:38:06.155Z"
+  },
+  {
+    "name": "purging-pyre",
+    "descricao": "O usuário envolve o alvo numa chama lilás de natureza espiritual, que consome a energia de espíritos sem queimar a matéria ao redor. O golpe é super efetivo contra Pokémon do tipo Ghost.",
+    "type": "fire",
+    "type2": null,
+    "damage_class": "special",
+    "power": 75,
+    "accuracy": 100,
+    "contest_style": "beautify",
+    "approved": true,
+    "updated_at": "2026-12-20T05:52:21.826Z",
+    "original": true
   },
   {
     "name": "purify",

@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-20T02:22:02.982Z",
+ "atualizado_em": "2026-12-20T02:22:15.891Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -379,7 +379,7 @@
    "x": 43.59,
    "y": 86.474,
    "clima": {
-    "weathercast": false,
+    "weathercast": true,
     "camada": "superficie",
     "altitude": null,
     "zona": ""
@@ -394,7 +394,7 @@
    },
    "origem": "rolador",
    "criado_em": "2026-12-20T01:13:44.088Z",
-   "atualizado_em": "2026-12-20T01:18:22.762Z"
+   "atualizado_em": "2026-12-20T02:22:15.891Z"
   },
   {
    "id": "krakatown",

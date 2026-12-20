@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-20T01:19:24.748Z",
+ "atualizado_em": "2026-12-20T01:19:59.733Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -1366,8 +1366,8 @@
    "apelidos": [],
    "tipo": "",
    "pai": "",
-   "x": null,
-   "y": null,
+   "x": 41.16,
+   "y": 79.25,
    "clima": {
     "weathercast": true,
     "camada": "superficie",
@@ -1383,7 +1383,8 @@
     "cor": ""
    },
    "origem": "wc+rolador",
-   "criado_em": "2026-12-20T01:13:44.088Z"
+   "criado_em": "2026-12-20T01:13:44.088Z",
+   "atualizado_em": "2026-12-20T01:19:59.733Z"
   },
   {
    "id": "zarudedome",

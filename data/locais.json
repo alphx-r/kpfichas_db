@@ -1,0 +1,1567 @@
+{
+ "versao": 1,
+ "atualizado_em": "2026-12-20T01:13:44.103Z",
+ "importado_por": "Lucas",
+ "locais": [
+  {
+   "id": "ambrosiaacademy",
+   "nome": "Ambrosia Academy",
+   "sigla": "AAY",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "aurorabeach",
+   "nome": "Aurora Beach",
+   "sigla": "AUB",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 67.94,
+   "y": 67.45,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Natureza"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "bittersweetriver",
+   "nome": "Bittersweet River",
+   "sigla": "BST",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 55.89,
+   "y": 65.664,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Natureza"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "blossomvillage",
+   "nome": "Blossom Village",
+   "sigla": "BLV",
+   "apelidos": [],
+   "tipo": "vilarejo",
+   "pai": "",
+   "x": 40.52,
+   "y": 77.778,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "borelletown",
+   "nome": "Borelle Town",
+   "sigla": "BOT",
+   "apelidos": [],
+   "tipo": "vilarejo",
+   "pai": "",
+   "x": 59.9,
+   "y": 30.697,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "briarcliffmansion",
+   "nome": "Briarcliff Mansion",
+   "sigla": "BRM",
+   "apelidos": [],
+   "tipo": "area",
+   "pai": "",
+   "x": 48.51,
+   "y": 48.579,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "brutaljungle",
+   "nome": "Brutal Jungle",
+   "sigla": "BRJ",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 90.85,
+   "y": 61.154,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Natureza"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "coventown",
+   "nome": "Coven Town",
+   "sigla": "CVT",
+   "apelidos": [],
+   "tipo": "cidade",
+   "pai": "",
+   "x": 42.79,
+   "y": 47.641,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": "Temperada"
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "duststonemines",
+   "nome": "Duststone Mines",
+   "sigla": "DUM",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": false,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cavernas e minas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "eternalswamp",
+   "nome": "Eternal Swamp",
+   "sigla": "ENS",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 43.5,
+   "y": 54.258,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Natureza"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "flowrestcity",
+   "nome": "Flowrest City",
+   "sigla": "FLC",
+   "apelidos": [],
+   "tipo": "cidade",
+   "pai": "",
+   "x": 68.02,
+   "y": 45.691,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": "Tropical"
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "glasstower",
+   "nome": "Glass Tower",
+   "sigla": "GLT",
+   "apelidos": [],
+   "tipo": "area",
+   "pai": "",
+   "x": 55.36,
+   "y": 46.703,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "hartfordisland",
+   "nome": "Hartford Island",
+   "sigla": "HFI",
+   "apelidos": [],
+   "tipo": "cidade",
+   "pai": "",
+   "x": 83.93,
+   "y": 53.986,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Ilhas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "koencity",
+   "nome": "Koen City",
+   "sigla": "KOC",
+   "apelidos": [],
+   "tipo": "cidade",
+   "pai": "",
+   "x": 44.29,
+   "y": 80.987,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": "Temperada"
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "🌸",
+    "cor": "#e292fe"
+   },
+   "origem": "mapa+wc+rolador+npc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "koencitydocks",
+   "nome": "Koen City Docks",
+   "sigla": "KCD",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": false,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "krakatown",
+   "nome": "Kraka Town",
+   "sigla": "KRT",
+   "apelidos": [],
+   "tipo": "cidade",
+   "pai": "",
+   "x": 45.99,
+   "y": 44.967,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": "Vulcânica"
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "krakatoavulkan",
+   "nome": "Krakatoa Vulcan",
+   "sigla": "KRV",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 43.66,
+   "y": 40.877,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Natureza"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "laceontown",
+   "nome": "Laceon Town",
+   "sigla": "LCT",
+   "apelidos": [],
+   "tipo": "cidade",
+   "pai": "",
+   "x": 64.65,
+   "y": 67.005,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "luxorvillage",
+   "nome": "Luxor Village",
+   "sigla": "LXV",
+   "apelidos": [],
+   "tipo": "cidade",
+   "pai": "",
+   "x": 58.31,
+   "y": 45.131,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "magmaticcave",
+   "nome": "Magmatic Cave",
+   "sigla": "MAC",
+   "apelidos": [],
+   "tipo": "rota",
+   "pai": "",
+   "x": 42.4,
+   "y": 40.078,
+   "clima": {
+    "weathercast": true,
+    "camada": "subterraneo",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cavernas e minas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "miragecave",
+   "nome": "Mirage Cave",
+   "sigla": "MIC",
+   "apelidos": [],
+   "tipo": "rota",
+   "pai": "",
+   "x": 57.39,
+   "y": 36.169,
+   "clima": {
+    "weathercast": true,
+    "camada": "subterraneo",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "monteaether",
+   "nome": "Monte Aether",
+   "sigla": "MOA",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "wc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "mtaether",
+   "nome": "Mt. Aether",
+   "sigla": "MTA",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 52.17,
+   "y": 49.197,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "mtolympus",
+   "nome": "Mt. Olympus",
+   "sigla": "MTO",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "wc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "nendoregion",
+   "nome": "Nendo Region",
+   "sigla": "NER",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": false,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "♾️",
+    "cor": "#926a9a"
+   },
+   "origem": "npc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "neotechland",
+   "nome": "Neo Techland",
+   "sigla": "NEO",
+   "apelidos": [],
+   "tipo": "cidade",
+   "pai": "",
+   "x": 46.99,
+   "y": 57.467,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "🌃",
+    "cor": "#0f072c"
+   },
+   "origem": "mapa+wc+rolador+npc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "olympusstairway",
+   "nome": "Olympus Stairway",
+   "sigla": "OLS",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "wc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "progenituscamp",
+   "nome": "Progenitus Camp",
+   "sigla": "PGC",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "wc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota1",
+   "nome": "Rota 1",
+   "sigla": "R1",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 49.18,
+   "y": 72.873,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota10",
+   "nome": "Rota 10",
+   "sigla": "R10",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 57.78,
+   "y": 51.106,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota11",
+   "nome": "Rota 11",
+   "sigla": "R11",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 62.13,
+   "y": 50.867,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota12",
+   "nome": "Rota 12",
+   "sigla": "R12",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 67.05,
+   "y": 41.263,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota13",
+   "nome": "Rota 13",
+   "sigla": "R13",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 59.83,
+   "y": 35.091,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota14",
+   "nome": "Rota 14",
+   "sigla": "R14",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 66.55,
+   "y": 13.637,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota15",
+   "nome": "Rota 15",
+   "sigla": "R15",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 60.63,
+   "y": 83.777,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota16",
+   "nome": "Rota 16",
+   "sigla": "R16",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 73.43,
+   "y": 38.523,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota17",
+   "nome": "Rota 17",
+   "sigla": "R17",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 77.44,
+   "y": 55.319,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota18",
+   "nome": "Rota 18",
+   "sigla": "R18",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 88.67,
+   "y": 50.9,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota19",
+   "nome": "Rota 19",
+   "sigla": "R19",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 58.79,
+   "y": 64.314,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota2",
+   "nome": "Rota 2",
+   "sigla": "R2",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 51.89,
+   "y": 57.566,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota20",
+   "nome": "Rota 20",
+   "sigla": "R20",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 41.81,
+   "y": 77.473,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota3",
+   "nome": "Rota 3",
+   "sigla": "R3",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 52.3,
+   "y": 45.872,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota4",
+   "nome": "Rota 4",
+   "sigla": "R4",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 53.87,
+   "y": 43.913,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota5",
+   "nome": "Rota 5",
+   "sigla": "R5",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 59.07,
+   "y": 40.621,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota6",
+   "nome": "Rota 6",
+   "sigla": "R6",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 43.53,
+   "y": 56.718,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota7",
+   "nome": "Rota 7",
+   "sigla": "R7",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 46.25,
+   "y": 52.99,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota8",
+   "nome": "Rota 8",
+   "sigla": "R8",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 46.21,
+   "y": 48.711,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rota9",
+   "nome": "Rota 9",
+   "sigla": "R9",
+   "apelidos": [],
+   "tipo": "dungeon",
+   "pai": "",
+   "x": 41.99,
+   "y": 43.617,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Rotas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "rushcave",
+   "nome": "Rush Cave",
+   "sigla": "RUC",
+   "apelidos": [],
+   "tipo": "rota",
+   "pai": "",
+   "x": 45.29,
+   "y": 67.795,
+   "clima": {
+    "weathercast": true,
+    "camada": "subterraneo",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cavernas e minas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "shallowvalley",
+   "nome": "Shallow Valley",
+   "sigla": "SHV",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 51.21,
+   "y": 40.852,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Natureza"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "skycrest",
+   "nome": "Skycrest",
+   "sigla": "SKY",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "wc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "soulforest",
+   "nome": "Soul Forest",
+   "sigla": "SOF",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 46.38,
+   "y": 50.637,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Natureza"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "steefolcave",
+   "nome": "Steefol Cave",
+   "sigla": "STC",
+   "apelidos": [],
+   "tipo": "rota",
+   "pai": "",
+   "x": 68.48,
+   "y": 36.704,
+   "clima": {
+    "weathercast": true,
+    "camada": "subterraneo",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "temperatureforest",
+   "nome": "Temperature Forest",
+   "sigla": "TPF",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 65.56,
+   "y": 39.124,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Natureza"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "trulyceisle",
+   "nome": "Trulyce Isle",
+   "sigla": "TRI",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 57.02,
+   "y": 13.842,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Ilhas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "twinlake",
+   "nome": "Twinlake",
+   "sigla": "TWL",
+   "apelidos": [],
+   "tipo": "especial",
+   "pai": "",
+   "x": 57.3,
+   "y": 59.87,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Natureza"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "wiltshiretown",
+   "nome": "Wiltshire Town",
+   "sigla": "WST",
+   "apelidos": [],
+   "tipo": "cidade",
+   "pai": "",
+   "x": 44.3,
+   "y": 71.91,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "⛏️",
+    "cor": "#ae804c"
+   },
+   "origem": "mapa+wc+rolador+npc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "yukoncity",
+   "nome": "Yukon City",
+   "sigla": "YKC",
+   "apelidos": [],
+   "tipo": "cidade",
+   "pai": "",
+   "x": 61.43,
+   "y": 22.607,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": "Cidades e vilas"
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "zsfarm",
+   "nome": "Z's Farm",
+   "sigla": "Z'F",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": true,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "wc+rolador",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "zarudedome",
+   "nome": "Zarude's Dome",
+   "sigla": "ZAD",
+   "apelidos": [],
+   "tipo": "area",
+   "pai": "",
+   "x": 61.86,
+   "y": 46.621,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa+wc",
+   "criado_em": "2026-12-20T01:13:44.088Z"
+  }
+ ]
+}

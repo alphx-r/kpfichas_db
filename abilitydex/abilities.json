@@ -1147,6 +1147,12 @@
     "ab_desc": "Redirects single-target Water moves to this Pokémon where possible.  Absorbs Water moves, raising Special Attack one stage."
   },
   {
+    "name": "stormblaze",
+    "ab_desc": "Os golpes dos tipos Fire e Electric do Pokémon causam 20% a mais de dano, e ele não sofre dano de recuo ao usá-los.",
+    "approved": false,
+    "original": true
+  },
+  {
     "name": "strong-jaw",
     "ab_desc": "Strengthens biting moves to 1.5× their power."
   },

@@ -1,5 +1,17 @@
 [
  {
+  "id": "0bbf461f58fee86e283190bf49294c33a0182f9e167e87c962c22d3fd6ea3473",
+  "cifra": "YXBA2DXLihJPGL/fECTl5XQl7i3boSG8hXidKrxTJdBYUWrmYuCMfF7/dGmMcbeli2bJd3sEo0XN4lAzbIiMPNp6TttWAKEJ2E9zHzYMFh948tfjgd5po/E=",
+  "valor": 1,
+  "max_usos": 1,
+  "expira": "",
+  "nota": "Teste",
+  "para": "Zach",
+  "revogada": false,
+  "criada": "2026-12-21T20:40:04.030Z",
+  "por": []
+ },
+ {
   "id": "d1537f8036373c09330d89bb2a653119b6e52ff055d9347ce893b992b447ad35",
   "cifra": "zYTc6Q7YlnFM7Lv86XAwrujm84dz/K5GpXFBuwFZ1RiocrVyI7vYZjuUcW13UYTBWh6nt0YIHTjcTAEIjj8FWy/Cbf6uxQgDeEUjKO9B5Yp46NShQ0VcHms=",
   "valor": 1000,

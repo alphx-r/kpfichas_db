@@ -516,7 +516,8 @@
   },
   {
     "name": "incandescence",
-    "ab_desc": "Aumenta o Sp. Attack do usuário caso ele seja atingido por um golpe do tipo elétrico ou luz."
+    "ab_desc": "Quando o Pokémon é atingido por um golpe de contato, tem 30% de chance de reduzir a Accuracy do atacante em 1 estágio, ofuscado pelo clarão.",
+    "approved": false
   },
   {
     "name": "infiltrator",

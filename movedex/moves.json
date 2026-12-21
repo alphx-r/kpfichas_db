@@ -6174,6 +6174,19 @@
     "updated_at": "2026-07-04T02:20:35.638+00:00"
   },
   {
+    "name": "kindling-bolt",
+    "descricao": "O usuário investe envolto em chamas e faíscas geradas pela própria corrida. O golpe é do tipo Fire, mas também conta como Electric no cálculo de efetividade (como o Flying Press). Tem 10% de chance de queimar ou paralisar o alvo.",
+    "type": "fire",
+    "type2": null,
+    "damage_class": "physical",
+    "power": 85,
+    "accuracy": 95,
+    "contest_style": "cool",
+    "approved": true,
+    "updated_at": "2026-12-21T04:30:13.762Z",
+    "original": true
+  },
+  {
     "name": "kinesis",
     "descricao": "Lowers the target’s accuracy by one stage.",
     "type": "psychic",

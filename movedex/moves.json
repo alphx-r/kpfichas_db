@@ -5087,6 +5087,19 @@
     "updated_at": "2026-10-12T04:55:16.944+00:00"
   },
   {
+    "name": "halo-distortion",
+    "descricao": "O usuário pisca um halo de luz que distorce a própria imagem, dando a impressão de que se teletransportou. O clarão atinge o alvo e tem 20% de chance de deixá-lo confuso.",
+    "type": "light",
+    "type2": null,
+    "damage_class": "special",
+    "power": 60,
+    "accuracy": 100,
+    "contest_style": "clever",
+    "approved": true,
+    "updated_at": "2026-12-21T02:42:30.776Z",
+    "original": true
+  },
+  {
     "name": "hammer-arm",
     "descricao": "Lowers user’s Speed by one stage.",
     "type": "fighting",

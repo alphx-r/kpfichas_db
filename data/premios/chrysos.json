@@ -65,7 +65,7 @@
   "max_usos": 1,
   "expira": "",
   "nota": "1st Place - Borelle's Ice Lane Sprint",
-  "revogada": false,
+  "revogada": true,
   "criada": "2026-12-18T02:54:39.005Z",
   "por": []
  }

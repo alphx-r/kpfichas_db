@@ -1,5 +1,17 @@
 [
  {
+  "id": "57813714558f818b001029ce35ddf5fb6c3795c82213fa76fdc61d5cfe2d9ff5",
+  "cifra": "0dEUzLIJh+4jzLv5E4U+n8Y2s8r2DBIoGod2kEPJD5sJeJc2SL0hi4n3OQaeM5hSJXQMZvBqTBDFX079nhSXMdbivfCyPSgDWfrB8YyBxUxPosZEdbV53+U=",
+  "valor": 500,
+  "max_usos": 1,
+  "expira": "",
+  "nota": "",
+  "para": "Lily Blair",
+  "revogada": false,
+  "criada": "2026-12-21T20:41:50.600Z",
+  "por": []
+ },
+ {
   "id": "0bbf461f58fee86e283190bf49294c33a0182f9e167e87c962c22d3fd6ea3473",
   "cifra": "YXBA2DXLihJPGL/fECTl5XQl7i3boSG8hXidKrxTJdBYUWrmYuCMfF7/dGmMcbeli2bJd3sEo0XN4lAzbIiMPNp6TttWAKEJ2E9zHzYMFh948tfjgd5po/E=",
   "valor": 1,

@@ -56,7 +56,7 @@
   "max_usos": 1,
   "expira": "",
   "nota": "",
-  "revogada": false,
+  "revogada": true,
   "criada": "2026-12-18T02:56:03.778Z",
   "por": []
  },

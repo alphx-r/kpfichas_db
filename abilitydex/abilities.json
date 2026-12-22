@@ -649,6 +649,12 @@
     "ab_desc": ""
   },
   {
+    "name": "luminous-body",
+    "ab_desc": "Recebe 25% menos dano de ataques físicos. Não sofre efeitos de contato, mesmo de golpes que os tenham.",
+    "approved": false,
+    "original": true
+  },
+  {
     "name": "lunchbox",
     "ab_desc": ""
   },
@@ -968,6 +974,12 @@
   {
     "name": "reckless",
     "ab_desc": "Strengthens recoil moves to 1.2× their power."
+  },
+  {
+    "name": "refraction-core",
+    "ab_desc": "Quando atingido, o Sp. Def aumenta em 1 estágio. O corpo fica mais iluminado quando isso acontece.",
+    "approved": false,
+    "original": true
   },
   {
     "name": "refrigerate",

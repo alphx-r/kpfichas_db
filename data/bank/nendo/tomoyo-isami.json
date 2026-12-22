@@ -1,0 +1,35 @@
+{
+ "banco": "nendo",
+ "nome": "Tomoyo Isami",
+ "saldo": 690,
+ "criada": "2036-12-22",
+ "movs": [
+  {
+   "t": "Saldo inicial",
+   "i": "Dinheiro que já estava no banco",
+   "v": 690,
+   "data": "2036-12-22"
+  }
+ ],
+ "emp": null,
+ "inicial": {
+  "aqui": 690,
+  "resto": 0,
+  "total": 690
+ },
+ "principal": false,
+ "est": {
+  "ent": 0,
+  "sai": 0,
+  "tomado": 0,
+  "n": 0,
+  "pagas": 0,
+  "quitados": 0,
+  "multas": 0,
+  "mensal": {}
+ },
+ "cartoes": [],
+ "caixinhas": [],
+ "faturas": [],
+ "cobrancas": []
+}

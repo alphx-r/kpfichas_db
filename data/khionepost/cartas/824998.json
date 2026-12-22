@@ -1,0 +1,24 @@
+{
+  "id": 824998,
+  "criada": "2026-12-22T10:57:20.220Z",
+  "carta": {
+    "kind": "pc",
+    "from": "Lily Blair",
+    "place": "Koen City",
+    "to": "Papai Noel",
+    "frame": "vermelha",
+    "gar": "azevinho",
+    "ink": "Caveat",
+    "date": "2026-12-22",
+    "greet": "Querido Papai Noel,",
+    "close": "Com amor,",
+    "stickers": [],
+    "blocks": [
+      {
+        "t": "text",
+        "v": "Como o senhor está? Espero que esteja bem! Esse ano eu gostaria de pedir o senhor uma ajudinha com a minha aventura para se tornar uma arqueóloga pokémon! Eu queria que o senhor trouxesse algo diferente como um pokémon antigo que eu nunca tenha visto, ou um mapa para uma ruína antiga a ser explorada, um lugar cheio de história. Isso me ajudaria muito e me deixaria muito animada! E eu prometo continuar sendo uma boa menina nos próximos anos! "
+      }
+    ],
+    "id": "l1797937038425"
+  }
+}

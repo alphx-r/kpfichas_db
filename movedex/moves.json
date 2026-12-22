@@ -8659,6 +8659,19 @@
     "updated_at": "2026-10-12T04:55:16.944+00:00"
   },
   {
+    "name": "pollination",
+    "descricao": "O usuário espalha pólen adocicado pelo próprio lado do campo. Durante 5 turnos, o usuário e os aliados em campo recuperam 1/16 do HP máximo ao fim de cada turno. Pokémon dos tipos Grass e Scent recuperam 1/8.",
+    "type": "bug",
+    "type2": null,
+    "damage_class": "status",
+    "power": null,
+    "accuracy": 101,
+    "contest_style": "cute",
+    "approved": true,
+    "updated_at": "2026-12-22T20:40:24.125Z",
+    "original": true
+  },
+  {
     "name": "poltergeist",
     "descricao": "Inflicts regular damage with no additional effect.",
     "type": "ghost",
@@ -9173,6 +9186,19 @@
     "is_tm": false,
     "tm_number": null,
     "updated_at": "2026-07-04T02:20:47.467+00:00"
+  },
+  {
+    "name": "pure-aroma",
+    "descricao": "O usuário libera seu aroma mais puro, uma névoa doce que fere o alvo e limpa o próprio corpo. Depois de atacar, o usuário é curado de qualquer condição de status não volátil (veneno, paralisia, queimadura, sono ou congelamento).",
+    "type": "scent",
+    "type2": null,
+    "damage_class": "special",
+    "power": 90,
+    "accuracy": 100,
+    "contest_style": "beautify",
+    "approved": true,
+    "updated_at": "2026-12-22T21:03:14.623Z",
+    "original": true
   },
   {
     "name": "pure-focus",
@@ -9708,6 +9734,19 @@
     "is_tm": true,
     "tm_number": 172,
     "updated_at": "2026-10-12T04:55:16.944+00:00"
+  },
+  {
+    "name": "roar-of-forest",
+    "descricao": "Um rugido dracônico que carrega o perfume da floresta e o espalha por todo o lado adversário. 20% de chance de reduzir o Sp. Defense de cada alvo em 1 estágio. Atinge todos os adversários.",
+    "type": "dragon",
+    "type2": null,
+    "damage_class": "special",
+    "power": 90,
+    "accuracy": 95,
+    "contest_style": "tough",
+    "approved": true,
+    "updated_at": "2026-12-22T20:33:57.045Z",
+    "original": true
   },
   {
     "name": "roar-of-time",

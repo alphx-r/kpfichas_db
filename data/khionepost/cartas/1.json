@@ -1,0 +1,57 @@
+{
+  "id": 1,
+  "criada": "2026-12-22T06:27:50.983Z",
+  "carta": {
+    "kind": "pc",
+    "from": "Zach",
+    "place": "Z's Farm",
+    "to": "Papai Noel",
+    "frame": "mista",
+    "gar": "azevinho",
+    "ink": "Caveat",
+    "date": "2026-12-22",
+    "greet": "Querido Papai Noel,",
+    "close": "Com carinho,",
+    "stickers": [
+      {
+        "e": "613",
+        "x": 88.58889454915945,
+        "y": 29.726955450626154
+      },
+      {
+        "e": "459",
+        "x": 81.49291300830062,
+        "y": 33.011701909258875
+      },
+      {
+        "e": "872",
+        "x": 91.27386053759253,
+        "y": 34.32560049271196
+      }
+    ],
+    "blocks": [
+      {
+        "t": "text",
+        "v": "faz bastante tempo que escrevi para você, não é? \nQueria agradecer pelo Sprigatito ganho na Ambrosia ano passado, mas esse ano queria algo diferente... Se for possível."
+      },
+      {
+        "t": "wish",
+        "items": [
+          {
+            "v": "Amulet Coin",
+            "n": 2
+          },
+          {
+            "v": "Shiny Charm",
+            "n": 3
+          },
+          {
+            "v": "Z Shard",
+            "n": 3
+          }
+        ]
+      }
+    ],
+    "id": "l1797920869593"
+  }
+}

@@ -891,8 +891,8 @@
   },
   {
     "name": "purifier",
-    "ab_desc": "Os ataques do Pokémon causam 30% de dano adicional em alvos sob qualquer condição de status, mas curam as condições após.",
-    "approved": false,
+    "ab_desc": "Os ataques do Pokémon causam 30% de dano adicional em alvos sob uma condição de status não volátil (veneno, paralisia, queimadura, sono ou congelamento). Ao fim do golpe, essa condição é curada. Condições causadas pelo próprio golpe não são curadas.",
+    "approved": true,
     "original": true
   },
   {
@@ -1132,12 +1132,6 @@
     "ab_desc": "Boosts the Speed stat drastically when the Pokémon is hit by a Fire- or Water-type move."
   },
   {
-    "name": "steel-plumage",
-    "ab_desc": "O Pokémon recebe 25% menos dano de golpes físicos, e quem o atinge com um golpe de contato perde 1/16 do HP.",
-    "approved": false,
-    "original": true
-  },
-  {
     "name": "steelworker",
     "ab_desc": "This Pokémon's Steel moves have 1.5× power."
   },
@@ -1153,12 +1147,6 @@
   {
     "name": "sticky-hold",
     "ab_desc": "Prevents a held item from being removed by other Pokémon."
-  },
-  {
-    "name": "stoic-gaze",
-    "ab_desc": "O Pokémon é imune a Flinch. Intimidate não o afeta e ainda aumenta seu Attack em 1 estágio.",
-    "approved": false,
-    "original": true
   },
   {
     "name": "storm-drain",

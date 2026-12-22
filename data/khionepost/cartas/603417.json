@@ -1,0 +1,57 @@
+{
+  "id": 603417,
+  "criada": "2026-12-22T12:02:24.736Z",
+  "carta": {
+    "kind": "pc",
+    "from": "Theodora Lykáon",
+    "place": "Wiltshire",
+    "to": "Papai Noel",
+    "frame": "vermelha",
+    "gar": "azevinho",
+    "ink": "Kalam",
+    "date": "2026-12-22",
+    "greet": "Querido Papai Noel,",
+    "close": "Com carinho,",
+    "stickers": [
+      {
+        "e": "234",
+        "x": 89.52716658977758,
+        "y": 24.350096110648366
+      },
+      {
+        "e": "234",
+        "x": 11.40010303646182,
+        "y": 23.394609403832177
+      },
+      {
+        "e": "613",
+        "x": 92.80949012403357,
+        "y": 86.19401426025148
+      }
+    ],
+    "blocks": [
+      {
+        "t": "text",
+        "v": "esse ano muita coisa mudou na minha vida, pude conhecer ainda mais de Nendo, finalmente estou buscando meu sonhos."
+      },
+      {
+        "t": "wish",
+        "items": [
+          {
+            "v": "Que o senhor conecte as Native Shards que possuo.",
+            "n": 3
+          },
+          {
+            "v": "Uma fofinha Shiny Goomy.",
+            "n": 2
+          },
+          {
+            "v": "Que me revele o segredo da Mysterious Stone.",
+            "n": 1
+          }
+        ]
+      }
+    ],
+    "id": "l1797940943528"
+  }
+}

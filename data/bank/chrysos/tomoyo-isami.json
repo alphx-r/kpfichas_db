@@ -1,9 +1,16 @@
 {
  "banco": "chrysos",
  "nome": "Tomoyo Isami",
- "saldo": 2000,
+ "saldo": 0,
  "criada": "2036-12-22",
  "movs": [
+  {
+   "id": "724c8cb1c788",
+   "t": "Caixinha · Para meus doces",
+   "i": "Guardado",
+   "v": -2000,
+   "data": "2036-12-22"
+  },
   {
    "t": "Saldo inicial",
    "i": "Dinheiro que já estava no banco",
@@ -41,7 +48,20 @@
    "criado": "2036-12-22"
   }
  ],
- "caixinhas": [],
+ "caixinhas": [
+  {
+   "id": "65d7c545",
+   "nome": "Para meus doces",
+   "tipo": "livre",
+   "prazo": 0,
+   "taxa": 0.01,
+   "saldo": 2000,
+   "criada": "2036-12-22",
+   "libera": "",
+   "ult": "2036-12",
+   "rend": 0
+  }
+ ],
  "faturas": [],
  "cobrancas": []
 }

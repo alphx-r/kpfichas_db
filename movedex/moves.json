@@ -489,6 +489,19 @@
     "tm_number": null
   },
   {
+    "name": "aroma-cannon",
+    "descricao": "O usuário dispara uma esfera de aroma comprimido contra o alvo. 30% de chance de reduzir o Sp. Attack do alvo em 1 estágio.",
+    "type": "scent",
+    "type2": null,
+    "damage_class": "",
+    "power": 100,
+    "accuracy": 90,
+    "contest_style": "beautify",
+    "approved": true,
+    "updated_at": "2026-12-22T20:25:04.009Z",
+    "original": true
+  },
+  {
     "name": "aromatherapy",
     "descricao": "Cures the entire party of major status effects.",
     "type": "grass",
@@ -8355,6 +8368,19 @@
     "updated_at": "2026-11-22T13:57:30.239Z",
     "is_tm": false,
     "tm_number": null
+  },
+  {
+    "name": "perfume-wing",
+    "descricao": "O usuário libera uma fragrância cortante pelas asas, que fere o alvo. 30% de chance de deixar o alvo confuso.",
+    "type": "scent",
+    "type2": null,
+    "damage_class": "special",
+    "power": 70,
+    "accuracy": 100,
+    "contest_style": "beautify",
+    "approved": true,
+    "updated_at": "2026-12-22T20:25:46.756Z",
+    "original": true
   },
   {
     "name": "perish-song",

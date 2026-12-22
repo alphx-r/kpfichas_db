@@ -1,0 +1,114 @@
+{
+  "id": 548141,
+  "criada": "2026-12-22T12:10:39.978Z",
+  "carta": {
+    "kind": "pc",
+    "from": "Tomoyo Isami",
+    "place": "Koen",
+    "to": "Papai Noel",
+    "frame": "azul",
+    "gar": "luzes",
+    "ink": "Caveat",
+    "date": "2026-12-22",
+    "greet": "Alola Papai Noel-chan!",
+    "close": "Com muita energia e felicade,",
+    "stickers": [
+      {
+        "e": "459",
+        "x": 15.100753200984196,
+        "y": 21.61715515220102
+      },
+      {
+        "e": "459",
+        "x": 10.71452777822976,
+        "y": 26.46200861564431
+      },
+      {
+        "e": "459",
+        "x": 81.82928232564134,
+        "y": 27.714648405929797
+      },
+      {
+        "e": "459",
+        "x": 18.451521883190928,
+        "y": 26.472030158801125
+      },
+      {
+        "e": "459",
+        "x": 89.44487321025069,
+        "y": 28.267054678834196
+      },
+      {
+        "e": "459",
+        "x": 85.15981128477524,
+        "y": 19.130355873772352
+      },
+      {
+        "e": "459",
+        "x": 85.64940421583248,
+        "y": 24.18616749890403
+      },
+      {
+        "e": "459",
+        "x": 20.513410016403657,
+        "y": 18.221154342183176
+      },
+      {
+        "e": "234",
+        "x": 5.471210369387237,
+        "y": 46.36712991500679
+      },
+      {
+        "e": "234",
+        "x": 95.6042809882276,
+        "y": 67.62834327075251
+      },
+      {
+        "e": "234",
+        "x": 94.59662606508763,
+        "y": 45.70965801629382
+      },
+      {
+        "e": "234",
+        "x": 5.665202671737094,
+        "y": 35.08884529164992
+      },
+      {
+        "e": "234",
+        "x": 94.36231820098946,
+        "y": 56.90550956777941
+      },
+      {
+        "e": "234",
+        "x": 94.26473674839542,
+        "y": 35.33299365115138
+      },
+      {
+        "e": "234",
+        "x": 6.824556016682026,
+        "y": 68.32556754353189
+      },
+      {
+        "e": "234",
+        "x": 6.4306130435357725,
+        "y": 56.27822620860873
+      }
+    ],
+    "blocks": [
+      {
+        "t": "text",
+        "v": "Eu estou em Nendo e a cada dia estou absolutamente mais e mais e mais feliz! Eu nem sei mesmo o que eu posso pedir para agradecer tudo de bom que esse lugar tem. Então eu vou pedir algo bem diferente, é muito incrível mas dizem que é super difícil de achar. De onde eu vim existem alguns e até usam um movimento super especial! Eu gostaria de ter um parceiro incrível destes ao meu lado."
+      },
+      {
+        "t": "wish",
+        "items": [
+          {
+            "v": "Um(a) Eevee",
+            "n": 3
+          }
+        ]
+      }
+    ],
+    "id": "l1797941438690"
+  }
+}

@@ -1313,6 +1313,12 @@
     "ab_desc": "O pokémon que possui essa habilidade não pode sofrer alterações de seus atributos por ataques em efeitos primários e secundários."
   },
   {
+    "name": "valor-bloom",
+    "ab_desc": "Ao receber dano de um golpe, ou quando um aliado é derrotado, o Pokémon muda para a Forma Bélica até sair de campo ou a batalha terminar.",
+    "approved": true,
+    "original": true
+  },
+  {
     "name": "vessel-of-ruin",
     "ab_desc": "Lowers Special Attack of all Pokémon except itself."
   },

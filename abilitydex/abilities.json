@@ -50,6 +50,12 @@
     "approved": true
   },
   {
+    "name": "aroma-absorb",
+    "ab_desc": "O Pokémon não recebe dano de golpes Scent e, quando é atingido por um, recupera 1/4 do HP máximo.",
+    "approved": false,
+    "original": true
+  },
+  {
     "name": "aroma-veil",
     "ab_desc": "Evita que os Pokémon com esta habilidade e seus aliados (incluindo aliados não adjacentes) sejam afetados por Taunt, Torment, Encore, Disable, Cursed Body, Heal Block, Infatuation e Confusion.",
     "approved": true
@@ -251,6 +257,12 @@
     "ab_desc": "Creates a mysterious air current, which cannot be replaced and causes moves to never be super effective against Flying Pokémon."
   },
   {
+    "name": "dense-musk",
+    "ab_desc": "O Pokémon recebe metade do dano de golpes Flying.",
+    "approved": false,
+    "original": true
+  },
+  {
     "name": "desolate-land",
     "ab_desc": "Creates extremely harsh sunlight, which has all the properties of Sunny Day, cannot be replaced, and causes damaging Water moves to fail."
   },
@@ -399,7 +411,8 @@
   {
     "name": "glam-voice",
     "ab_desc": "Todos os movimentos baseados em som se tornam Fairy-type moves.",
-    "approved": true
+    "approved": true,
+    "original": true
   },
   {
     "name": "gluttony",
@@ -472,7 +485,8 @@
   {
     "name": "honey-gather",
     "ab_desc": "Fora de Batalha. Uma vez por dia, pode encontrar Honey ao fim de batalhas em que participou, para isso deve rolar 1d100 para encontrar item. A chance de encontrar o mel começa em 5% do LVL 1 a 10, e aumenta em +5% a cada 10 níveis, fechando em 50% de chance quando o Pokémon for nível 91~100. Caso o Pokémon possua algum item (Hold Item) não poderá usar a Ability.",
-    "approved": true
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "hospitality",
@@ -809,6 +823,12 @@
   {
     "name": "perception",
     "ab_desc": ""
+  },
+  {
+    "name": "perfumate",
+    "ab_desc": "Os golpes Normal do Pokémon viram golpes Scent e causam 20% a mais de dano.",
+    "approved": false,
+    "original": true
   },
   {
     "name": "perish-body",
@@ -1173,6 +1193,12 @@
     "ab_desc": "Prevents a held item from being removed by other Pokémon."
   },
   {
+    "name": "stoic-gaze",
+    "ab_desc": "O Pokémon é imune a Flinch. Intimidate não o afeta e ainda aumenta seu Attack em 1 estágio.",
+    "approved": false,
+    "original": true
+  },
+  {
     "name": "storm-drain",
     "ab_desc": "Redirects single-target Water moves to this Pokémon where possible.  Absorbs Water moves, raising Special Attack one stage."
   },
@@ -1193,6 +1219,12 @@
   {
     "name": "suction-cups",
     "ab_desc": "Prevents being forced out of battle by other Pokémon's moves."
+  },
+  {
+    "name": "sugar-rush",
+    "ab_desc": "A Speed do Pokémon sobe em 1 estágio quando ele consome uma Berry.",
+    "approved": false,
+    "original": true
   },
   {
     "name": "super-luck",

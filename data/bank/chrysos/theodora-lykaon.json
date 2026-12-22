@@ -1,9 +1,16 @@
 {
  "banco": "chrysos",
  "nome": "Theodora Lykáon",
- "saldo": 2642,
+ "saldo": 642,
  "criada": "2036-12-22",
  "movs": [
+  {
+   "id": "e2155c96d000",
+   "t": "Caixinha · Para render",
+   "i": "Guardado",
+   "v": -2000,
+   "data": "2036-12-22"
+  },
   {
    "t": "Saldo inicial",
    "i": "Dinheiro que já estava no banco",
@@ -40,7 +47,20 @@
    "criado": "2036-12-22"
   }
  ],
- "caixinhas": [],
+ "caixinhas": [
+  {
+   "id": "86e58bf7",
+   "nome": "Para render",
+   "tipo": "travada",
+   "prazo": 12,
+   "taxa": 0.03,
+   "saldo": 2000,
+   "criada": "2036-12-22",
+   "libera": "2037-12-22",
+   "ult": "2036-12",
+   "rend": 0
+  }
+ ],
  "faturas": [],
  "cobrancas": []
 }

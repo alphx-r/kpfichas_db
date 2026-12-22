@@ -1,0 +1,101 @@
+{
+  "id": 572648,
+  "criada": "2026-12-22T13:01:36.237Z",
+  "carta": {
+    "kind": "pc",
+    "from": "Axl Sterling Boone",
+    "place": "Wiltshire Town",
+    "to": "Papai Noel",
+    "frame": "mista",
+    "gar": "azevinho",
+    "ink": "Kalam",
+    "date": "2026-12-22",
+    "greet": "Oi, fiquei sabendo que te chamam de Bom Velhinho",
+    "close": "Com amor e admiração,",
+    "stickers": [
+      {
+        "e": "459",
+        "x": 66.94915254237289,
+        "y": 75.89839508959764
+      },
+      {
+        "e": "459",
+        "x": 61.016949152542374,
+        "y": 89.34190388735841
+      },
+      {
+        "e": "459",
+        "x": 83.70998116760828,
+        "y": 44.48099297336617
+      },
+      {
+        "e": "459",
+        "x": 87.75894538606403,
+        "y": 62.25361095882557
+      },
+      {
+        "e": "459",
+        "x": 88.51224105461392,
+        "y": 4.624463865329421
+      },
+      {
+        "e": "459",
+        "x": 73.82297551789077,
+        "y": 55.947198125275456
+      },
+      {
+        "e": "459",
+        "x": 72.59887005649718,
+        "y": 3.5925054016575837
+      },
+      {
+        "e": "459",
+        "x": 12.61770244821092,
+        "y": 6.138002945381448
+      },
+      {
+        "e": "459",
+        "x": 85.68738229755178,
+        "y": 84.40631931231437
+      },
+      {
+        "e": "220",
+        "x": 82.39171374764595,
+        "y": 30.239966174694782
+      },
+      {
+        "e": "363",
+        "x": 87.94726930320151,
+        "y": 27.85499550309769
+      }
+    ],
+    "blocks": [
+      {
+        "t": "text",
+        "v": "Este ano eu iniciei minha jornada exatamente aos 10 anos. Legal, né? Não esperei muito como os outros fazem. Estudei bastante na Ambrosia, aprendi muita coisa e ganhei muitos prêmios. Conheci muitos amigos Pokémon e os treinei bastante. Se o senhor visse como eles ficaram fortes! Eu gostaria que o senhor me desse um novo amigo Pokémon do tipo grama que eu ainda não tenho… Vi que o Zach, um menino que conheci possui uma gatinha de grama chamada Sprigatito. Eu gostaria de ter a minha também. Se não der, ficarei feliz em receber um novo amigo pra cuidar que também seja de grama como os que vou escrever na lista abaixo pra você… 🥹 "
+      },
+      {
+        "t": "wish",
+        "items": [
+          {
+            "v": "Sprigatito Shiny",
+            "n": 3
+          },
+          {
+            "v": "Bulbasaur Shiny",
+            "n": 2
+          },
+          {
+            "v": "Turtwig Shiny",
+            "n": 1
+          },
+          {
+            "v": "Mow Rotom",
+            "n": 1
+          }
+        ]
+      }
+    ],
+    "id": "l1797944494523"
+  }
+}

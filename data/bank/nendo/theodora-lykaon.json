@@ -1,0 +1,28 @@
+{
+ "banco": "nendo",
+ "nome": "Theodora Lykáon",
+ "saldo": 0,
+ "criada": "2036-12-22",
+ "movs": [],
+ "emp": null,
+ "inicial": {
+  "aqui": 0,
+  "resto": 0,
+  "total": 0
+ },
+ "principal": false,
+ "est": {
+  "ent": 0,
+  "sai": 0,
+  "tomado": 0,
+  "n": 0,
+  "pagas": 0,
+  "quitados": 0,
+  "multas": 0,
+  "mensal": {}
+ },
+ "cartoes": [],
+ "caixinhas": [],
+ "faturas": [],
+ "cobrancas": []
+}

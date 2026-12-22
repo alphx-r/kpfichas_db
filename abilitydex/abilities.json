@@ -137,6 +137,12 @@
     "approved": true
   },
   {
+    "name": "clarity-aura",
+    "ab_desc": "Em campo, protege os Pokémon presentes contra Sleep e Confusion, e pode acalmar Pokémon furiosos.",
+    "approved": false,
+    "original": true
+  },
+  {
     "name": "clear-body",
     "ab_desc": "Evita a redução de Stats causada por movimentos e habilidades de outros Pokémon (como Scary Face e Intimidate), incluindo Sticky Web. Clear Body não impede reduções autoinfligidas, como Superpower ou Shell Smash. Clear Body apenas protege dos efeitos que diminuem estágios de Stats, portanto, não impede a redução de itens como a Iron Ball, paralisis ou burn ou os movimentos Guard Split ou Power Split. Clear Body não impede diminuição de Stats por Heart Swap, Guard Swap, Power Swap, Baton Pass ou Topsy-Turvy. Essa habilidade é ignorada por movimentos e habilidades que ignoram habilidades, como Mold Breaker.",
     "approved": true
@@ -574,6 +580,12 @@
   {
     "name": "libero",
     "ab_desc": "Libero changes the Pokémon's type to that of its previously used attack."
+  },
+  {
+    "name": "light-harbinger",
+    "ab_desc": "Ao entrar em campo, convoca o clima Sunset imediatamente.",
+    "approved": false,
+    "original": true
   },
   {
     "name": "light-metal",

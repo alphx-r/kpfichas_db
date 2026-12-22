@@ -148,6 +148,12 @@
     "approved": true
   },
   {
+    "name": "clinging-odor",
+    "ab_desc": "Um cheiro forte capaz de fazer a cabeça girar impregna o oponente. Tem 30% de causar confusão em quem fazer contato com esse Pokémon.",
+    "approved": false,
+    "original": true
+  },
+  {
     "name": "cloud-nine",
     "ab_desc": "Elimina os efeitos de climas (embora o clima em si não desapareça).",
     "approved": true

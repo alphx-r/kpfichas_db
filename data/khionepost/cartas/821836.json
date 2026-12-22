@@ -1,0 +1,54 @@
+{
+  "id": 821836,
+  "criada": "2026-12-22T10:46:02.264Z",
+  "carta": {
+    "kind": "pc",
+    "from": "Lia Blackthorn ",
+    "place": "Koen City",
+    "to": "Papai Noel",
+    "frame": "vermelha",
+    "gar": "luzes",
+    "ink": "Máquina",
+    "date": "2026-12-22",
+    "greet": "Querido Papai Noel,",
+    "close": "Com amor,",
+    "stickers": [
+      {
+        "e": "361",
+        "x": 13.049405560662136,
+        "y": 20.945727367055486
+      },
+      {
+        "e": "613",
+        "x": 49.67876883777314,
+        "y": 84.65248580850533
+      },
+      {
+        "e": "361",
+        "x": 84.23567881962653,
+        "y": 77.5316601362134
+      },
+      {
+        "e": "361",
+        "x": 86.21883368012126,
+        "y": 20.161183543331145
+      },
+      {
+        "e": "361",
+        "x": 34.63486150437654,
+        "y": 84.58905183540398
+      }
+    ],
+    "blocks": [
+      {
+        "t": "text",
+        "v": "Nesse Natal, gostaria de ganhar um Charmander! Sempre admirei pokemons poderosos e tenho certeza de que ele seria uma ótima adição à minha equipe de dragões. Prometo cuidar bem dele e treiná-lo para se tornar um Charizard formidável!"
+      },
+      {
+        "t": "wish",
+        "items": []
+      }
+    ],
+    "id": "l1797936359729"
+  }
+}

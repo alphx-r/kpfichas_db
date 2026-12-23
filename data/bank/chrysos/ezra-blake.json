@@ -1,0 +1,39 @@
+{
+ "banco": "chrysos",
+ "nome": "Ezra Blake",
+ "saldo": 0,
+ "criada": "2036-12-23",
+ "movs": [],
+ "emp": null,
+ "inicial": {
+  "aqui": 0,
+  "resto": 0,
+  "total": 0
+ },
+ "principal": false,
+ "est": {
+  "ent": 0,
+  "sai": 0,
+  "tomado": 0,
+  "n": 0,
+  "pagas": 0,
+  "quitados": 0,
+  "multas": 0,
+  "mensal": {}
+ },
+ "cartoes": [
+  {
+   "id": "426551a0",
+   "nome": "Cartão principal",
+   "final": "6544",
+   "cor": "ouro",
+   "tipo": "ambos",
+   "principal": true,
+   "bloqueado": false,
+   "criado": "2036-12-23"
+  }
+ ],
+ "caixinhas": [],
+ "faturas": [],
+ "cobrancas": []
+}

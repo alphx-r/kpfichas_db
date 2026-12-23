@@ -1,5 +1,16 @@
 [
  {
+  "id": "8d8f585603afb2e51bdd7cce76beb1808a3645f6be71d63bc4bdb575c7819abb",
+  "cifra": "44LTCSt/dbgpehR4X/PYfA9A7qfxlJnc3wG0zeGTJcin9dPGD+AnlskovQp/VE8kQ7TY5zQdSY53b3dTT92HgWbs7NEcEB1mHfdlE6iXWvH2npBvOF/i8Vw=",
+  "valor": 600,
+  "max_usos": 1,
+  "expira": "",
+  "nota": "Quest Inverno",
+  "revogada": false,
+  "criada": "2026-12-23T15:28:19.246Z",
+  "por": []
+ },
+ {
   "id": "57813714558f818b001029ce35ddf5fb6c3795c82213fa76fdc61d5cfe2d9ff5",
   "cifra": "0dEUzLIJh+4jzLv5E4U+n8Y2s8r2DBIoGod2kEPJD5sJeJc2SL0hi4n3OQaeM5hSJXQMZvBqTBDFX079nhSXMdbivfCyPSgDWfrB8YyBxUxPosZEdbV53+U=",
   "valor": 500,

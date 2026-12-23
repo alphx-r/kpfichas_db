@@ -1,0 +1,35 @@
+{
+ "banco": "nendo",
+ "nome": "Ezra Blake",
+ "saldo": 2807,
+ "criada": "2036-12-23",
+ "movs": [
+  {
+   "t": "Saldo inicial",
+   "i": "Dinheiro que já estava no banco",
+   "v": 2807,
+   "data": "2036-12-23"
+  }
+ ],
+ "emp": null,
+ "inicial": {
+  "aqui": 2807,
+  "resto": 0,
+  "total": 2807
+ },
+ "principal": true,
+ "est": {
+  "ent": 0,
+  "sai": 0,
+  "tomado": 0,
+  "n": 0,
+  "pagas": 0,
+  "quitados": 0,
+  "multas": 0,
+  "mensal": {}
+ },
+ "cartoes": [],
+ "caixinhas": [],
+ "faturas": [],
+ "cobrancas": []
+}

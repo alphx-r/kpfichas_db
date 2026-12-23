@@ -1,9 +1,16 @@
 {
  "banco": "nendo",
  "nome": "Rei Kisaragi",
- "saldo": 4476,
+ "saldo": 5076,
  "criada": "2036-12-23",
  "movs": [
+  {
+   "id": "3f916593c6d1",
+   "t": "Premiação",
+   "i": "Prêmio recebido",
+   "v": 600,
+   "data": "2036-12-23"
+  },
   {
    "t": "Saldo inicial",
    "i": "Dinheiro que já estava no banco",
@@ -20,14 +27,19 @@
  },
  "principal": true,
  "est": {
-  "ent": 0,
+  "ent": 600,
   "sai": 0,
   "tomado": 0,
-  "n": 0,
+  "n": 1,
   "pagas": 0,
   "quitados": 0,
   "multas": 0,
-  "mensal": {}
+  "mensal": {
+   "2036-12": {
+    "e": 600,
+    "s": 0
+   }
+  }
  },
  "cartoes": [],
  "caixinhas": [],

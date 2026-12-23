@@ -1,0 +1,51 @@
+{
+  "id": 811399,
+  "criada": "2026-12-23T19:18:15.360Z",
+  "carta": {
+    "kind": "pc",
+    "from": "Kaida Yukimura ",
+    "place": "Yukon City - Nendo",
+    "to": "Papai Noel",
+    "frame": "vermelha",
+    "gar": "azevinho",
+    "ink": "Kalam",
+    "date": "2026-12-23",
+    "greet": "E aí, Sr. Noel, beleza?",
+    "close": "Com coragem, Kaida!",
+    "stickers": [],
+    "blocks": [
+      {
+        "t": "text",
+        "v": "Acho que vi teu trenó sobrevoando minha cidade, então, decidi a localizar os presentes que quero. Ser bonzinho em minha infância custou caro demais e, se o senhor acompanhou minha trajetória, sabe do meu segredo. Enfim, isso não é carta pra tristeza, não. Quero algumas coisas que possam ajudar em minha jornada. Sei que tô vacilando até em realizar meus objetivos, e sei também que isso vai me custar caro, se eu continuar assim.\n\nMe conceda a força necessária, principalmente na parte física e na parte psicológica, para destruir meus adversários, que só me seja agraciada, com esforço e dedicação constantes. Tudo que é dado de mão beijada, pode ser armadilha, então, eu tenho que merecer essa \"fúria\". Proteja os meus, que eu honrarei seus esforços, em tentar me transformar em um bom rapaz.\n\nSei que ainda vou dar orgulho à minha família, de algum jeito."
+      },
+      {
+        "t": "wish",
+        "items": [
+          {
+            "v": "Uma Native Jewel, especificamente, Thanknese Jewel",
+            "n": 2
+          }
+        ]
+      },
+      {
+        "t": "wish",
+        "items": [
+          {
+            "v": "Um Cherish Ball contendo um Tyrunt",
+            "n": 2
+          }
+        ]
+      },
+      {
+        "t": "wish",
+        "items": [
+          {
+            "v": "Fundir minhas Mega Shards para conseguir uma Mega Stone",
+            "n": 2
+          }
+        ]
+      }
+    ],
+    "id": "l1798053490697"
+  }
+}

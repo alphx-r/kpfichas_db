@@ -1,5 +1,16 @@
 [
  {
+  "id": "4952fe3503facbf37aa2568dcc59c164512e33338bb92b425d5c8db4c20fec2f",
+  "cifra": "D+m3xtWC/4q1xi3Lq3g9P9CKV884+bGN4PZ+iWnhC4t4Ie03BkEl0v6qGOqqGKdZeGswyGsvENXu8IjKBHt8xRC2Jj5qk/oV+KKeeQsoWDTwRxYkwF55kpg=",
+  "valor": 1,
+  "max_usos": 1,
+  "expira": "",
+  "nota": "",
+  "revogada": false,
+  "criada": "2026-12-24T01:41:52.815Z",
+  "por": []
+ },
+ {
   "id": "8d8f585603afb2e51bdd7cce76beb1808a3645f6be71d63bc4bdb575c7819abb",
   "cifra": "vX6zawQddnKbDrsREVyToS2uDxhyYCqPeAUFBb+VXPnZZKv0VwUVlZfBu3SpgRIyejQgAzjALJOmQKehrp9rtmG1+USkjwmz8pcs2cpygN2/AYuizB/WSVE=",
   "valor": 600,

@@ -1,9 +1,16 @@
 {
  "banco": "chrysos",
  "nome": "Zach",
- "saldo": 45900,
+ "saldo": 45901,
  "criada": "2036-12-17",
  "movs": [
+  {
+   "id": "55b0255a4836",
+   "t": "Premiação",
+   "i": "Prêmio recebido",
+   "v": 1,
+   "data": "2036-12-23"
+  },
   {
    "id": "df105123dd97",
    "t": "III",
@@ -58,16 +65,16 @@
  },
  "principal": true,
  "est": {
-  "ent": 200,
+  "ent": 201,
   "sai": 300,
   "tomado": 0,
-  "n": 5,
+  "n": 6,
   "pagas": 0,
   "quitados": 0,
   "multas": 0,
   "mensal": {
    "2036-12": {
-    "e": 200,
+    "e": 201,
     "s": 300
    }
   }
@@ -80,7 +87,8 @@
    "cor": "ouro",
    "principal": true,
    "bloqueado": false,
-   "criado": "2036-12-17"
+   "criado": "2036-12-17",
+   "tipo": "ambos"
   },
   {
    "id": "b9ac6e60",
@@ -89,7 +97,8 @@
    "cor": "ouro",
    "principal": false,
    "bloqueado": false,
-   "criado": "2036-12-18"
+   "criado": "2036-12-18",
+   "tipo": "ambos"
   }
  ],
  "caixinhas": [],

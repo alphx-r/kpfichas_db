@@ -944,6 +944,36 @@
     ]
   },
   {
+    "name": "Ball Case",
+    "category": "Trainer Items",
+    "item_desc": "CONSUMÍVEL. Um estojo que armazena tiversos tipos de Pokéball. Contém duas Pokéball aleatórias.",
+    "sprite": "/sprites/items/trainer-items/ball-case.png?v=my0u26wv",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": true
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
     "name": "Banettite",
     "category": "Alpha Items",
     "item_desc": "EVENTO. Uma variedade das misteriosas Mega Stones. Quando segurada por determinado Pokémon, esta pedra permite que ele Mega Evolua.",
@@ -13953,6 +13983,36 @@
         "enabled": false
       },
       "venda": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
+    "name": "Laurel Crown",
+    "category": "Evolutionary Items",
+    "item_desc": "Uma coroa de louros entregue aos vencedores das antigas competições de Nendo. Diz-se que desperta o espírito guerreiro das flores que a recebem. Gloom fêmeas que sobem de nível segurando a Laurel Crown evoluem para Nendonian Bellossom.",
+    "sprite": "/sprites/items/evolutionary-items/ball-case.png?v=my0o5eci",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": false
+      },
+      "evento": {
         "enabled": false
       }
     },

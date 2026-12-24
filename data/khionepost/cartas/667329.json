@@ -1,0 +1,54 @@
+{
+  "id": 667329,
+  "criada": "2026-12-24T15:22:53.341Z",
+  "carta": {
+    "kind": "pc",
+    "from": "Ezra Blake ",
+    "place": "Ambrósia Academy ",
+    "to": "Papai Noel",
+    "frame": "vermelha",
+    "gar": "luzes",
+    "ink": "Kalam",
+    "date": "2026-12-24",
+    "greet": "Querido Papai Noel,",
+    "close": "Com amor, Ezra Blake",
+    "stickers": [
+      {
+        "e": "220",
+        "x": 89.22526041666666,
+        "y": 48.50225733351443
+      },
+      {
+        "e": "234",
+        "x": 10.313585069444445,
+        "y": 8.697176704063653
+      },
+      {
+        "e": "234",
+        "x": 80.16493055555556,
+        "y": 60.078991009126796
+      },
+      {
+        "e": "875",
+        "x": 66.03190104166666,
+        "y": 92.0466201351489
+      }
+    ],
+    "blocks": [
+      {
+        "t": "text",
+        "v": "Esse é o meu primeiro ano em Nendo, minha vida mudou muito rápido nos últimos meses. Fico feliz por ver meu pai saudável e fora de um hospital. \n\nAgora, sou eu a pessoa que precisa sair do confinamento e ir ver o mundo por mim mesmo. \n\nPor hora, não tenho grandes planos, então estou deixando a vida me guiar. \n\nAcho que, para este Natal, quero pedir mais um companheiro. Alguém que vá fazer parte da nossa família e equipe. Acho que isso já basta: novos começos, novos companheiros."
+      },
+      {
+        "t": "wish",
+        "items": [
+          {
+            "v": "Riolu (Shiny) ",
+            "n": 3
+          }
+        ]
+      }
+    ],
+    "id": "l1798125772537"
+  }
+}

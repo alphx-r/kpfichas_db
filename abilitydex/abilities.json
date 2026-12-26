@@ -230,15 +230,18 @@
   },
   {
     "name": "cute-charm",
-    "ab_desc": "Has a 30% chance of infatuating attacking Pokémon on contact."
+    "ab_desc": "O oponente tem 30% de chance de ser induzido a INFATUATED se for do gênero oposto quando usar um ataque que requer contato físico contra este Pokémon. Esta habilidade não é ativada por genderless. Se um Pokémon com essa habilidade for atingido por um movimento multi-strike que faz contato (como Fury Swipes), cada golpe tem uma chance independente de ativar essa habilidade. \n\nFora da Batalha. Sempre que um pokémon com essa habilidade auxiliar na captura de um selvagem, o selvagem virá com o gender oposto (se possível).",
+    "approved": true
   },
   {
     "name": "damp",
-    "ab_desc": "Prevents Self-Destruct, Explosion, and Aftermath from working while the Pokémon is in battle."
+    "ab_desc": "Impede que todos os Pokémon usem Self-Destruct, Explosion, Mind Blown, e Misty Explosion; se um Pokémon tentar usar um desses movimentos, ele falhará e o usuário não desmaiará nem sofrerá danos. Além disso, Damp evita que a habilidade Aftermath cause dano quando o Pokémon com Aftermath desmaia. Afeta todos os Pokémon em campo.",
+    "approved": true
   },
   {
     "name": "dancer",
-    "ab_desc": "Whenever another Pokémon uses a dance move, this Pokémon will use the same move immediately afterwards."
+    "ab_desc": "Quando outro Pokémon usa um dance-move (Dragon, Feather, Fiery, Lunar, Petal, Quiver, Revelation, Swords ou Teeter Dance), o Pokémon com Dancer o copia em seguida, sem gastar ações. Se um aliado mirar um único alvo, a cópia mira o mesmo alvo; nos demais casos, mira quem usou o golpe original. Entre vários Dancers, o mais lento age primeiro, mesmo sob Trick Room. A cópia falha com Snatch, com Taunt (danças de status) ou se o usuário estiver preso em um movimento consecutivo, e a confusão pode fazê-lo se ferir. Não copia cópias de outro Dancer, não fica preso em Petal Dance e não ativa se Feather Dance for refletido.",
+    "approved": true
   },
   {
     "name": "dark-aura",
@@ -250,7 +253,8 @@
   },
   {
     "name": "dazzling",
-    "ab_desc": "Opposing Pokémon cannot use priority attacks."
+    "ab_desc": "Impede que oponentes usem movimentos de prioridade (inclusive por Prankster, Gale Wings ou Triage) contra o Pokémon com Dazzling ou seus aliados. Não bloqueia movimentos que miram todos os oponentes ou todos os Pokémon (exceto Perish Song, Flower Shield e Rototiller), nem os de aliados. Em Z-Moves, afeta apenas o movimento base, não o Z-Power. Mold Breaker ignora essa habilidade.",
+    "approved": true
   },
   {
     "name": "defeatist",

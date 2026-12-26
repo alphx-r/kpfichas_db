@@ -52,7 +52,7 @@
   {
     "name": "aroma-absorb",
     "ab_desc": "O Pokémon não recebe dano de golpes Scent e, quando é atingido por um, recupera 1/4 do HP máximo.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -273,7 +273,7 @@
   {
     "name": "dense-musk",
     "ab_desc": "O Pokémon recebe metade do dano de golpes Flying.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -618,7 +618,7 @@
   {
     "name": "light-harbinger",
     "ab_desc": "Ao entrar em campo, convoca o clima Sunset imediatamente.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -665,7 +665,7 @@
   {
     "name": "luminous-body",
     "ab_desc": "Recebe 25% menos dano de ataques físicos. Não sofre efeitos de contato, mesmo de golpes que os tenham.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -847,7 +847,7 @@
   {
     "name": "perfumate",
     "ab_desc": "Os golpes Normal do Pokémon viram golpes Scent e causam 20% a mais de dano.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -992,7 +992,7 @@
   {
     "name": "refraction-core",
     "ab_desc": "Quando atingido, o Sp. Def aumenta em 1 estágio. O corpo fica mais iluminado quando isso acontece.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -1198,7 +1198,7 @@
   {
     "name": "steel-plumage",
     "ab_desc": "O Pokémon recebe 25% menos dano de golpes físicos, e quem o atinge com um golpe de contato perde 1/16 do HP.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -1221,7 +1221,7 @@
   {
     "name": "stoic-gaze",
     "ab_desc": "O Pokémon é imune a Flinch. Intimidate não o afeta e ainda aumenta seu Attack em 1 estágio.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -1231,7 +1231,7 @@
   {
     "name": "stormblaze",
     "ab_desc": "Os golpes dos tipos Fire e Electric do Pokémon causam 20% a mais de dano, e ele não sofre dano de recuo ao usá-los.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -1249,7 +1249,7 @@
   {
     "name": "sugar-rush",
     "ab_desc": "A Speed do Pokémon sobe em 1 estágio quando ele consome uma Berry.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {

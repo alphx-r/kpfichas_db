@@ -1381,19 +1381,23 @@
   },
   {
     "name": "unaware",
-    "ab_desc": "Ignores other Pokémon's stat modifiers for damage and accuracy calculation."
+    "ab_desc": "Ignora alterações de stats de Evasion, Def e Sp. Def quando ataca um alvo com um movimento de dano e Attack e Sp. Attack quando atingido por um movimento de dano. Alterações por Body Press são incluídas na habilidade, mas Gyro Ball, Electro Ball, Stored Power, Punishment, Power Trip e alterações na Speed não são ignoradas.",
+    "approved": true
   },
   {
     "name": "unburden",
-    "ab_desc": "Doubles Speed upon using or losing a held item."
+    "ab_desc": "Ao utilizar ou perder seu item, a Speed do usuário é dobrada. Não é ativada caso o usuário esteja desde o início sem um item, tenha o item trocado e deixa de funcionar quando o Pokémon é trocado, quando ganha um item ou quando perde a habilidade.",
+    "approved": true
   },
   {
     "name": "unnerve",
-    "ab_desc": "Prevents opposing Pokémon from eating held Berries."
+    "ab_desc": "Impede os adversários de utilizarem itens de Berry. Não impede a utilização de Natural Gift.",
+    "approved": true
   },
   {
     "name": "unseen-fist",
-    "ab_desc": "Contact moves can strike through Protect/Detect."
+    "ab_desc": "Permite que os Pokémon causem dano quando atacam com movimentos de contato, mesmo se o alvo estiver protegido.",
+    "approved": true
   },
   {
     "name": "unyielding-light",
@@ -1407,51 +1411,58 @@
   },
   {
     "name": "vessel-of-ruin",
-    "ab_desc": "Lowers Special Attack of all Pokémon except itself."
+    "ab_desc": "Diminui em 25% o Sp. Attack de todos os Pokémon em campo, exceto o próprio, em 25%. Esse efeito dura até que nenhum outro Pokémon com a habilidade esteja presente, e não acumula caso mais de um a tenha.",
+    "approved": true
   },
   {
     "name": "vital-spirit",
-    "ab_desc": "Prevents sleep."
+    "ab_desc": "Previne que o Pokémon seja afligido por Sleep ou Drowzy, falhando também ao utilizar Rest.",
+    "approved": true
   },
   {
     "name": "volt-absorb",
-    "ab_desc": "Absorbs Electric moves, healing for 1/4 max HP."
+    "ab_desc": "Recupera 1/4 do HP máximo ao ser atingido por um movimento Electric Type. Cell Battery não é ativada ao ser segurado pelo Pokémon.",
+    "approved": true
   },
   {
     "name": "wandering-spirit",
-    "ab_desc": "Swaps abilities with opponents on contact."
-  },
-  {
-    "name": "warm-blanket",
-    "ab_desc": ""
+    "ab_desc": "Alterna as habilidades do usuário com seu adversário quando é atingido por um movimento de contato, mesmo se o usuário desmaiar com o movimento. Não funciona com Disguise, Flower Gift, Gulp Missile, Ice Face, Imposter, Receiver, RKS System, Schooling, Stance Change, Wonder Guard e Zen Mode.",
+    "approved": true
   },
   {
     "name": "water-absorb",
-    "ab_desc": "Absorbs Water moves, healing for 1/4 max HP."
+    "ab_desc": "Recupera 1/4 do HP ao ser atingido por um movimento Water Type. Luminous Moss e Absorb Bulb não ativam quando segurados pelo Pokémon.",
+    "approved": true
   },
   {
     "name": "water-bubble",
-    "ab_desc": "Halves damage from Fire moves, doubles damage of Water moves, and prevents burns."
+    "ab_desc": "Diminui pela metade o dano de golpes Fire Type, prevenindo Burn e dobrando o poder de movimentos Water Type usados pelo Pokémon.",
+    "approved": true
   },
   {
     "name": "water-compaction",
-    "ab_desc": "Raises this Pokémon's Defense by two stages when it's hit by a Water move."
+    "ab_desc": "Aumenta em dois estágios a defesa do Pokémon quando atingido por um golpe Water Type, mas não o torna imune a eles. Movimentos multi-hit ativam essa habilidade a cada acerto.",
+    "approved": true
   },
   {
     "name": "water-veil",
-    "ab_desc": "Prevents burns."
+    "ab_desc": "Impede a condição de status Burn, curando o Pokémon caso seja afligido por ela de alguma forma. Fora de batalha, concede +1 uma rolagem em rotas e localizações aquáticas.",
+    "approved": true
   },
   {
     "name": "weak-armor",
-    "ab_desc": "Raises Speed and lowers Defense by one stage each upon being hit by a physical move."
+    "ab_desc": "Quando atingido por ataques físicos, diminui a defesa do usuário em 1 estágio mas aumenta sua velocidade em 2. Movimentos multi-hit ativam a habilidade a cada acerto.",
+    "approved": true
   },
   {
     "name": "well-baked-body",
-    "ab_desc": "Immune to Fire-type moves, and Defense is sharply boosted."
+    "ab_desc": "O Pokémon não recebe dano de movimentos Fire Type, aumentando sua Defesa em 2x sempre que atingido por um.",
+    "approved": true
   },
   {
     "name": "white-smoke",
-    "ab_desc": "Prevents stats from being lowered by other Pokémon."
+    "ab_desc": "Impede a redução de stats causada por movimentos e habilidades, incluindo Sticky Web, mas não impede reduções auto infligidas (Leaf Storm, Superpower). Reduções causadas por itens, condições de status ou movimentos de Split e Swamp não são impedidas. Fora de batalha fornece 1 rolagem adicional quando em cidades.",
+    "approved": true
   },
   {
     "name": "wimp-out",
@@ -1459,23 +1470,28 @@
   },
   {
     "name": "wind-power",
-    "ab_desc": "When hit by a wind move, the power of the next Electric-type move it uses is doubled."
+    "ab_desc": "Dobra o poder do próximo golpe Electric Type quando o usuário é atingido por um golpe de vento.",
+    "approved": true
   },
   {
     "name": "wind-rider",
-    "ab_desc": "Gives immunity to wind moves, and causes the Pokémon's Attack to increase by one stage when hit by one."
+    "ab_desc": "Aumenta em 1 estágio o Attack do usuário quando ele é atingido por um movimento de vento. Adicionalmente, se o Pokémon entrar em batalha durante o efeito provocado por Talwind, um estágio adicional de Attack é fornecido.",
+    "approved": true
   },
   {
     "name": "wonder-guard",
-    "ab_desc": "Protects against damaging moves that are not super effective."
+    "ab_desc": "Torna o usuário imune a movimentos que causam dano que não são super efetivos, exceto Night Shade e Struggle. Movimentos de status e formas de dano indireto não são impedidos por Wonder Guard. Role Play, Skill Swap, Power of Alchemy, Receiver e Wandering Spirit falham com Wonder Guard.",
+    "approved": true
   },
   {
     "name": "wonder-skin",
-    "ab_desc": "Lowers incoming non-damaging moves' base accuracy to exactly 50%."
+    "ab_desc": "Reduz a accuracy dos movimentos de status usados contra o Pokémon em -30%. Outros efeitos ainda podem modificar a precisão após o efeito do Wonder Skin. Não é afetada por Mold  Breaker, Teravolt ou Turboblaze.",
+    "approved": true
   },
   {
     "name": "zen-mode",
-    "ab_desc": "Changes Darmanitan's form after each turn depending on its HP: Zen Mode below 50% max HP, and Standard Mode otherwise."
+    "ab_desc": "No início da batalha ou no final de um turno, Darmanitan alterará sua forma dependendo do status de seu HP: Abaixo de 50% se torna Zen Mode, acima de 50% se torna Standard Mode. A habilidade funciona somente com Darmanitan e Pokémon que adquirem ela através de meios diversos não terão alteração. Role Play, Gastro Acid, Worry Seed, Simple Beam, Entrainment, Mummy, Core Enforcer, Skill Swap, Trace, Power of Alchemy e Receiver falham contra essa habilidade. Gastro Acid força Darmanitan a permanecer em sua forma Standard.",
+    "approved": true
   },
   {
     "name": "zero-to-hero",

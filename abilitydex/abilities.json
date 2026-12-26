@@ -263,7 +263,8 @@
   },
   {
     "name": "defiant",
-    "ab_desc": "Raises Attack two stages upon having any stat lowered."
+    "ab_desc": "Aumenta o ATK de um pokémon em +2 quando um Stat é diminuído por um oponente. Não se ativa se um Stat é diminuído por ele próprio ou um aliado. Se múltiplos Stats forem diminuídos, Defiant ativa uma vez para cada um deles.",
+    "approved": true
   },
   {
     "name": "delta-stream",

@@ -259,7 +259,8 @@
   {
     "name": "defeatist",
     "ab_desc": "Reduz para a metade o ATK e o Sp. ATK quando o HP se torna metade ou menos. Com isso a DEF e o Sp. DEF são aumentados em +1.",
-    "approved": true
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "defiant",
@@ -278,15 +279,18 @@
   },
   {
     "name": "desolate-land",
-    "ab_desc": "Creates extremely harsh sunlight, which has all the properties of Sunny Day, cannot be replaced, and causes damaging Water moves to fail."
+    "ab_desc": "Quando entra em campo, a habilidade cria luz solar extremamente severa. Juntamente com os efeitos usuais de Ensolarado, a luz solar extremamente severa causa falhas nos movimentos Water-type, que causam danos (a menos que um Pokémon em campo tenha o Air Lock ou Cloud Nine). Além disso, a luz solar extremamente severa faz com que os movimentos de modificação do tempo Sunny Day, Rain Dance, Sandstorm e Hail falhem; assim como as habilidades  Sunny Day, Rain Dance, Sandstorm, e Hail. Uma vez em vigor, enquanto o Pokémon estiver em campo, a luz solar permanecerá em vigor.",
+    "approved": true
   },
   {
     "name": "disguise",
-    "ab_desc": "Prevents the first instance of battle damage."
+    "ab_desc": "Uma vez por batalha, anula o dano de um golpe; então muda para a Busted Form e perde 1/8 do HP máximo. Dano de Confusion quebra o disfarce, mas armadilhas de campo, clima e status não. Efeitos adicionais ainda se aplicam. Não pode ser copiada, trocada ou suprimida. Mold Breaker e similares ignoram o disfarce.",
+    "approved": true
   },
   {
     "name": "download",
-    "ab_desc": "Raises the attack stat corresponding to the opponents' weaker defense one stage upon entering battle."
+    "ab_desc": "Download aumenta ATK ou Sp. ATK em +1 a depender do Stat defensivo do adversário que for menor no momento: irá aumentar ATK se o adversário possuir DEF menor que Sp. DEF, caso contrário irá aumentar Sp. DEF. Em caso de empate, Download aumenta Sp. DEF. Em double battle, se considera uma média de DEF e Sp. DEF de todos os oponentes.",
+    "approved": true
   },
   {
     "name": "dragonize",
@@ -298,19 +302,23 @@
   },
   {
     "name": "drizzle",
-    "ab_desc": "Summons rain that lasts indefinitely upon entering battle."
+    "ab_desc": "O Pokémon invoca clima Chuvoso (Rain Dance) quando entra em batalha. O clima irá durar 5 turnos. Se um Pokémon com uma habilidade que causa um clima diferente também é lançado na batalha, o clima do Pokémon mais lento sobrepõe o do mais rápido. Se heavy rain, extremely harsh sunlight, ou strong winds estiverem em efeito, Drizzle falha.",
+    "approved": true
   },
   {
     "name": "drought",
-    "ab_desc": "Summons strong sunlight that lasts indefinitely upon entering battle."
+    "ab_desc": "O Pokémon invoca clima Ensolarado (Sunny Day) quando entra em batalha. O clima irá durar 5 turnos. Se um Pokémon com uma habilidade que causa um clima diferente também é lançado na batalha, o clima do Pokémon mais lento sobrepõe o do mais rápido. Se heavy rain, extremely harsh sunlight, ou strong winds estiverem em efeito, Drought falha.",
+    "approved": true
   },
   {
     "name": "dry-skin",
-    "ab_desc": "Causes 1/8 max HP in damage each turn during strong sunlight, but heals for 1/8 max HP during rain.  Increases damage from Fire moves to 1.25×, but absorbs Water moves, healing for 1/4 max HP."
+    "ab_desc": "No clima Ensolarado, o Pokémon com Dry Skin perde 1/8 do HP máximo ao fim de cada turno; no Chuvoso, recupera 1/8. Recebe 25% mais dano de Fire-type. Movimentos Water-type não têm efeito e restauram 25% do HP máximo (uma vez em multi-strikes; não ativa se protegido), sem acionar Absorb Bulb ou Luminous Moss.",
+    "approved": true
   },
   {
     "name": "early-bird",
-    "ab_desc": "Makes sleep pass twice as quickly."
+    "ab_desc": "O Pokémon acorda duas vezes mais rápido se ficar sob a condição de status Sleep. Se for 3 rodadas dormindo, diminui para 1. Se for 1, diminui para 0 e o Pokémon acorda no mesmo turno. Isso também se aplica a Pokémon que usam Rest, reduzindo o tempo de descanso para 1.",
+    "approved": true
   },
   {
     "name": "earth-eater",
@@ -322,11 +330,13 @@
   },
   {
     "name": "effect-spore",
-    "ab_desc": "Has a 30% chance of inflcting either paralysis, poison, or sleep on attacking Pokémon on contact."
+    "ab_desc": "Ao sofrer um movimento de contato, o Pokémon com Effect Spore tem 30% de chance de afligir o atacante. Role 1d100 para cada golpe: 1–10 Poison, 11–20 Paralysis, 21–30 Sleep. Grass-types, Overcoat e Safety Goggles são imunes.",
+    "approved": true
   },
   {
     "name": "electric-surge",
-    "ab_desc": "When this Pokémon enters battle, it changes the terrain to Electric Terrain."
+    "ab_desc": "O Pokémon ativa Electric Terrain quando entra em batalha. O terreno irá durar 5 turnos.",
+    "approved": true
   },
   {
     "name": "electromorphosis",
@@ -355,7 +365,8 @@
   },
   {
     "name": "filter",
-    "ab_desc": "Decreases damage taken from super-effective moves by 1/4."
+    "ab_desc": "Reduz o dano de movimento super efetivos em 25%.",
+    "approved": true
   },
   {
     "name": "fire-mane",
@@ -363,7 +374,8 @@
   },
   {
     "name": "flame-body",
-    "ab_desc": "Has a 30% chance of burning attacking Pokémon on contact."
+    "ab_desc": "Quando um Pokémon com esta habilidade é atingido por um movimento que faz contato físico, o oponente tem 30% de chance de ser induzido a BURNED. Se um Pokémon com esta habilidade for atingido por um movimento multi-strike que faz contato físico (such as Fury Swipes), cada golpe tem uma chance independente de ativar a habilidade.\n\nFora da Batalha. Diminui a quantidade de turnos necessários para chocar um egg. Sempre que houver um turno de interação do ovo com o pokémon portador da habilidade 1 turno conta como 2 para propósitos de eclosão. Não cumulativo com outros Pokémon com habilidades Pokémon de eclosão de ovos.",
+    "approved": true
   },
   {
     "name": "flare-boost",

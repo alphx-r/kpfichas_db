@@ -201,15 +201,18 @@
   },
   {
     "name": "corrosion",
-    "ab_desc": "This Pokémon can inflict poison on Poison and Steel Pokémon."
+    "ab_desc": "O Pokémon pode envenenar um alvo mesmo se o alvo for Steel ou Poison type. Se um Poison- ou Steel-type Pokémon com Corrosion segurar uma Toxic Orb, irá ficar badly poison. Um Pokémon com Corrosion pode envenenar Pokémon Poison- e Steel-type Pokémon se usar Fling enquanto segura uma Toxic Orb ou um Poison Barb. Esta habilidade não funciona em Toxic Spikes. Não permite um Pokémon com esta habilidade envenenar um Pokémon com Immunity. Corrosion não permite um Pokémon com esta habilidade desferir dano em Pokémon Steel-type com movimentos Poison. Se o Pokémon com esta habilidade usar um movimento e este for refletido pelo alvo com Magic Coat ou Magic Bounce, o movimento não será capaz de envenenar Steel- ou Poison-type Pokémon. Se o pokémon com esta habilidade usar Magic Coat para refletir um movimento de status que inflige poison, o movimento refletido será capaz de envenenar Steel- ou Poison-type. Se um Poison- ou Steel-type Pokémon com esta habilidade envenenar um alvo com Synchronize, Synchronize não irá afetar o Pokémon com esta habilidade.",
+    "approved": true
   },
   {
     "name": "costar",
-    "ab_desc": "Copies ally's stat changes on entering battle."
+    "ab_desc": "Quando um Pokémon com Costar entra em batalha, copia todas as alterações de Stat de um aliado em campo, tanto positivas quanto negativas, incluindo accuracy, evasion e estágios de critical hit. As alterações copiadas substituem as que ele já possuir. Sem um aliado em campo, não tem efeito.",
+    "approved": true
   },
   {
     "name": "cotton-down",
-    "ab_desc": "When Ignores moves and abilities that draw in moves."
+    "ab_desc": "Quando um Pokémon com essa habilidade é atingido por um movimento de dano, a SPEED de todos os outros Pokémon diminui em -1. Se um Pokémon com essa habilidade for atingido por um movimento multi-strike (como Fury Swipes), cada golpe ativará essa habilidade.",
+    "approved": true
   },
   {
     "name": "cud-chew",
@@ -217,11 +220,13 @@
   },
   {
     "name": "curious-medicine",
-    "ab_desc": "Resets all stat changes upon entering battlefield."
+    "ab_desc": "Quando o Pokémon entra em batalha qualquer alteração nos Stats de aliados são removidas.",
+    "approved": true
   },
   {
     "name": "cursed-body",
-    "ab_desc": "Has a 30% chance of Disabling any move that hits the Pokémon."
+    "ab_desc": "Quando atingido por um movimento, tem 30% de chance de desabilitar o movimento que o atingiu por 4 ações. Cursed Body pode ativar mesmo se o atacante estiver atrás de Substitute ou se o Pokémon com Cursed Body for desmaiado, mas não ativa se o pokémon com Cursed Body estiver atrás de Substitute. Se Cursed Body desabilitar um movimento multi-strike antes de terminar todos os golpes, não irá impedir os demais golpes de serem executados. Cursed Body pode desabilitar um movimento que chama por outros movimento (como Metronome) se o movimento chamado causar danos.",
+    "approved": true
   },
   {
     "name": "cute-charm",

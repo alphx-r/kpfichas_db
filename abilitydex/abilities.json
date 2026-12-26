@@ -379,15 +379,18 @@
   },
   {
     "name": "flare-boost",
-    "ab_desc": "Increases Special Attack to 1.5× when burned."
+    "ab_desc": "Quando estiver Burned, recebe um aumento de 50% em sATK. Se for curado, perde o aumento de força.",
+    "approved": true
   },
   {
     "name": "flash-fire",
-    "ab_desc": "Protects against Fire moves.  Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle."
+    "ab_desc": "Se atingido por um Fire-move (incluindo Hidden Power [Fire]), o pokémon não recebe dano. Ao invés disso, recebe um fortalecimento nos seus movimentos Fire de 50% não cumulativo pelo número de vezes atingido. É também imune a Freeze. Para pokémon Fire-type com esta habilidade, Will-O-Wisp ativa o efeito sem causar nenhuma condição. Se um pokémon não-Fire-type com essa habilidade for atingido por Will-O-Wisp, a habilidade é ativada e a condição do movimento também.\n\nFora da Batalha. Se um pokémon com Flash Fire for usado se tem +1 rolagem em Kraka Town e Krakatoa Vulcan.",
+    "approved": true
   },
   {
     "name": "flower-gift",
-    "ab_desc": "Increases friendly Pokémon's Attack and Special Defense to 1.5× during strong sunlight."
+    "ab_desc": "Quando o clima for Ensolarado, Flower Gift aumenta SATK e SDEF do Pokémon com esta habilidade e de seus aliados em 50%. Flower Gift altera Cherrim de Overcast Form para Sunshine Form, por isso se perder esta habilidade retornar para Overcast Form. Role Play, Entrainment, Trace, Power of Alchemy, e Receiver falham se usados contra um Pokémon com Flower Gift.",
+    "approved": true
   },
   {
     "name": "flower-veil",
@@ -396,7 +399,8 @@
   },
   {
     "name": "fluffy",
-    "ab_desc": "Damage from contact moves is halved.  Damage from Fire moves is doubled."
+    "ab_desc": "Um Pokémon com Fluffy recebe apenas metade do dano de movimento que fazem contato físico. Também recebe o dobro de danos de movimentos Fire-type. Movimentos Fire-type que fazem contato infringe dano normal. Movimentos afetados por Long Reach que fazem contato irão infringir dano normal.",
+    "approved": true
   },
   {
     "name": "forecast",

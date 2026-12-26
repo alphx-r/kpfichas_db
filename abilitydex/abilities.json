@@ -176,15 +176,18 @@
   },
   {
     "name": "commander",
-    "ab_desc": "Goes inside the mouth of an ally Dondozo if one is on the field."
+    "ab_desc": "Quando um Pokémon com Commander está em campo com um Dondozo aliado, entra na boca dele, e o Dondozo recebe +2 em ATK, DEF, sATK, sDEF e SPEED. Dentro da boca, o Pokémon não age nem pode ser alvo de movimentos, mas ainda sofre dano indireto. O Dondozo não pode ser trocado nem forçado a sair. Se o Dondozo desmaiar, o Pokémon volta ao campo normalmente. Gastro Acid, Worry Seed, Role Play, Skill Swap, Entrainment, Trace, Mummy e efeitos similares falham contra Commander.",
+    "approved": true
   },
   {
     "name": "competitive",
-    "ab_desc": "Raises Special Attack by two stages upon having any stat lowered."
+    "ab_desc": "Aumenta o sATK de um pokémon em +2 quando um Stat é diminuído por um oponente. Não se ativa se um Stat é diminuído por ele próprio ou um aliado. Se múltiplos Stats forem diminuídos (como por Memento ou Venom Drench), Competitive ativa uma vez para cada um deles. Competitive ativa antes de White Herb. Se o pokémon não tiver alterações de Stat negativas após Competitive ser aplicado, White Herb não terá uma chance de ser ativado.",
+    "approved": true
   },
   {
     "name": "compound-eyes",
-    "ab_desc": "Aumenta a accuracy dos movimentos em 30%. Fora de Batalha. Quando um pokémon com essa habilidade for utilizado em batalha tem uma chance de encontrar um item ao fim da mesma. Importante ressaltar que este Pokémon tem que participar da batalha e não estar equipado com outro item. No fim da batalha, o jogador deve rolar 1d100. E, de acordo com o resultado, um item pode ser encontrado."
+    "ab_desc": "Aumenta a accuracy dos movimentos em 30%. Fora de Batalha. Quando um pokémon com essa habilidade for utilizado em batalha tem uma chance de encontrar um item ao fim da mesma. Importante ressaltar que este Pokémon tem que participar da batalha e não estar equipado com outro item. No fim da batalha, o jogador deve rolar 1d100. E, de acordo com o resultado, um item pode ser encontrado.",
+    "approved": true
   },
   {
     "name": "contagion",
@@ -193,7 +196,8 @@
   },
   {
     "name": "contrary",
-    "ab_desc": "Inverts stat changes."
+    "ab_desc": "Faz as alterações de Stat terem o efeito contrário; se um efeito iria baixar o stat, ele passará a aumentar, e se diminuir ele passa a aumentar. Efeitos que alteram stats sem afetar os estágios, como burn e paralysis, não são afetados por Contrary. Isso também se aplica a mudanças auto-infligidas, como Curse e Leaf Storm. Stats passados por Baton Pass para um Pokémon com Contrary não são revertidos. Stat aumentados por efeito de Z-Power de status não são invertidos, porém, a mudança que aumenta como resultado de Extreme Evoboost são invertidas sim. Mist (inclui Guard Spec.) e Flower Veil levam em conta a inversão de Contrary antes de determinar qual bloqueio. Ex: se um Pokémon com Contrary for alvo de String Shot enquanto protegido por Mist, irá ganhar Speed; se um Pokémon com Contrary for alvo de Swagger enquanto protegido por Mist, seu Attack não será alterado. Se um movimento usado por um Pokémon com Mold Breaker, Teravolt, ou Turboblaze poderiam mudar o stat de um Pokémon com Contrary, a mudança não será invertida.\n\nFora de Batalha. Sempre que um pokémon com essa Ability auxiliar em captura, o pokémon selvagem virá com a ability alternativa, caso disponível. Não válido para Hidden Ability.",
+    "approved": true
   },
   {
     "name": "corrosion",

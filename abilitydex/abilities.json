@@ -145,7 +145,7 @@
   {
     "name": "clarity-aura",
     "ab_desc": "Em campo, protege os Pokémon presentes contra Sleep e Confusion, e pode acalmar Pokémon furiosos.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -156,7 +156,7 @@
   {
     "name": "clinging-odor",
     "ab_desc": "Um cheiro forte capaz de fazer a cabeça girar impregna o oponente. Tem 30% de causar confusão em quem fazer contato com esse Pokémon.",
-    "approved": false,
+    "approved": true,
     "original": true
   },
   {
@@ -1475,6 +1475,7 @@
   },
   {
     "name": "zero-to-hero",
-    "ab_desc": "Transforms into its Hero Form when switching out."
+    "ab_desc": "Quando o Pokémon é trocado pela primeira vez em batalha, sem ser derrotado, ele alterna para sua Hero Form até o final da batalha. A habilidade também funciona se golpes que forçam o Pokémon a ser trocado. Gastro Acid, Worry Seed, SImple Beam, Role Play, Skill Swap, Entrainment, Trace, Power of Alchemy, Receiver, Doodle, Mummy, Lingering Aroma, Neutralizing Gas ou Wandering Spirit não funcionam nessa habilidade.",
+    "approved": true
   }
 ]

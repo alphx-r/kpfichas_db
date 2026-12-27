@@ -1300,19 +1300,22 @@
   },
   {
     "name": "sword-of-ruin",
-    "ab_desc": "Lowers Defense of all Pokémon except itself."
+    "ab_desc": "Diminui em 25% a Defense de todos os Pokémon em campo, exceto a própria. Esse efeito dura até que nenhum outro Pokémon com a habilidade esteja presente, e não acumula caso mais de um a tenha. Afeta o dano de Foul Play.",
+    "approved": true
   },
   {
     "name": "symbiosis",
-    "ab_desc": "Passes the bearer's held item to an ally when the ally uses up its item."
+    "ab_desc": "Transfere o próprio item para um aliado imediatamente após ele utilizar seu item original ou perdê-lo através de Bug Bite e Pluck. Não é ativado por movimentos e habilidades de troca de item, Knock Off, Incinerate, Eject Button e não pode transferir Z-Crystal, Mega Stones, Memorys ou Drives. O item transferido entra na contabilização de força de um movimento seguinte, se ganho durante a execução dele.",
+    "approved": true
   },
   {
     "name": "synchronize",
-    "ab_desc": "Copies burns, paralysis, and poison received onto the Pokémon that inflicted them."
+    "ab_desc": "Ao sofrer as condições de status Burn, Paraysis ou Poison, sincroniza-se com seu adversário e transmite a mesma condição para ele. Não funciona em Freeze, Sleep, Drowsy. Efeitos auto infligidos, Psycho Shift e Toxic Spike não ativam a habilidade. A habilidade é ativada antes do consumo de uma Berry capaz de curar o usuário, caso ele a tenha.",
+    "approved": true
   },
   {
     "name": "tablets-of-ruin",
-    "ab_desc": "Diminui em 25% o Attack de todos os Pokémon em campo, exceto o próprio, em 25%. Esse efeito dura até que nenhum outro Pokémon com a habilidade esteja presente, e não acumula caso mais de um a tenha. Afeta o dano de Foul Play;",
+    "ab_desc": "Diminui em 25% o Attack de todos os Pokémon em campo, exceto o próprio. Esse efeito dura até que nenhum outro Pokémon com a habilidade esteja presente, e não acumula caso mais de um a tenha. Afeta o dano de Foul Play.",
     "approved": true
   },
   {
@@ -1453,7 +1456,7 @@
   },
   {
     "name": "vessel-of-ruin",
-    "ab_desc": "Diminui em 25% o Sp. Attack de todos os Pokémon em campo, exceto o próprio, em 25%. Esse efeito dura até que nenhum outro Pokémon com a habilidade esteja presente, e não acumula caso mais de um a tenha.",
+    "ab_desc": "Diminui em 25% o Sp. Attack de todos os Pokémon em campo, exceto o próprio. Esse efeito dura até que nenhum outro Pokémon com a habilidade esteja presente, e não acumula caso mais de um a tenha. Afeta o dano de Foul Play.",
     "approved": true
   },
   {

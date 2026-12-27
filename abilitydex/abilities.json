@@ -1328,7 +1328,8 @@
   },
   {
     "name": "telepathy",
-    "ab_desc": "Protects against friendly Pokémon's damaging moves."
+    "ab_desc": "Permite a evasão de movimentos de dano utilizado por seus aliados, impedindo que seja atingido por eles, mas incapaz de impedir movimentos de status direcionados a ele.",
+    "approved": true
   },
   {
     "name": "tera-shell",
@@ -1352,27 +1353,33 @@
   },
   {
     "name": "thick-fat",
-    "ab_desc": "Halves damage from Fire and Ice moves."
-  },
-  {
-    "name": "thrust",
-    "ab_desc": ""
+    "ab_desc": "Protegido por uma camada espessa de moldura, o Pokémon recebe redução de 50% de dano dos movimentos Ice ou Fire Types, físicos e especiais.",
+    "approved": true
   },
   {
     "name": "tinted-lens",
-    "ab_desc": "Doubles damage inflicted with not-very-effective moves."
+    "ab_desc": "Movimentos não-efetivos tem seu poder dobrado quando utilizados contra o oponente, independente se causariam metade ou menos de dano originalmente. O Doubles damage inflicted with not-very-effective moves.\nDuplica o dano causado por quaisquer movimentos que o Pokémon usa que não são \"muito eficazes\". Esse efeito é independente da eficácia do tipo ser ½× ou menos.",
+    "approved": true
   },
   {
     "name": "torrent",
-    "ab_desc": "Strengthens Water moves to inflict 1.5× damage at 1/3 max HP or less."
+    "ab_desc": "Aumenta em 50% o poder de um movimento Water Type caso o usuário esteja com 1/3 ou menos de seu HP restante.",
+    "approved": true
   },
   {
     "name": "tough-claws",
-    "ab_desc": "Strengthens moves that make contact to 1.33× their power."
+    "ab_desc": "Aumenta o poder de movimento que fazem contato físico em 30%.",
+    "approved": true
+  },
+  {
+    "name": "toxic-boost",
+    "ab_desc": "Quando o usuário estiver sob efeito de Poison ou Badly Poison, aumenta seu Attack em 50%.",
+    "approved": false
   },
   {
     "name": "toxic-chain",
-    "ab_desc": "May cause bad poisoning when the Pokémon hits an opponent with a move."
+    "ab_desc": "Ao utilizar qualquer movimento que não seja de status, há 30% de chance de causar Badly Poison no oponente. Movimentos multi-hit tem chance separada, a cada acerto, de ativar a habilidade. Se um Pokémon com essa habilidade utilizar Knock Off em um oponente com uma Lum Berry ou Pecha Berry, o fruto será consumido para curar o envenenamento, ao invés de removido.",
+    "approved": true
   },
   {
     "name": "toxic-debris",
@@ -1380,23 +1387,29 @@
   },
   {
     "name": "trace",
-    "ab_desc": "Copies an opponent's ability upon entering battle."
+    "ab_desc": "Ao entrar em batalha, copia a habilidade do oponente e passa a utiliza-la. Essa habilidade não é afetada por Role Play, Power of Alchemy, Receiver, Entrainment e não pode copiar Battle Bond, Comatose, Disguise, Flower Gift, Forecast, Gulp Missile, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Power Construct, Power of Alchemy, Receiver, RKS System, Schooling, Shields Down, Stance Change, Trace e Zen Mode.",
+    "approved": true
   },
   {
     "name": "transistor",
-    "ab_desc": "Powers up Electric-type moves."
+    "ab_desc": "Aumenta em 30% o dano causado por um movimento Electric Type.",
+    "approved": true
   },
   {
     "name": "triage",
-    "ab_desc": "This Pokémon's healing moves have their priority increased by 3."
+    "ab_desc": "Movimentos que fornecem cura ao usuário tem sua prioridade aumentada em 3. A habilidade inclui tanto movimentos de dano quanto de status, mas não modifica Aqua Ring, Grassy Terrain, Ingrain, Leech Seed, Pain Split, Present, Pollen Puff ou Z-Moves.",
+    "approved": true
   },
   {
     "name": "truant",
-    "ab_desc": "Skips every second turn."
+    "ab_desc": "A cada segundo turno de uma batalha, o Pokémon precisará descansar ou terá redução da força de seu próximo movimento de dano em 50%. Caso cumpra com essa requisição, seu próximo movimento ganhará 50% de aumento de força. Durante o descanso, nenhuma ação pode ser feita, incluindo utilização de itens. A habilidade só pode ser substituída por Skill Swap ou Role Play.",
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "turboblaze",
-    "ab_desc": "Bypasses targets' abilities if they could hinder or prevent moves."
+    "ab_desc": "Ignora os efeitos das habilidades adversárias ao utilizar um movimento.",
+    "approved": true
   },
   {
     "name": "unaware",
@@ -1420,7 +1433,8 @@
   },
   {
     "name": "unyielding-light",
-    "ab_desc": "O pokémon que possui essa habilidade não pode sofrer alterações de seus atributos por ataques em efeitos primários e secundários."
+    "ab_desc": "O pokémon que possui essa habilidade não pode sofrer alterações de seus atributos por ataques em efeitos primários e secundários.",
+    "approved": true
   },
   {
     "name": "valor-bloom",
@@ -1485,7 +1499,8 @@
   },
   {
     "name": "wimp-out",
-    "ab_desc": "This Pokémon automatically switches out when its HP drops below half."
+    "ab_desc": "Ao alcançar um valor menor que 50% em seu HP, o Pokémon foge da batalha, sendo substituído por um aliado aleatório. Batalhas em que trocas não são permitidas forçam o Pokémon substituto a replicar o HP proporcional ao daquele que foi retirado, podendo executar uma ação somente no turno seguinte. Movimentos e itens podem impedir a troca e dano auto infligido ou por clima não ativam a habilidade. Um item de recuperação utilizado logo após a redução do HP impede a ativação de Wimp Out, com exceção de Shell Bell. Caso ativada por U-Turn ou Volt Switch, o usuário dos movimentos não é trocado. Itens e movimentos que forçam a troca sempre se ativam antes de Wimp Out.",
+    "approved": true
   },
   {
     "name": "wind-power",

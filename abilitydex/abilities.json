@@ -416,7 +416,8 @@
   },
   {
     "name": "friend-guard",
-    "ab_desc": "Decreases all direct damage taken by friendly Pokémon to 0.75×."
+    "ab_desc": "Reduz o dano recebido por aliados em 25%.",
+    "approved": true
   },
   {
     "name": "frisk",

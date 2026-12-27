@@ -1312,19 +1312,23 @@
   },
   {
     "name": "tablets-of-ruin",
-    "ab_desc": "Lowers Attack of all Pokémon except itself."
+    "ab_desc": "Diminui em 25% o Attack de todos os Pokémon em campo, exceto o próprio, em 25%. Esse efeito dura até que nenhum outro Pokémon com a habilidade esteja presente, e não acumula caso mais de um a tenha. Afeta o dano de Foul Play;",
+    "approved": true
   },
   {
     "name": "tangled-feet",
-    "ab_desc": "Doubles evasion when confused."
+    "ab_desc": "Dobra a evasão do usuário quando está afetado por confusão.",
+    "approved": true
   },
   {
     "name": "tangling-hair",
-    "ab_desc": "When this Pokémon takes regular damage from a contact move, the attacking Pokémon's Speed lowers by one stage."
+    "ab_desc": "Diminui em 1 estágio a Speed do adversário quando é atingido por um movimento que causa contato. Movimentos multi-hit ativam individualmente essa habilidade a cada acerto.",
+    "approved": true
   },
   {
     "name": "technician",
-    "ab_desc": "Strengthens moves of 60 base power or less to 1.5× their power."
+    "ab_desc": "Fortalece movimentos de 60 de poder base ou menos em 50%, incluindo golpes com poder variável cujo valor final chegar até esse número. Cálculos extras são ignorados para a consideração da habilidade, e não funciona em dano de confusão.",
+    "approved": true
   },
   {
     "name": "telepathy",
@@ -1333,23 +1337,28 @@
   },
   {
     "name": "tera-shell",
-    "ab_desc": "All damage-dealing moves that hit the Pokémon when its HP is full will not be very effective."
+    "ab_desc": "Um movimento que atingir Terapagos enquanto ele estiver com o HP cheio será pouco efetivo. Não funciona contra golpes de dano direto, Struggle ou dano de confusão.",
+    "approved": true
   },
   {
     "name": "tera-shift",
-    "ab_desc": "When Terapagos enters the battle, it turns into its Terastal Form until the end of the battle. "
+    "ab_desc": "Permite Terapagos a entrar em sua forma Terastal assim que inicia a batalha, até o final dela. Não pode ser copiada, substituída ou neutralizada por outras habilidades e movimentos.",
+    "approved": true
   },
   {
     "name": "teraform-zero",
-    "ab_desc": "As soon as Terapagos assumes its Stellar Form, it will immediately neutralize weather and terrain effects. "
+    "ab_desc": "Habilidade exclusiva de Terapagos: Quando terastaliza em sua forma Stellar, o Pokémon imediatamente remove qualquer efeito de clima ou terreno ativo. Movimentos e habilidades que suprimem outras habilidades podem impedi-la de ativar, enquanto Mummy, Wandering Spirit ou Lingering Aroma podem forçar Terapagos a trocar de habilidade. Teraform Zero não pode ser copiada e nem obtida.",
+    "approved": true
   },
   {
     "name": "teravolt",
-    "ab_desc": "Bypasses targets' abilities if they could hinder or prevent moves."
+    "ab_desc": "Ignora os efeitos das habilidades adversárias ao utilizar um movimento.",
+    "approved": true
   },
   {
     "name": "thermal-exchange",
-    "ab_desc": "Raises Attack when hit by a Fire-type move. Cannot be burned."
+    "ab_desc": "Quando atingido por um movimento Fire Type, aumenta o Attack em 1 estágio. Não proporciona imunidade ou redução de dano, mas torna o Pokémon imune a Burn. Não é ativada se o usuário estiver com Substitute em campo.",
+    "approved": true
   },
   {
     "name": "thick-fat",

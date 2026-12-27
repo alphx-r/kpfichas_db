@@ -455,7 +455,8 @@
   },
   {
     "name": "gooey",
-    "ab_desc": "Lowers attacking Pokémon's Speed by one stage on contact."
+    "ab_desc": "Quando atingido por um movimento que faz contato, a SPEED do atacante é reduzida em -1. Se um Pokémon com essa habilidade é atingido por um movimento multi-strike que faz contato (como Fury Swipes), cada golpe ativa essa habilidade.",
+    "approved": true
   },
   {
     "name": "gorilla-tactics",

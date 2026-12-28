@@ -977,35 +977,43 @@
   },
   {
     "name": "quark-drive",
-    "ab_desc": "Raises highest stat on Electric Terrain, or if holding Booster Energy."
+    "ab_desc": "Aumenta em 30% o stat mais alto do Pokémon entre Attack, Defense, Sp. Attack e Sp. Defense e 50% Speed. Caso haja empate, a ordem será a listada anteriormente. Ativa-se mesmo que o usuário não esteja tocando o solo e não pode ser passada através de Baton Pass. Skill Swap, Doodle e Role Play falham quando usadas contra Quark Drive, enquanto Simple Beam, Worry Seed, Entrainment funcionam. Receiver, Trace, Power of Alchemy, Imposter e Transform não ativam a habilidade.",
+    "approved": true
   },
   {
     "name": "queenly-majesty",
-    "ab_desc": "Opposing Pokémon cannot use priority attacks."
+    "ab_desc": "Impede que movimentos prioritários sejam utilizados contra si ou contra aliados, incluindo aqueles impulsionados por Prankster, Gale Wings ou Triage, contanto que não sejam movimentos que atingem todos os Pokémon em campo. Perish Song, Flower Shield e Rototiler não são afetados, assim como os movimentos prioritários aliados. Queenly Majesty impede a utilização completa de Z-Moves de Status, permitindo que o Z-Power seja ativado, mas o efeito padrão, não.",
+    "approved": true
   },
   {
     "name": "quick-draw",
-    "ab_desc": "Enables the Pokémon to move first occasionally."
+    "ab_desc": "O Pokémon recebe 30% de chance de agir primeiro quando utiliza um movimento que causa dano ao seu adversário, podendo acumular com os efeitos do item Quick Claw. Custap Berry não é ativada no mesmo turno em que Quick Drawn. Caso haja ativação mútua de ambas as habilidades, com ou sem o item, a ordem de velocidade é considerada.",
+    "approved": true
   },
   {
     "name": "quick-feet",
-    "ab_desc": "Increases Speed to 1.5× with a major status ailment."
+    "ab_desc": "Aumenta em 50% a Speed do Pokémon enquanto ele estiver sob uma condição de status. Também impede o debuff de Speed causada por Paralysis.",
+    "approved": true
   },
   {
     "name": "rain-dish",
-    "ab_desc": "Heals for 1/16 max HP after each turn during rain."
+    "ab_desc": "Recupera 1/16 do HP máximo no final de cada turno em que o clima for Chuvoso/Rainy.",
+    "approved": true
   },
   {
     "name": "rattled",
-    "ab_desc": "Raises Speed one stage upon being hit by a Dark, Ghost, or Bug move."
+    "ab_desc": "Aumenta a Speed em 1 estágio ao receber dano de movimentos Dark, Ghost ou Bug Type. Movimentos multi-hit ativam individualmente essa habilidade a cada acerto.",
+    "approved": true
   },
   {
     "name": "receiver",
-    "ab_desc": "When an ally faints, this Pokémon gains its Ability."
+    "ab_desc": "Quando um aliado é derrotado, substitui essa habilidade pela do aliado até o final da batalha, com a condição de não ser a mesma habilidade. Não é ativada caso o aliado tenha Power of Alchemy, Receiver, Trace, Forecast, Flower Gift, Multitype, Illusion, Wonder Guard, Zen Mode, Imposter, Stance Change, Power Construct, Schooling, Comatose, Shields Down, Disguise, RKS System, ou Battle Bond, enquanto Trace, Role Play e Entrainment falham se usadas contra o Pokémon.",
+    "approved": true
   },
   {
     "name": "reckless",
-    "ab_desc": "Strengthens recoil moves to 1.2× their power."
+    "ab_desc": "Aumenta o poder de movimentos que causam Recoil em 20%, exceto Struggle.",
+    "approved": true
   },
   {
     "name": "refraction-core",
@@ -1015,15 +1023,18 @@
   },
   {
     "name": "refrigerate",
-    "ab_desc": "Turns the bearer's Normal moves into Ice moves and strengthens them to 1.3× their power."
+    "ab_desc": "Transforma movimentos Normal Type em Ice Type, aumentando seu poder em 20%.",
+    "approved": true
   },
   {
     "name": "regenerator",
-    "ab_desc": "Heals for 1/3 max HP upon switching out."
+    "ab_desc": "Quando retirado da batalha, restaura 33% do HP máximo do Pokémon. Não é bloqueada por Heal Block.",
+    "approved": true
   },
   {
     "name": "ripen",
-    "ab_desc": "Doubles the effect of berries."
+    "ab_desc": "Duplica o efeito de Berries consumidas em batalha.",
+    "approved": true
   },
   {
     "name": "rivalry",
@@ -1031,55 +1042,69 @@
   },
   {
     "name": "rks-system",
-    "ab_desc": "Changes this Pokémon's type to match its held Memory."
+    "ab_desc": "Altera a tipagem do Pokémon dependendo da Memory que estiver segurando. Role Play, Gastro Acid, Worry Seed, Simple Beam, Entrainment, Skill Swap, Trace, Mummy, Core Enforcer, Power of Alchemy ou Receiver falham contra esta habilidade e Transform e Imposter não copiam a tipagem atual do Pokémon.",
+    "approved": true
   },
   {
     "name": "rock-head",
-    "ab_desc": "Protects against recoil damage."
+    "ab_desc": "Protege o Pokémon contra dano de Recoil, exceto por Struggle, Shadow Rush e Shadow End. Se o usuário adquirir a habilidade Mummy durante um ataque com Recoil, ele recebe o dano que seria ignorado pela habilidade anterior.",
+    "approved": true
   },
   {
     "name": "rocky-payload",
-    "ab_desc": "Powers up Rock-type moves."
+    "ab_desc": "Aumenta a força de movimentos Rock Type em 50% quando utilizados pelo Pokémon.",
+    "approved": true
   },
   {
     "name": "rough-skin",
-    "ab_desc": "Damages attacking Pokémon for 1/8 their max HP on contact."
+    "ab_desc": "Ao ser atingido por um golpe que causa contato, provoca 1/8 do HP máximo do adversário como dano. Movimentos multi-hit ativam individualmente essa habilidade, provocando dano a cada acerto. O atacante desmaia primeiro caso ambos sejam derrotados na troca de movimentos.",
+    "approved": true
   },
   {
     "name": "run-away",
-    "ab_desc": "Ensures success fleeing from wild battles."
+    "ab_desc": "Aumenta em 1 estágio a Evasion do Pokémon em batalha e o torna imune a movimentos e habilidades de armadilha e anti-troca.",
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "sand-force",
-    "ab_desc": "Strengthens Rock, Ground, and Steel moves to 1.3× their power during a sandstorm.  Protects against sandstorm damage."
+    "ab_desc": "Aumenta a força de movimentos Rock, Ground e Steel Type durante o clima Sandstorm/Tempestade de areia, em 33%, também tornando o Pokémon com essa habilidade imune aos efeitos do clima.",
+    "approved": true
   },
   {
     "name": "sand-rush",
-    "ab_desc": "Doubles Speed during a sandstorm.  Protects against sandstorm damage."
+    "ab_desc": "Dobra a Speed do Pokémon enquanto o clima Sandstorm/Tempestade de areia estiver presente, também tornando-o imune aos seus efeitos.",
+    "approved": true
   },
   {
     "name": "sand-spit",
-    "ab_desc": "Creates a sandstorm when hit by an attack."
+    "ab_desc": "Quando atingido por um movimento de dano, invoca uma Sandstorm/Tempestade de Areia na batalha por cinco turnos. A habilidade falha caso o clima já esteja presente. Pode ser estendida para 8 turnos caso o Pokémon esteja segurando uma Smooth Rock.",
+    "approved": true
   },
   {
     "name": "sand-stream",
-    "ab_desc": "Summons a sandstorm that lasts indefinitely upon entering battle."
+    "ab_desc": "Invoca Sandstorm/Tempestade de Areia no início da batalha, durando por 5 turnos ou até uma nova habilidade e movimento a substituírem. O Pokémon mais lento definirá o clima, caso ambos tenham uma habilidade de alteração climática. É sobreposto automaticamente por Heavy Rain, Extremely Harsh Sunlight ou Strong Winds.",
+    "approved": true
   },
   {
     "name": "sand-veil",
-    "ab_desc": "Increases evasion to 1.25× during a sandstorm.  Protects against sandstorm damage."
+    "ab_desc": "Aumenta em 1 estágio a Evasion do Pokémon durante uma Sandstorm/Tempestade de Areia e o torna imune ao seu dano.",
+    "approved": true
   },
   {
     "name": "sap-sipper",
-    "ab_desc": "Absorbs Grass moves, raising Attack one stage."
+    "ab_desc": "Torna-se imune a movimentos Grass Type, recebendo 1 estágio de Atk caso seja atingido por um. Aromatherapy pode ativar a habilidade, mas somente quando usada por um aliado.",
+    "approved": true
   },
   {
     "name": "schooling",
-    "ab_desc": "Wishiwashi becomes Schooling Form when its HP is 25% or higher."
+    "ab_desc": "A partir do nível 20, no início de uma batalha ou no fim de cada rodada, caso o HP esteja acima de 25%, o Pokémon transforma-se em School Form, revertendo a transformação caso o HP abaixe do nível necessário, retornando a Solo Form. Essa habilidade não é afetada por Role Play, Gastro Acid, Worry Seed, Simple Beam, Entrainment, Mummy, Core Enforecer, Skill Swap e não pode ser copiada por Trace, Power of Alchemy, ou Receiver. Um Pokémon que adquirir essa habilidade por meio de Imposter ou Transform não troca de forma.",
+    "approved": true
   },
   {
     "name": "scrappy",
-    "ab_desc": "Lets the Pokémon's Normal and Fighting moves hit Ghost Pokémon."
+    "ab_desc": "Permite que ataques Normal e Fighting Type atinjam adversários Ghost Type, além de conceder imunidade a Intimidate.",
+    "approved": true
   },
   {
     "name": "screen-cleaner",
@@ -1087,7 +1112,8 @@
   },
   {
     "name": "seed-sower",
-    "ab_desc": "Turns the ground into Grassy Terrain when the Pokémon is hit by an attack."
+    "ab_desc": "Transforma o terreno em \"Grassy Terrain' por 5 turnos quando o Pokémon é atingido por um movimento que causa dano. Pode ser estendido para 8 turnos caso esteja segurando um item de extensão. É ativado apenas após o movimento atingir, então Steel Roller e Ice Spinner não o retiram.",
+    "approved": true
   },
   {
     "name": "serene-grace",

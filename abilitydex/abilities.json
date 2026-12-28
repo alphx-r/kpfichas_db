@@ -1115,19 +1115,23 @@
   },
   {
     "name": "shell-armor",
-    "ab_desc": "Protects against critical hits."
+    "ab_desc": "Bloqueia o recebimento de Critical Hits.",
+    "approved": true
   },
   {
     "name": "shield-dust",
-    "ab_desc": "Protects against incoming moves' extra effects."
+    "ab_desc": "Bloqueia efeitos adicionais de movimentos que causam dano, incluindo os proporcionados por Poison Touch, Toxic Chain, Stench, King's Rock e Razor Fang.",
+    "approved": true
   },
   {
     "name": "shields-down",
-    "ab_desc": "Transforms this Minior between Core Form and Meteor Form.  Prevents major status ailments and drowsiness while in Meteor Form."
+    "ab_desc": "Alterna a forma de Minior de Meteor Form para Core Form caso seu HP esteja abaixo de 50% ao fim ou início de um turno, tornando-o imune a condições de status, incluindo Drowzy e Rest, mas não impedindo o funcionamento de Toxic Spikes caso Minior esteja em contato com o solo por causa de Gravity, Ingrain ou da perda de seu Flying Type. Role Play, Gastro Acid, Worry Seed, Simple Beam, Skill Swap, Entrainment, Trace, Power of Alchemy, Receiver, Mummy, Imposter, Transform, Mold Breaker, Turboblaze e Teravolt não têm efeito contra Shields Down.",
+    "approved": true
   },
   {
     "name": "simple",
-    "ab_desc": "Doubles the Pokémon's stat modifiers.  These doubled modifiers are still capped at -6 or 6 stages."
+    "ab_desc": "Doubles the Pokémon's stat modifiers.  These doubled modifiers are still capped at -6 or 6 stages.\nDobra a modificiação de stats do usuário. Baton Pass usado contra este Pokémon não dobra os stats, mas se usado pelo Pokémon, sim. Não afeta modificações causadas por Z-Moves ou Z-Power, mas afeta Evoboost e Clangorous Soulblaze. Psych Up copia os stats dobrados.",
+    "approved": true
   },
   {
     "name": "skill-link",

@@ -1091,11 +1091,13 @@
   },
   {
     "name": "serene-grace",
-    "ab_desc": "Doubles the chance of moves' extra effects occurring."
+    "ab_desc": "Dobra a chance de efeitos secundários serem ativados a partir de seus movimentos. King's Rock e Razor Fang também tem sua chance de Flinch dobrada. Não afeta movimentos de status.",
+    "approved": true
   },
   {
     "name": "shadow-shield",
-    "ab_desc": "When this Pokémon has full HP, regular damage from moves is halved."
+    "ab_desc": "Diminui pela metade o dano recebido por movimentos quando o HP está no máximo. Movimentos que dão dano direto não são reduzidos e apenas o primeiro dano de um golpe multi-hit tem sua força diminuída, com o restante ocorrendo normalmente. Essa habilidade não pode ser ignorada por outros movimentos e habilidades, mas ainda pode ser trocada ou suprimida.",
+    "approved": true
   },
   {
     "name": "shadow-tag",
@@ -1103,15 +1105,18 @@
   },
   {
     "name": "sharpness",
-    "ab_desc": "Powers up slicing moves."
+    "ab_desc": "Aumenta em 50% o poder de movimentos cortantes.",
+    "approved": true
   },
   {
     "name": "shed-skin",
-    "ab_desc": "Has a 33% chance of curing any major status ailment after each turn."
+    "ab_desc": "Detém 33% de chance de curar alguma condição de status ao final de cada turno, impedindo os seus efeitos de prosseguirem.",
+    "approved": true
   },
   {
     "name": "sheer-force",
-    "ab_desc": "Strengthens moves with extra effects to 1.3× their power, but prevents their extra effects."
+    "ab_desc": "Remove efeitos secundários de golpes com dano para aumentar sua força em 30%. Fling, dano de recuo, diminuição dos próprios stats, potência variável, acerto garantido, alta taxa de crítico e turno de carregamento não são considerados efeitos adicionais. Se um movimento for fortalecido por Sheer Force, ele não ativará itens ou efeitos de habilidade ativáveis após o ataque, incluindo Eject Button, Shell Bell, Red Card, Kee Berry, Maranga Berry, Color Change, Pickpocket, Wimp Out, Emergency Exit, e Berserk.",
+    "approved": true
   },
   {
     "name": "shell-armor",

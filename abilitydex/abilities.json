@@ -1130,88 +1130,104 @@
     "ab_desc": "Doubles the Pokémon's stat modifiers.  These doubled modifiers are still capped at -6 or 6 stages."
   },
   {
-    "name": "skater",
-    "ab_desc": ""
-  },
-  {
     "name": "skill-link",
-    "ab_desc": "Extends two-to-five-hit moves and Triple Kick to their full length every time."
+    "ab_desc": "Força movimentos multi-hi a sempre acertarem em seu respectivo valor máximo, aplicando verificação de Accuracy para cada uma das tentativas de acerto. Se a habilidade for perdida por efeito de outra habilidade ou movimento durante o progresso do golpe, o valor máximo ainda é aplicado.",
+    "approved": true
   },
   {
     "name": "slow-start",
-    "ab_desc": "Halves Attack and Speed for five turns upon entering battle."
+    "ab_desc": "Reduz pela metade o Attack e a Speed do Pokémon durante seus 5 primeiros turnos, resetando caso o usuário seja retirado da batalha. Afeta os modificadores de Foul Play e de Body Press e caso seja suprimida por outra habilidade ou movimento, remove a redução.",
+    "approved": true
   },
   {
     "name": "slush-rush",
-    "ab_desc": "During Hail, this Pokémon has double Speed."
+    "ab_desc": "Dobra a Speed durante Hailstorm/Hail e torna o Pokémon imune ao dano, caso não seja Ice Type.",
+    "approved": true
   },
   {
     "name": "sniper",
-    "ab_desc": "Strengthens critical hits to inflict 3× damage rather than 2×."
+    "ab_desc": "Inicia a probabilidade de crítico no estágio 3 ao invés de 2, aumentando o poder de golpes críticos para 225%.",
+    "approved": true
   },
   {
     "name": "snow-cloak",
-    "ab_desc": "Increases evasion to 1.25× during hail.  Protects against hail damage."
+    "ab_desc": "Aumenta em 1 estágio a Evasion durante Hailstorm/Hail e torna-o imune ao dano, caso não seja um Ice Type. Fora de batalha, concede +1 rolagem adicional em localizações polares.",
+    "approved": true
   },
   {
     "name": "snow-warning",
-    "ab_desc": "Summons hail that lasts indefinitely upon entering battle."
+    "ab_desc": "Invoca Hail/Nevasca ao entrar no campo de batalha, tendo duração fixa de 5 turnos. O Pokémon mais lento definirá o clima, caso ambos tenham uma habilidade de alteração climática. É sobreposto automaticamente por Heavy Rain, Extremely Harsh Sunlight ou Strong Winds.",
+    "approved": true
   },
   {
     "name": "solar-power",
-    "ab_desc": "Increases Special Attack to 1.5× but costs 1/8 max HP after each turn during strong sunlight."
+    "ab_desc": "Aumenta em 50% o Sp. Attack durante o clima Ensolarado/Sunny, mas causa 1/8 do HP máximo do Pokémon como dano ao final de cada turno.",
+    "approved": true
   },
   {
     "name": "solid-rock",
-    "ab_desc": "Decreases damage taken from super-effective moves by 1/4."
+    "ab_desc": "Reduz em 25% o dano de movimentos super-efetivos.",
+    "approved": true
   },
   {
     "name": "soul-heart",
-    "ab_desc": "This Pokémon's Special Attack rises by one stage every time any Pokémon faints."
+    "ab_desc": "Sempre que um Pokémon em campo é derrotado, incluindo aliados e adversários, aumenta o Sp. Attack do usuário em um estágio.",
+    "approved": true
   },
   {
     "name": "soundproof",
-    "ab_desc": "Protects against sound-based moves."
+    "ab_desc": "Torna-se imune a qualquer movimento e itens baseados em som, incluindo Heall Bell.",
+    "approved": true
   },
   {
     "name": "speed-boost",
-    "ab_desc": "Raises Speed one stage after each turn."
+    "ab_desc": "Ao fim de cada turno, aumenta a Speed em 1 estágio.",
+    "approved": true
   },
   {
     "name": "spicy-spray",
-    "ab_desc": "When the Pokémon takes damage from a move, it burns the attacker."
+    "ab_desc": "Aplica a condição de status Burn no oponente quando este o atinge com um movimento de dano, ativando-se mesmo caso o usuário desmaie. Não funciona caso Substitute esteja no lado aliado, mas ativa-se a cada acerto de um movimento multi-hit.",
+    "approved": true
   },
   {
     "name": "stakeout",
-    "ab_desc": "This Pokémon's moves have double power against Pokémon that switched in this turn."
+    "ab_desc": "Dobra o poder dos movimentos usados contra alvos que trocarem no turno.",
+    "approved": true
   },
   {
     "name": "stall",
-    "ab_desc": "Makes the Pokémon move last within its move's priority bracket."
+    "ab_desc": "Torna-se sempre o último Pokémon a agir, independente de sua Speed. Não funciona em Quick Claw, não é afetado por Trick Room e é ordenado através da Speed caso mais de um Pokémon tenha Stall.",
+    "approved": true
   },
   {
     "name": "stalwart",
-    "ab_desc": "Ignores moves and abilities that draw in moves."
+    "ab_desc": "Ignora movimentos e habilidades que redirecionam outros movimentos.",
+    "approved": true
   },
   {
     "name": "stamina",
-    "ab_desc": "Raises this Pokémon's Defense by one stage when it takes damage from a move."
+    "ab_desc": "Aumenta a Def em 1 estágio quando atingido por um movimento. Golpes multi-hit causam a ativação da habilidade a cada acerto.",
+    "approved": true
   },
   {
     "name": "stance-change",
-    "ab_desc": "Changes Aegislash to Blade Forme before using a damaging move, or Shield Forme before using King’s Shield."
+    "ab_desc": "Alterna a forma de Aegislash entre Shield Form e Blade Form. Qualquer movimento de dano alterna para a Blade Form, enquanto King's Shield alterna para a Shield Form antes dos movimentos acontecerem. Role Play, Gastro Acid, Worry Seed, Simple Beam, Entrainment, Skill Swapm, Trace, Power of Alchemy, Receiver, Mummy e Core Enforcer não funcionam, enquanto outros Pokémon que receberem essa habilidade não a ativam.",
+    "approved": true
   },
   {
     "name": "static",
-    "ab_desc": "Has a 30% chance of paralyzing attacking Pokémon on contact."
+    "ab_desc": "Proporciona 30% de chance de causar Paralysis no oponente após receber um golpe de contato.",
+    "approved": true
   },
   {
     "name": "steadfast",
-    "ab_desc": "Raises Speed one stage upon flinching."
+    "ab_desc": "Aumenta em 1 estágio a Speed do Pokémon quando ele é afligido por flinch.",
+    "approved": true
   },
   {
     "name": "steam-engine",
-    "ab_desc": "Boosts the Speed stat drastically when the Pokémon is hit by a Fire- or Water-type move."
+    "ab_desc": "Movimentos Water Type e Fire Type aumentam a Speed do usuário em 6 estágios, aplicando-se após qualquer redução causada pelo movimento. Fora de batalha, contabiliza cada interação entre o Egg e o Pokémon como 2 turnos para a eclosão, não acumulativo com outras habilidades.",
+    "approved": true
   },
   {
     "name": "steel-plumage",
@@ -1221,20 +1237,24 @@
   },
   {
     "name": "steelworker",
-    "ab_desc": "This Pokémon's Steel moves have 1.5× power."
+    "ab_desc": "Aumenta em 50% o poder dos movimentos Steel Type do usuário.",
+    "approved": true
   },
   {
     "name": "steely-spirit",
-    "ab_desc": "Powers up ally Pokémon's Steel-type moves."
+    "ab_desc": "Aumenta em 50% o poder de movimentos do tipo Steel utilizados pelo usuário e por seus aliados.",
+    "approved": true
   },
   {
     "name": "stench",
     "ab_desc": "Ao atacar, tem 10% de chance de fazer o alvo recuar (flinch). A chance sobe para 20% quando o golpe usado é do tipo Scent. Não acumula com King's Rock.",
-    "approved": true
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "sticky-hold",
-    "ab_desc": "Prevents a held item from being removed by other Pokémon."
+    "ab_desc": "Impede que o Held Item do Pokémon seja retirado por meio de movimentos e habilidades, com exceção de Sticky Barb. Fora de batalha, concede +1 rolagem em localizações aquáticas.",
+    "approved": true
   },
   {
     "name": "stoic-gaze",
@@ -1244,7 +1264,8 @@
   },
   {
     "name": "storm-drain",
-    "ab_desc": "Redirects single-target Water moves to this Pokémon where possible.  Absorbs Water moves, raising Special Attack one stage."
+    "ab_desc": "Força movimentos Water Type a sempre acertarem e serem direcionados ao Pokémon, incluindo os de aliados. tornando-se imune a eles e aumentando seu Sp. Attack em 1 estágio a cada ativação. Movimentos multi-hit proporcionam ativação a cada acerto e Absorb Bulb ou Luminous Moss não são ativados se em posse do Pokémon.",
+    "approved": true
   },
   {
     "name": "stormblaze",
@@ -1254,7 +1275,8 @@
   },
   {
     "name": "strong-jaw",
-    "ab_desc": "Strengthens biting moves to 1.5× their power."
+    "ab_desc": "Aumenta em 50% a força dos movimentos do tipo \"Mordida\".",
+    "approved": true
   },
   {
     "name": "sturdy",
@@ -1262,7 +1284,8 @@
   },
   {
     "name": "suction-cups",
-    "ab_desc": "Prevents being forced out of battle by other Pokémon's moves."
+    "ab_desc": "Impede que o adversário seja forçado a sair do campo de batalha por meio de movimentos, itens ou outras habilidades. Red Card é consumido, mas não possibilita a troca ou fuga do Pokémon. Fora da batalha, concede uma rolagem adicional em localizações aquáticas.",
+    "approved": true
   },
   {
     "name": "sugar-rush",
@@ -1272,31 +1295,38 @@
   },
   {
     "name": "super-luck",
-    "ab_desc": "Raises moves' critical hit rates one stage."
+    "ab_desc": "Aumenta a chance de crítico em 1 estágio. Fora de Batalha, há uma chance de encontrar um item no fim de um combate, mas exclusivamente se o Pokémon participar dele. O Jogador deve rolar 1d100.",
+    "approved": true
   },
   {
     "name": "supersweet-syrup",
-    "ab_desc": "Once per battle, when a Pokémon with Supersweet Syrup enters the battle, it lowers the evasion stat of all adjacent opponents by one stage. "
+    "ab_desc": "Uma vez por batalha diminui em 1 estágio a Evasion de todos os adversários presentes no campo.",
+    "approved": true
   },
   {
     "name": "supreme-overlord",
-    "ab_desc": "Attack and Special Attack are boosted for each party Pokémon that has been defeated."
+    "ab_desc": "Aumenta em 10% o Attack e o Sp. Attack para cada aliado derrotado em batalha. O limite é 50%.",
+    "approved": true
   },
   {
     "name": "surge-surfer",
-    "ab_desc": "Doubles this Pokémon's Speed on Electric Terrain."
+    "ab_desc": "Dobra a SPeed do Pokémon enquanto Electric Terrain estiver ativo.",
+    "approved": true
   },
   {
     "name": "swarm",
-    "ab_desc": "Strengthens Bug moves to inflict 1.5× damage at 1/3 max HP or less."
+    "ab_desc": "Aumenta em 50% a força de movimentos Bug Type quando o usuário está com 50% ou menos de HP. Fora de batalha proporciona +1 rolagem em qualquer localização, exceto cidades e localizações polares.",
+    "approved": true
   },
   {
     "name": "sweet-veil",
-    "ab_desc": "Prevents friendly Pokémon from sleeping."
+    "ab_desc": "Impede que o Pokémon com esta habilidade e seus aliados sejam afligidos por Sleep e Drowzy. Rest e Yawn falham quando utilizados.",
+    "approved": true
   },
   {
     "name": "swift-swim",
-    "ab_desc": "Doubles Speed during rain."
+    "ab_desc": "Dobra a Speed do Pokémon durante o clima chuvoso.",
+    "approved": true
   },
   {
     "name": "sword-of-ruin",
@@ -1386,7 +1416,7 @@
   {
     "name": "toxic-boost",
     "ab_desc": "Quando o usuário estiver sob efeito de Poison ou Badly Poison, aumenta seu Attack em 50%.",
-    "approved": false
+    "approved": true
   },
   {
     "name": "toxic-chain",
@@ -1395,7 +1425,8 @@
   },
   {
     "name": "toxic-debris",
-    "ab_desc": "Scatters poison spikes at the feet of the opposing team when the Pokémon takes damage from physical moves."
+    "ab_desc": "Espalha Toxic Spikes no campo adversário quando atingido por um golpe físico. Movimentos multi-hit ativam individualmente essa habilidade.",
+    "approved": true
   },
   {
     "name": "trace",

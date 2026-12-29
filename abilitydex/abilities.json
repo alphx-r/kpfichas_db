@@ -1219,7 +1219,8 @@
   },
   {
     "name": "shadow-tag",
-    "ab_desc": "Prevents opponents from fleeing or switching out."
+    "ab_desc": "Impede que adversários escapem ou troquem de Pokémon, com exceção de Ghost-types. Movimentos de troca forçada permitem a substituição, enquanto Shed Shell permite trocar e Run Away ou Smoke Ball permitem fugir. Não afeta aliados ou ghost-types.\n\nFora da batalha: Concede +1 rolagem em qualquer bioma escolhido pelo jogador, exceto biomas assombrados.",
+    "approved": true
   },
   {
     "name": "sharpness",
@@ -1407,7 +1408,8 @@
   },
   {
     "name": "sturdy",
-    "ab_desc": "Prevents being KOed from full HP, leaving 1 HP instead.  Protects against the one-hit KO moves regardless of HP."
+    "ab_desc": "Impede que o Pokémon seja derrotado por um golpe único (OHKO), deixando-o com 1 HP. Só funciona com HP máximo, podendo ser ativado novamente após recuperar toda a vida. Tem prioridade sobre Focus Sash, mas é ignorado por Mold Breaker. Em golpes múltiplos, só protege contra os ataques enquanto o Pokémon estiver com HP máximo. Não funciona contra Destiny Bond ou Perish Song.",
+    "approved": true
   },
   {
     "name": "suction-cups",

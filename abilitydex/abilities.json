@@ -704,15 +704,18 @@
   },
   {
     "name": "magician",
-    "ab_desc": "Steals the target's held item when the bearer uses a damaging move."
+    "ab_desc": "Ao atingir um Pokémon com um movimento de dano, rouba seu Held Item, contanto que o usuário não tenha um. Fling, Natural Gift, Future Sight e Doom Desire não ativam a habilidade, enquanto Present só ativa caso dê dano. Thief, Covet, Knock Off, Pluck, Bug Bite e Incinerate serão ativados antes de Magician roubar o item, enquanto Sticky Barb transfere com seu próprio efeito também antes de ser roubado. Não ativa se o oponente estiver segurando uma Gem, mas ativa-se após o consumo de Power Herb, assim como de outros itens. Magician não rouba o item caso o usuário desmaie por conta de Rocky Helmet e Liquid Ooze, mas rouba normalmente esses mesmos itens em outras circunstâncias, assim como Focus Band. Magician pode ser alterado para Mummy e só é ativada após o último acerto de um movimento multi-hit. U-turn, Volt Switch, Dragon Tail e Circle Throw não impedem o roubo do item e Magician tem prioridade encima de Pickpocket, o que faz a última sempre roubar o item. Magician não pode roubar Z-Crystal, Memorys, Drivers ou Mega Stones.",
+    "approved": true
   },
   {
     "name": "magma-armor",
-    "ab_desc": "Prevents freezing."
+    "ab_desc": "Torna o Pokémon imune a Freeze e impede Berries que curem essa condição de serem utilizadas. Fora de batalha, contabiliza cada interação entre o Egg e o Pokémon como 2 turnos para a eclosão, não acumulativo com outras habilidades.",
+    "approved": true
   },
   {
     "name": "magnet-pull",
-    "ab_desc": "Prevents Steel opponents from fleeing or switching out."
+    "ab_desc": "Impede que Pokémon Steel Type escapem da batalha, incluindo movimentos de fuga ou de troca. Shed Shell permite a troca, mas não a fuga ou Teleport, enquanto Run Away e Smoke Ball permitem a fuga e o Teleport, mas não a troca. Essa habilidade não afeta aliados ou adversários Ghost e Steel Types.",
+    "approved": true
   },
   {
     "name": "marvel-scale",

@@ -216,7 +216,8 @@
   },
   {
     "name": "cud-chew",
-    "ab_desc": "Causes the Pokémon to reuse an already consumed Berry at the end of the next turn."
+    "ab_desc": "Ao utilizar uma Berry ou receber seu efeito através de Fling, o efeito irá ativar novamente ao fim do próximo turno.",
+    "approved": true
   },
   {
     "name": "curious-medicine",
@@ -245,11 +246,13 @@
   },
   {
     "name": "dark-aura",
-    "ab_desc": "Strengthens Dark moves to 1.33× their power for all friendly and opposing Pokémon."
+    "ab_desc": "Fortalece movimentos Dark Type em 33% para todos os Pokémon no campo, inclusive adversários.",
+    "approved": true
   },
   {
     "name": "dauntless-shield",
-    "ab_desc": "Boosts Defense in battle."
+    "ab_desc": "Ao entrar em campo pela primeira vez, aumenta A Defense em 1 estágio.",
+    "approved": true
   },
   {
     "name": "dazzling",
@@ -269,7 +272,8 @@
   },
   {
     "name": "delta-stream",
-    "ab_desc": "Creates a mysterious air current, which cannot be replaced and causes moves to never be super effective against Flying Pokémon."
+    "ab_desc": "Ao entrar em campo, altera o clima para Strong Winds/Ventania, impedindo que movimentos super efetivos contra Flying Type causem esse dano, tornando-os dano neutro. Também impede qe movimentos de clima sejam utilizados,. Dura até o Pokémon permanecer em campo e só pode ser substituída pelas habilidades Desolate Land ou Primordial Sea e seus respectivos efeitos climáticos.",
+    "approved": true
   },
   {
     "name": "dense-musk",
@@ -279,7 +283,7 @@
   },
   {
     "name": "desolate-land",
-    "ab_desc": "Quando entra em campo, a habilidade cria luz solar extremamente severa. Juntamente com os efeitos usuais de Ensolarado, a luz solar extremamente severa causa falhas nos movimentos Water-type, que causam danos (a menos que um Pokémon em campo tenha o Air Lock ou Cloud Nine). Além disso, a luz solar extremamente severa faz com que os movimentos de modificação do tempo Sunny Day, Rain Dance, Sandstorm e Hail falhem; assim como as habilidades  Sunny Day, Rain Dance, Sandstorm, e Hail. Uma vez em vigor, enquanto o Pokémon estiver em campo, a luz solar permanecerá em vigor.",
+    "ab_desc": "Ao entrar em campo, altera o clima para Extremely Harsh Sunlight/Sol Abrasador, impedindo que movimentos Water Type sejam utilizados, assim como outros movimentos de clima, exceto se o oponente tiver Air Lock ou Cloud Nine. Dura até o Pokémon permanecer em campo e só pode ser substituída pelas habilidades Primordial Sea ou Delta Stream e seus respectivos efeitos climáticos.",
     "approved": true
   },
   {
@@ -294,11 +298,13 @@
   },
   {
     "name": "dragonize",
-    "ab_desc": "The Pokémon's Normal-type moves become Dragon-type moves and their power is boosted by 20%."
+    "ab_desc": "Todos os movimentos Normal Type tornam-se Dragon Type e recebem 20% de bônus de dano.",
+    "approved": true
   },
   {
     "name": "dragons-maw",
-    "ab_desc": "Powers up Dragon-type moves."
+    "ab_desc": "Potencializa movimentos Dragon Type utilizados pelo usuário, aumentando seu dano em 50%.",
+    "approved": true
   },
   {
     "name": "drizzle",
@@ -322,11 +328,13 @@
   },
   {
     "name": "earth-eater",
-    "ab_desc": "Restores HP when hit by a Ground-type move."
+    "ab_desc": "Restaura 1/4 do HP máximo do Pokémon quando atingido por um movimento Ground Type, tornando-o imune a ele.",
+    "approved": true
   },
   {
     "name": "eelevate",
-    "ab_desc": "The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pokémon knocks out a target with an attack, its highest stat is boosted by 1 stage."
+    "ab_desc": "Torna-se imune a movimentos Ground Type - Exceto Thousand Arrows - e efeitos de campo. Usuários Poison Type deixam de remover Toxic Spikes ao sair do campo e as imunidades podem ser perdidas caso o Pokémon com Levitate seja afetado por Gravity, Smack Down, Thousand Arrows ou segurar uma Iron Ball. Também proporciona +1 estágio em seu stat mais alto, exceto HP, sempre que o Pokémon derrotar um adversário.",
+    "approved": true
   },
   {
     "name": "effect-spore",
@@ -340,15 +348,18 @@
   },
   {
     "name": "electromorphosis",
-    "ab_desc": "When hit by an attack, the power of the next Electric-type move it uses is doubled."
+    "ab_desc": "Quando atingido por um movimento, seu próximo movimento Electric Type torna-se Charged/Carregado, dando o dobro do dano que daria normalmente.",
+    "approved": true
   },
   {
     "name": "embody-aspect",
-    "ab_desc": "Embody Aspect boosts a particular stat, depending on the form of a Terastallized Ogerpon"
+    "ab_desc": "Após terastalizar, a habilidade de Ogerpon torna-se Embody Aspect, aumentando um de seus status em 1 estágio a depender de sua máscara. Speed, Sp. Defense, Attack e Defense são, respectivamente, aumentados através de Teal Mask, Wellspring Mask, Hearthflame Mask e Cornestone Mask.",
+    "approved": true
   },
   {
     "name": "emergency-exit",
-    "ab_desc": "This Pokémon automatically switches out when its HP drops below half."
+    "ab_desc": "Quando o HP máximo do Pokémon estiver abaixo de 50%, o Pokémon fugirá da batalha, retornando à sua Pokébola e enviando um aliado aleatório para o campo. Em batalhas em que trocas são proibidas, o Pokémon trocado virá com o mesmo HP que o portador dessa habilidade. Confusão, Pain Split, Sheer Force, Substitute, Belly Drum e Curse não ativam Emergency Exit, assim como o consumo de Berries para recuperação imediata do HP perdido. No entanto, Shell  Bell pode ativá-la. Golpes multi-hit ativam no último acerto e se Emergency Exit ativar por uso de U-Turn ou Volt Switch, o adversário não trocará. Outros itens e movimentos que forçam a troca ativam antes da habilidade e movimentos armadilha não impedem a habilidade.",
+    "approved": true
   },
   {
     "name": "entrenched",

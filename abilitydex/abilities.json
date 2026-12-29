@@ -716,47 +716,49 @@
   },
   {
     "name": "marvel-scale",
-    "ab_desc": "Increases Defense to 1.5× with a major status ailment."
-  },
-  {
-    "name": "medic",
-    "ab_desc": ""
+    "ab_desc": "Aumenta a Defense do usuário em 50% quando sob efeito de alguma condição de status. Quando curado, perde o aumento da resistência.",
+    "approved": true
   },
   {
     "name": "mega-launcher",
-    "ab_desc": "Strengthens aura and pulse moves to 1.5× their power."
+    "ab_desc": "Aumenta o poder de movimentos de Aura e Pulso de dano em 50% e aumentando a cura de Heal Pulse para 75% do HP máximo do alvo.",
+    "approved": true
   },
   {
     "name": "mega-sol",
-    "ab_desc": "The Pokémon can use its moves as if the weather were harsh sunlight."
-  },
-  {
-    "name": "melee",
-    "ab_desc": ""
+    "ab_desc": "Faz com que todos os movimentos usados tenham seus efeitos aplicados como se o clima em campo fosse Ensolarado/Harsh Sunlight, independente do clima verdadeiro.",
+    "approved": true
   },
   {
     "name": "merciless",
-    "ab_desc": "This Pokémon's moves critical hit against poisoned targets."
+    "ab_desc": "Movimentos utilizados contra alvos envenenados tem garantia de serem Critical Hits, exceto sob efeito de Battle Armor, Shell Armor ou Lucky Chant.",
+    "approved": true
   },
   {
     "name": "mimicry",
-    "ab_desc": "Changes type depending on the terrain."
+    "ab_desc": "Altera a tipagem do usuário dependendo do terreno em campo, tornando-o Electric, Grass, Poison, Fairy ou Psychic com base em Electric, Grassy, Miasma, Misty ou Psychic, respectivamente. Quando o campo desaparece, o Pokémon reverte para sua tipagem original.",
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "mind-force",
-    "ab_desc": "O Pokémon canaliza seus movimentos especiais pelo corpo, transformando-os em força bruta e aplicando seu Attack ao invés de seu Sp. Attack neles."
+    "ab_desc": "O Pokémon canaliza seus movimentos especiais pelo corpo, transformando-os em força bruta e aplicando seu Attack ao invés de seu Sp. Attack neles.",
+    "approved": true
   },
   {
     "name": "minds-eye",
-    "ab_desc": "The Pokémon ignores changes to opponents' evasiveness, its accuracy can't be lowered, and it can hit Ghost types with Normal- and Fighting-type moves."
+    "ab_desc": "O Pokémon ignora mudanças de Evasion do oponente, torna-se imune a reduções de Accuracy e pode atingir Ghost Types com movimentos Normal e Fighting Type.",
+    "approved": true
   },
   {
     "name": "minus",
-    "ab_desc": "Increases Special Attack to 1.5× when a friendly Pokémon has Plus or Minus."
+    "ab_desc": "Aumenta o Sp. Attack em 50% se houver um aliado com Minus ou Plus em batalha. Magnetic Flux proporciona aumento de 1 estágio de Defense e Sp. Defense para esses aliados, enquanto Gear Up aumenta em 1 estágio o Attack e o Sp. Attack.",
+    "approved": true
   },
   {
     "name": "mirror-armor",
-    "ab_desc": "Reflects any stat-lowering effects."
+    "ab_desc": "Reflete reduções de stats de movimentos e habilidades de volta ao usuário. Octolock e outro Mirror Armor não podem ser refletidos, enquanto Magic Bounce funciona normalmente. Se múltiplos Pokémon tiverem seus stats diminuídos pelo mesmo efeito, apenas a redução vinculada ao usuároio é refletida. Sticky Web faz com que o efeito reflita para o oponente. Se o usuário estiver sob efeito de Spicy Extract, o movimento irá aumentar o Attack do alvo, enquanto a redução de defesa é refletida para o usuário.",
+    "approved": true
   },
   {
     "name": "misty-surge",

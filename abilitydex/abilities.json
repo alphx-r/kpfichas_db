@@ -760,107 +760,118 @@
   },
   {
     "name": "misty-surge",
-    "ab_desc": "When this Pokémon enters battle, it changes the terrain to Misty Terrain."
+    "ab_desc": "Ativa Misty Terrain ao entrar em batalha, durando por 5 turnos.",
+    "approved": true
   },
   {
     "name": "mold-breaker",
-    "ab_desc": "Bypasses targets' abilities if they could hinder or prevent a move."
-  },
-  {
-    "name": "mood-maker",
-    "ab_desc": ""
+    "ab_desc": "Ignora os efeitos de todas as habilidades ignoráveis em campo, incluindo as de aliados, enquanto utiliza um movimento.",
+    "approved": true
   },
   {
     "name": "moody",
-    "ab_desc": "Raises a random stat two stages and lowers another one stage after each turn."
+    "ab_desc": "Ao final de cada turno, aumenta um stat aleatório em 2 estágios e diminui outro em 1 estágio, podendo afetar Attack, Defense, Sp. Attack, Sp. Defense e Speed. Stats que já estiverem em seus limites, negativos ou positivos, são desconsiderados. Caso todos estejam em +6, Moody diminuirá em 1 estágio um dos stats, fazendo o mesmo na situação inversa.",
+    "approved": true
   },
   {
     "name": "motor-drive",
-    "ab_desc": "Absorbs Electric moves, raising Speed one stage."
+    "ab_desc": "Ao ser atingido por um movimento Electric Type, aumenta a Speed em 1 estágio e proporciona imunidade ao Pokémon. Movimentos multi-hit dessa tipagem ativam a habilidade apenas uma vez.",
+    "approved": true
   },
   {
     "name": "moxie",
-    "ab_desc": "Raises Attack one stage upon KOing a Pokémon."
+    "ab_desc": "Após derrotar um Pokémon, incluindo aliados, e após ter utilizado um movimento de dano, aumenta seu Attack em 1 estágio, limitado aos 6 estágios possíveis.",
+    "approved": true
   },
   {
     "name": "multiscale",
-    "ab_desc": "Halves damage taken from full HP."
+    "ab_desc": "Reduz pela metade o dano recebido por golpes físicos e especiais quando o HP está no máximo, exceto movimentos de dano direto.",
+    "approved": true
   },
   {
     "name": "multitype",
-    "ab_desc": "Changes Arceus's type and form to match its held Plate."
+    "ab_desc": "Altera a tipagem de Arceus para a de sua Plate correspondente. Não é afetado por Gastro Acid, Worry Seed, Simple Beam, Role Play, Skill Swap, Entrainment, Mummy, Lingering Aroma, Core Enforcer, Neutralizing Gas e Wandering Spirit, e não pode ser copiada por Power of Alchemy, Receiver ou Trace.",
+    "approved": true
   },
   {
     "name": "mummy",
-    "ab_desc": "Changes attacking Pokémon's abilities to Mummy on contact."
+    "ab_desc": "Ao ser atingido por um movimento de contato, a habilidade do atacante torna-se Mummy. Quando Mummy sobrepôe Rock Head, o adversário sofrerá dano de recuo. Com Parental Bond, o primeiro ataque alterna a habilidade para Mummy, mas o segundo ataque ainda ocorrerá.Zen Mode, Stance Change, Schooling, Battle Bond, Shields Down, RKS System, Disguise, Comatose, e Mummy não são afetados por Mummy.",
+    "approved": true
   },
   {
     "name": "mycelium-might",
-    "ab_desc": "Status moves go last, but are not affected by the opponent's ability."
+    "ab_desc": "Movimentos de status sempre são utilizados por último em uma batalha, mas tornando-se imunes aos efeitos de habilidades dos adversários.",
+    "approved": true
   },
   {
     "name": "natural-cure",
-    "ab_desc": "Cures any major status ailment upon switching out."
+    "ab_desc": "Ao retornar para a Pokébola, cura qualquer condição de status que o Pokémon estiver sofrendo.",
+    "approved": true
   },
   {
     "name": "neuroforce",
-    "ab_desc": "Increases super-effective damage dealt to 1.25×."
+    "ab_desc": "Causa mais danos com movimentos superefetivos, independentemente do multiplicador de eficácia.",
+    "approved": true
   },
   {
     "name": "neutralizing-gas",
-    "ab_desc": "Neutralizes abilities of all Pokémon in battle."
+    "ab_desc": "Suprime efeitos das habilidades de outros Pokémon em batalha, reativando-as quando o Pokémon é retirado de campo. Não funciona contra Neutralizing Gas, Stance Change e Schooling, enquanto Trace, Role Play, Skill Swap, Wandering Spirit falham se usadas contra ele. Gastro Acid e Worry Seed funcionam normalmente.",
+    "approved": true
   },
   {
     "name": "no-guard",
-    "ab_desc": "Ensures all moves used by and against the Pokémon hit."
+    "ab_desc": "Faz com que todos os movimentos utilizados em batalha, enquanto o usuário estiver em campo, ignorem Accuracy e Evasion e sempre acertem, sendo aliados ou adversários.",
+    "approved": true
   },
   {
     "name": "normalize",
-    "ab_desc": "Makes the Pokémon's moves all act Normal-type."
-  },
-  {
-    "name": "nurse",
-    "ab_desc": ""
+    "ab_desc": "Torna todos os movimentos, incluindo os de status, Normal Type, proporcionando que suas naturezas originais sejam ignoradas, como Thunder Wave afetando Ground Type mas não Ghost Type. Efeitos de movimentos como Flying Press e Freeze-Dry permanecem funcionando, enquanto Electrify e Ion Deluge fazem com que os movimentos do usuário se tornem Electric Type. Hidden Power, Weater Ball, Natural Gift, Judgement, Multi-Attack, Z-Moves que causam dano e Techno Blast não são afetados por Normalize. Moves Normal Type recebem aumentoo de 20% de poder.",
+    "approved": true
   },
   {
     "name": "oblivious",
-    "ab_desc": "Prevents infatuation and protects against Captivate."
+    "ab_desc": "Impede que o Pokémon seja afligido por Infatuated, Captivate, Taunt e Intimidate. Itens que curam essas condições não são ativados, com exceção de Destiny Knot.",
+    "approved": true
   },
   {
     "name": "ocean-sovereign",
-    "ab_desc": "Enquanto esse Pokémon está em campo, golpes do tipo água não podem falhar e irão ignorar habilidades que negarem ou absorverem eles."
+    "ab_desc": "Enquanto esse Pokémon está em campo, golpes do tipo água não podem falhar e irão ignorar habilidades que negarem ou absorverem eles.",
+    "approved": true
   },
   {
     "name": "opportunist",
-    "ab_desc": "Copies stat boosts by the opponent."
+    "ab_desc": "Quando o adversário aumenta qualquer um de seus stats, o Pokémon com essa habilidade também aumenta o mesmo stat na mesma quantidade, exceto se o aumento de stat for proporcionado também por Opportunist. Swagger, Flatter, Decorate e Spicy Extract usadas por um aliado ativam Opportunist enquanto Contrary também proporciona aumento de stats do usuário.",
+    "approved": true
   },
   {
     "name": "orichalcum-pulse",
-    "ab_desc": "Turns the sunlight harsh when entering battle, and boosts Attack while active."
+    "ab_desc": "Ativa o efeito climático Harsh Sunlight/Ensolarado assim que o Pokémon entra m campo, aumentando seu Attack em 33% durante 5 turnos ou 8 se extendido através de Heat Rock. Skill Swap, Trace, Role Play, Entrainment e Doodle falham se usadas em um alvo com essa habilidade, enquanto Simple Beam, Mummy e Lingering Aroma funcionam normalmente.",
+    "approved": true
   },
   {
     "name": "overcoat",
-    "ab_desc": "Protects against damage from weather."
+    "ab_desc": "Protege contra danos de movimentos de areia, granizo ou esporos, assim como os efeitos de clima Sandstorm e Hail. Movimentos de status que provocam dano também não funcionam.",
+    "approved": true
   },
   {
     "name": "overgrow",
-    "ab_desc": "Strengthens Grass moves to inflict 1.5× damage at 1/3 max HP or less."
+    "ab_desc": "Aumenta em 50% o poder de um movimento Grass Type caso o usuário esteja com 1/3 ou menos de seu HP restante.",
+    "approved": true
   },
   {
     "name": "own-tempo",
-    "ab_desc": "Prevents confusion."
+    "ab_desc": "Confere imunidade a confusão, provocada ou autoinfligida, e Inimidate. Berries que curem a condição de status não são utilizadas.",
+    "approved": true
   },
   {
     "name": "parental-bond",
-    "ab_desc": "Lets the bearer hit twice with damaging moves.  The second hit has half power."
+    "ab_desc": "Movimentos de dano são utilizados duas vezes, contabilizando como uso único e com o dano contabilizado tendo redução de 25%. Cada golpe é capaz de aplicar efeito secundário e crítico independente. Golpes de área não são duplicados exceto se só afetarem um único Pokémon. Movimentos multi-hit também são duplicados, permitindo que cada golpe tenha chance de ativação de crítico, itens e habilidades diferente. Spiky Shield e King's Shield só causarão dano se protegerem o Pokémon. Os golpes duplicados por Parental Bond compartilham o teste de Accuracy. Pay Day e Present não tem efeito secundário duplicado, enquanto Incinerate, Natural Gift e Spit Up ativam os efeitos entre os golpes. Movimentos de dano fixo tem seus cálculos feitos separadamente, com o segundo golpe não tendo a diminuição de 25% de poder, enquanto Counter, Mirror Coat, Metal Burst e Bide causam o dano total para cada golpe. Assurance recebe aumento de poder no segundo golpe, enquanto Fury Cutter e Echoed Voice não. Proporciona a combinação também duplicada de Grass Pledge, Fire Pledge e Water Pledge. Movimentos de recarga só precisam de um turno e os movimentos Secret Power, Movimentos de Troca, Thief, Covet, Bug Bite, Pluck, Smelling Salts, Wake-Up Slap, Knock Off, Smack Down, Thousand Arrows, Burn Up, Spirit Shackle e Anchor Shot tem seus efeitos primários/secundários ativados apenas no segundo golpe. Fling, Self-Destruct, Explosion, Final Gambit, Rollout, Ice Ball e Endeavor são usados apenas uma vez e dano de recoil é calculado com base no valor total de ambos os golpes.",
+    "approved": true
   },
   {
     "name": "pastel-veil",
-    "ab_desc": "Prevents the Pokémon and its allies from being poisoned."
-  },
-  {
-    "name": "perception",
-    "ab_desc": ""
+    "ab_desc": "Impede que o Pokémon e seus aliados sejam afligidos por Poison, curando a condição caso haja alguém sob efeito dela quando enviado para a batalha.",
+    "approved": true
   },
   {
     "name": "perfumate",
@@ -870,87 +881,111 @@
   },
   {
     "name": "perish-body",
-    "ab_desc": "When hit by a move that makes direct contact, the Pokémon and the attacker will faint after three turns unless they switch out of battle."
+    "ab_desc": "Quando atingido por um movimento de contato, o atacante e o Pokémon desmiam em três turnos. Se o atacante já estiver sob efeito de Perish Song ou com Protective Pads, a habilidade não ativa.",
+    "approved": true
   },
   {
     "name": "pickpocket",
-    "ab_desc": "Steals attacking Pokémon's held items on contact."
+    "ab_desc": "Quando atingido por um movimento de contato e não ter um item, o Pokémon roubará o item do atacante, caso ele possua. Movimentos multi-hit só proporcionam ativação dessa habilidade no último golpe e a habilidade só é acionada no Pokémon mais rápido, caso utilizado um movimento em área. A habilidade é ativada após os efeitos de Magician, Sticky Barb e Covet e não pode roubar itens consumíveis. Knock Off, Bug Bite e Pluck também ativam a habilidade, mas após sua conclusão, permitindo que o usuário recupere o item. Life Orb e Shell Bell ativam após serem roubados, Razor Fang e King's Rock podem causar flinch no usuário, e este não pode roubar um Pokémon com Sticky Hold, Z-Crystals, Memorys de Silvally, Drivers de Genesect ou Mega Stones. Fora de batalha, ao lutar contra treinadores NPC, o player pode multiplicar o dinheiro recebido pelo nível do Pokémon: 01 ao 20, x0.1, 21 ao 40, x03, 41 ao 60, x0,5, 61 ao 80, x0.7 e acima de 81, x1, recebendo o resultado como um valor extra.",
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "pickup",
-    "ab_desc": "Fora de Batalha. Quando um pokémon com essa habilidade for utilizado em batalha tem uma chance de encontrar um item ao fim da mesma. Importante ressaltar que este Pokémon tem que participar da batalha e não estar equipado com outro item. No fim da batalha, o jogador deve rolar 1d100. E, de acordo com o resultado, um item pode ser encontrado."
+    "ab_desc": "Quando um pokémon com essa habilidade for utilizado em batalha tem uma chance de encontrar um item ao fim da mesma, permitindo que o jogador rode 1d100 para encontrar o item. Só funciona se o Pokémon tiver participado da batalha.",
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "piercing-drill",
-    "ab_desc": "When the Pokémon uses contact moves, it can hit even targets that are protecting themselves."
+    "ab_desc": "Permite que movimentos de contato atinjam adversários com movimentos de proteção mas dando apenas 25% do dano original.",
+    "approved": true
   },
   {
     "name": "pixilate",
-    "ab_desc": "Turns the bearer's Normal moves into Fairy moves and strengthens them to 1.3× their power."
+    "ab_desc": "Transforma movimentos Normal Type em Fairy Type, aumentando sua força em 20%. Substitui Ion Deluge.",
+    "approved": true
   },
   {
     "name": "plus",
-    "ab_desc": "Increases Special Attack to 1.5× when a friendly Pokémon has Plus or Minus."
+    "ab_desc": "Aumenta o Sp. Attack em 50% se houver um aliado com Minus ou Plus em batalha. Magnetic Flux proporciona aumento de 1 estágio de Defense e Sp. Defense para esses aliados, enquanto Gear Up aumenta em 1 estágio o Attack e o Sp. Attack.",
+    "approved": true
   },
   {
     "name": "poison-heal",
-    "ab_desc": "Heals for 1/8 max HP after each turn when poisoned in place of damage."
+    "ab_desc": "Ao sofrer Poison ou Badly Poison, o Pokémon recebe ao final de cada turno 1/8 de seu HP máximo, em vez de sofrer dano. O contador de Badly Poison continua mesmo com Poison Heal, então se Gastro Acid for utilizado, ele receberá o dano de acordo. Caso Heal Block seja utilizado, o Pokémon não recuperará HP, mas também não perderá.",
+    "approved": true
   },
   {
     "name": "poison-point",
-    "ab_desc": "Has a 30% chance of poisoning attacking Pokémon on contact."
+    "ab_desc": "Quando atingido por um movimento de contato, há 30% do adversário ficar sob efeito de Poison/Envenenamento. Não funciona em Pokémon Poison Type e Steel Type e pode ser ativada independente por cada golpe de um movimento multi-hit que acertar.",
+    "approved": true
   },
   {
     "name": "poison-puppeteer",
-    "ab_desc": "Pokémon poisoned by Pecharunt's moves will also become confused."
+    "ab_desc": "Quando um Pokémon é envenenado por qualquer um dos movimentos de Pecharunt, exceto Toxic Spikes, ele também será afligido por confusão. Essa habilidade só funciona em Pecharunt e portanto não pode ser copiada por Trace, Power of Alchemy ou Receiver ou trocada através de Skill Swap, mas é afetada por Lingering Aroma e por Neutralizing Gas.",
+    "approved": true
   },
   {
     "name": "poison-touch",
-    "ab_desc": "Has a 30% chance of poisoning target Pokémon upon contact."
+    "ab_desc": "Proporciona 30% de chance de causar Poison no oponente ao utilizar um movimento de contato, aplicando independentemente para cada golpe acertado através de movimentos multi-hit. Se o movimento utilizado já proporcionar o envenenamento e este ser curado por um item, Poison Point agirá independentemente após a cura, envenenando o Pokémon novamente. Pode envenenar alvos atingidos por Dragon Tail e Circle Throw e ser ativada antes da troca de habilidades através de Mummy. Immunity, Shield Dust e Leaf Guard, durante o clima ensolarado, previnem envenenamento com exceção de o golpe utilizado ser Poison Touch.",
+    "approved": true
   },
   {
     "name": "power-construct",
-    "ab_desc": "Transforms 10% or 50% Zygarde into Complete Forme when its HP is below 50%."
+    "ab_desc": "Se o HP de Zygarde 10% ou 50% estiver abaixo da metade de seu máximo, ele se transformará em sua Complete Form. Essa habilidade não pode ser copiada por Trace, suprimida por Gastro Acid ou substituída por Entrainment ou Sill Swap, assim como impede um Pokémon que a adquira de alternar sua forma.",
+    "approved": true
   },
   {
     "name": "power-of-alchemy",
-    "ab_desc": "When an ally faints, this Pokémon gains its Ability."
+    "ab_desc": "Recebe a habilidade do último aliado a desmaiar em batalha, exceto se o próprio aliado também tiver Power of Alchemy. Trace, Forecast, Flower Gift, Multitype, Illusion, Wonder Guard, Zen Mode, Imposter, Stance Change, Power Construct, Schooling, Comatose, Shields Down, Disguise, RKS System e Battle Bond também causam falha e Role Play, Trace e Entrainment falham se forem utilizadas pelo Pokémon.",
+    "approved": true
   },
   {
     "name": "power-spot",
-    "ab_desc": "Just being next to the Pokémon powers up moves."
+    "ab_desc": "O poder de movimentos usados pelos aliados dos Pokémon com Power Spot é aumentado em 30%.",
+    "approved": true
   },
   {
     "name": "prankster",
-    "ab_desc": "Raises non-damaging moves' priority by one stage."
+    "ab_desc": "Aumenta a prioridade de movimentos de status em 1 estágio, mas não impede o bloqueio por Quick Guard. A habilidade não funciona em Pokémon Dark Type, exceto Instruct, e pode ser redirecionada por eles através de Magic Bounce ou Magic Coat, exceto se o Pokémon que as utilizou também tenha Prankster. Movimentos que visam todos os Pokémon em campos e Hazards funcionam mesmo na presença de Dark Typs. Prankster permite que Z-Moves de status também tenham prioridade aumentada, com exceção de Evoboost.",
+    "approved": true
   },
   {
     "name": "pressure",
-    "ab_desc": "Increases the PP cost of moves targetting the Pokémon by one."
+    "ab_desc": "Reduz em 20% a Accuracy de movimentos utilizados contra o Pokémon, incluindo golpes em área.",
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "primordial-sea",
-    "ab_desc": "Creates heavy rain, which has all the properties of Rain Dance, cannot be replaced, and causes damaging Fire moves to fail."
+    "ab_desc": "Ao entrar em campo, altera o clima para Heavy Rain/Chuva Pesada, impedindo que movimentos Fire Type sejam utilizados, assim como outros movimentos de clima, exceto se o oponente tiver Air Lock ou Cloud Nine. Dura até o Pokémon permanecer em campo e só pode ser substituída pelas habilidades Desolate Land ou Delta Stream e seus respectivos efeitos climáticos.",
+    "approved": true
   },
   {
     "name": "prism-armor",
-    "ab_desc": "Reduces super-effective damage to 0.75×."
+    "ab_desc": "Reduz em 25% o dano de movimentos super efetivos. Não pode ser ignorada por outros movimentos e habilidades, mas pode ser alterada ou suprimida.",
+    "approved": true
   },
   {
     "name": "propeller-tail",
-    "ab_desc": "Ignores moves and abilities that draw in moves."
+    "ab_desc": "Ignora habilidades e movimentos que redirecionam os golpes.",
+    "approved": true
   },
   {
     "name": "protean",
-    "ab_desc": "Changes the bearer's type to match each move it uses."
+    "ab_desc": "Imediatamente antes de usar qualquer movimento (exceto Struggle), um Pokémon com Protean mudará seu type para o mesmo type do movimento que está usando. Sempre será type único. Protean é ativado antes da execução do movimento, assim o usuário recebe STAB em todos os movimentos (exceto  Struggle), e sempre acerta Toxic. Ao usar um movimento que chama outro (como Nature Power), o type do movimento chamado será o considerado. Ao usar um movimento que pode mudar de type ou se foi afetado por Electrify ou Ion Deluge, o tipo para o qual muda será considerado. Camouflage e outros movimentos que alteram a tipagem do usuário falham. A habilidade funciona apenas uma vez a cada momento que o Pokémon entra em batalha.",
+    "approved": true
   },
   {
     "name": "protosynthesis",
-    "ab_desc": "Raises highest stat in harsh sunlight, or if holding Booster Energy."
+    "ab_desc": "Aumenta em 30% o stat mais alto do Pokémon entre Attack, Defense, Sp. Attack e Sp. Defense e 50% Speed quando este está sob efeito do clima Harsh Sunlight/Ensolarado ou segurando um Booster Energy. Caso haja empate, a ordem será a listada anteriormente. Ativa-se mesmo que o usuário não esteja tocando o solo e não pode ser passada através de Baton Pass. Skill Swap, Doodle e Role Play falham quando usadas contra Protosynthesis, enquanto Simple Beam, Worry Seed, Entrainment funcionam. Receiver, Trace, Power of Alchemy, Imposter e Transform não ativam a habilidade.",
+    "approved": true
   },
   {
     "name": "psychic-surge",
-    "ab_desc": "When this Pokémon enters battle, it changes the terrain to Psychic Terrain."
+    "ab_desc": "Quando entra em batalha, ativa Psychic Terrain em campo, durando por 5 turnos.",
+    "approved": true
   },
   {
     "name": "pungency",
@@ -959,11 +994,13 @@
   },
   {
     "name": "punk-rock",
-    "ab_desc": "Boosts sound-based moves and halves damage from the same moves."
+    "ab_desc": "Aumenta em 30% a força de movimentos baseados em som, e diminui pela metade o dano causado por eles contra o Pokémon.",
+    "approved": true
   },
   {
     "name": "pure-power",
-    "ab_desc": "Doubles Attack in battle."
+    "ab_desc": "Dobra o Attack do Pokémon.",
+    "approved": true
   },
   {
     "name": "purifier",
@@ -973,7 +1010,8 @@
   },
   {
     "name": "purifying-salt",
-    "ab_desc": "Protects from status conditions and halves damage from Ghost-type moves."
+    "ab_desc": "Garante imunidade de todos as condições de status não voláteis mas não cura o Pokémon caso ele adquira a habilidade após ser afligido por uma. Também diminui pela metade o Attack e Sp. Attack do adversário caso ele utilize um golpe Ghost Type. Rest falha se usado por um Pokémon com essa habilidade.",
+    "approved": true
   },
   {
     "name": "quark-drive",

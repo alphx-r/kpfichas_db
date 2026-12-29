@@ -1141,7 +1141,8 @@
   },
   {
     "name": "rivalry",
-    "ab_desc": "Increases damage inflicted to 1.25× against Pokémon of the same gender, but decreases damage to 0.75× against the opposite gender."
+    "ab_desc": "Aumenta o poder dos movimentos do Pokémon em 25% contra um alvo do mesmo gênero e diminui o poder no mesmo valor contra um alvo do gênero oposto. Caso um dos Pokémon seja agênero/Genderless, essa habilidade não funciona.",
+    "approved": true
   },
   {
     "name": "rks-system",
@@ -1211,7 +1212,8 @@
   },
   {
     "name": "screen-cleaner",
-    "ab_desc": "Nullifies effects of Light Screen, Reflect, and Aurora Veil."
+    "ab_desc": "Ignora os efeitos de Light Screen, Reflect, Prismatic Shield e Aurora Veil.",
+    "approved": true
   },
   {
     "name": "seed-sower",

@@ -357,11 +357,13 @@
   },
   {
     "name": "eutrophication",
-    "ab_desc": "Enquanto Grassy Terrain estiver ativo, ele se torna Algal Field. Pokémon dos tipo Water e Grass perdem 1/16 de HP por turno, enquanto o usuário recupera 1/16 de HP por turno. Golpes Water e Grass tem seu poder aumentado em 30%. Diminui a velocidade de outras tipagens em 2x."
+    "ab_desc": "Enquanto Grassy Terrain estiver ativo, ele se torna Algal Field. Pokémon dos tipo Water e Grass perdem 1/16 de HP por turno, enquanto o usuário recupera 1/16 de HP por turno. Golpes Water e Grass tem seu poder aumentado em 30%. Diminui a velocidade de outras tipagens em 2x.",
+    "approved": true
   },
   {
     "name": "fairy-aura",
-    "ab_desc": "Strengthens Fairy moves to 1.33× their power for all friendly and opposing Pokémon."
+    "ab_desc": "Fortalece movimentos Fairy Type em 33% para todos os Pokémon no campo, inclusive adversários.",
+    "approved": true
   },
   {
     "name": "filter",
@@ -370,7 +372,8 @@
   },
   {
     "name": "fire-mane",
-    "ab_desc": "Boosts the power of the Pokémon's Fire-type moves by 50%."
+    "ab_desc": "Aumenta a força de movimentos Fire Type em 50%.",
+    "approved": true
   },
   {
     "name": "flame-body",
@@ -399,20 +402,23 @@
   },
   {
     "name": "fluffy",
-    "ab_desc": "Um Pokémon com Fluffy recebe apenas metade do dano de movimento que fazem contato físico. Também recebe o dobro de danos de movimentos Fire-type. Movimentos Fire-type que fazem contato infringe dano normal. Movimentos afetados por Long Reach que fazem contato irão infringir dano normal.",
+    "ab_desc": "Movimentos que fazem contato causam metade do dano original ao usuário, enquanto movimentos Fire Type dobram o dano, contanto que não façam contato. Caso um movimento seja afetado por Long Reach ou seja Fire Type com contato, o dano será normal.",
     "approved": true
   },
   {
     "name": "forecast",
-    "ab_desc": "Changes Castform's type and form to match the weather."
+    "ab_desc": "Altera a forma e tipagem de Castform e N. Castform de acordo com o clima em campo, alterando as suas tipagens. Não pode ser copiada por Role Play, Power of Alchemy, Receiver ou Trace, e um Pokémon que adquirir a habilidade por meio de transformação permanecerá na forma transformada independente do clima.",
+    "approved": true
   },
   {
     "name": "forest-nap",
-    "ab_desc": "Ao entrar em batalha, recupera 1/16 do HP ao final de cada turno enquanto Grassy Terrain estiver ativo. Além disso, não pode adormecer por movimentos ou habilidades."
+    "ab_desc": "Ao entrar em batalha, recupera 1/16 do HP ao final de cada turno enquanto Grassy Terrain estiver ativo. Além disso, não pode adormecer por movimentos ou habilidades.",
+    "approved": true
   },
   {
     "name": "forewarn",
-    "ab_desc": "Reveals the opponents' strongest move upon entering battle."
+    "ab_desc": "Revela e bloqueia o movimento mais forte do oponente ao entrar em campo, escolhendo aleatoriamente um caso dois ou mais tenham a mesma Base Power e impedindo esse move de ser utilizado. Ativa-se a cada oponente que entrar em campo mas só ativa para um único oponente, bloqueando o golpe mais forte em uma batalha contra múltiplos adversários.",
+    "approved": true
   },
   {
     "name": "friend-guard",
@@ -421,23 +427,29 @@
   },
   {
     "name": "frisk",
-    "ab_desc": "Ao entrar em uma batalha, revela o Hold Item do oponente. Fora de Batalha. Quando um pokémon com essa habilidade for utilizado em batalha tem uma chance de encontrar um item ao fim da mesma. Importante ressaltar que este Pokémon tem que participar da batalha e não estar equipado com outro item. No fim da batalha, o jogador deve rolar 1d100. E, de acordo com o resultado, um item pode ser encontrado."
+    "ab_desc": "Ao entrar em uma batalha, revela o Hold Item do oponente. Fora de Batalha. Quando um pokémon com essa habilidade for utilizado em batalha tem uma chance de encontrar um item ao fim da mesma. Importante ressaltar que este Pokémon tem que participar da batalha e não estar equipado com outro item. No fim da batalha, o jogador deve rolar 1d100. E, de acordo com o resultado, um item pode ser encontrado.",
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "full-metal-body",
-    "ab_desc": "Other Pokémon cannot lower this Pokémon's stats."
+    "ab_desc": "Impede a diminuição de stats causadas por outros Pokémon em campo, incluindo Sticky Web, mas não previne reduções infligidas pelo usuário. Não protege reduções causadas por movimentos ou itens que não afligem diretamente os estágios de stats ou modificados por Haze, Clear Smog, Heart Swap, Guard Swap, Power Swap, Batton Pass ou Topsy-Turvy e não previne o roubo por Spectral Thief. Não pode ser ignorada por movimentos ou habilidades, mas pode ser trocada ou suprimida.",
+    "approved": true
   },
   {
     "name": "fur-coat",
-    "ab_desc": "Halves damage from physical attacks."
+    "ab_desc": "Reduz pela metade o dano de movimentos físicos que atingirem o Pokémon.",
+    "approved": true
   },
   {
     "name": "gale-wings",
-    "ab_desc": "Raises Flying moves' priority by one stage."
+    "ab_desc": "Aumenta a prioridade de movimentos Flying Type em 1 estágio caso o HP máximo do Pokémon estiver em 50% ou mais, exceto Hidden Power Flying, Natural Gift ou Judgment.",
+    "approved": true
   },
   {
     "name": "galvanize",
-    "ab_desc": "This Pokémon's Normal moves are Electric and have their power increased to 1.2×."
+    "ab_desc": "Torna movimentos Normal Type em Electric Type, aumentando seu poder em 20% e possibilitando ativação de Lightning Rod.",
+    "approved": true
   },
   {
     "name": "glam-voice",
@@ -447,11 +459,13 @@
   },
   {
     "name": "gluttony",
-    "ab_desc": "Makes the Pokémon eat any held Berry triggered by low HP below 1/2 its max HP."
+    "ab_desc": "Força a ingestão de Berries quando o HP do Pokémon cair para 50% ou menos.",
+    "approved": true
   },
   {
     "name": "good-as-gold",
-    "ab_desc": "Gives immunity to status moves."
+    "ab_desc": "Torna-se imune a movimentos de status utilizados contra ele, mas não aos próprios.",
+    "approved": true
   },
   {
     "name": "gooey",
@@ -460,59 +474,63 @@
   },
   {
     "name": "gorilla-tactics",
-    "ab_desc": "Boosts the Pokémon's Attack stat but only allows the use of the first selected move."
+    "ab_desc": "Aumenta o Attack em 50% mas limita seus movimentos a um único, acumulando com os efeitos de itens Choice.",
+    "approved": true
   },
   {
     "name": "grass-pelt",
-    "ab_desc": "Boosts Defense while Grassy Terrain is in effect."
+    "ab_desc": "Enquanto Grassy Terrain estiver ativo, aumenta a Defense do Pokémon em 50%.",
+    "approved": true
   },
   {
     "name": "grassy-surge",
-    "ab_desc": "When this Pokémon enters battle, it changes the terrain to Grassy Terrain."
+    "ab_desc": "Ativa Grassy Terrain ao entrar em batalha, durando por 5 turnos.",
+    "approved": true
   },
   {
     "name": "grim-neigh",
-    "ab_desc": "Boosts Special Attack after knocking out a Pokémon."
+    "ab_desc": "Aumenta o Sp. Attack em 1 estágio após derrotar um Pokémon em campo, incluindo aliados.",
+    "approved": true
   },
   {
     "name": "guard-dog",
-    "ab_desc": "Boosts Attack if intimidated, and prevents being forced to switch out."
-  },
-  {
-    "name": "gulp",
-    "ab_desc": ""
+    "ab_desc": "Aumenta o Attack em 1 estágio se afetado por Intimidate e previne o Pokémon de ser forçado a trocar ou fugir por um movimento ou item adversário.",
+    "approved": true
   },
   {
     "name": "gulp-missile",
-    "ab_desc": "If a Cramorant with Gulp Missile uses Surf or Dive, it catches prey and changes its form depending on its remaining HP."
+    "ab_desc": "Ao utilizar Surf ou Dive, Cramorant captura presas e muda de forma, dependendo de seu HP restante. Se acima da metade, ele adquire uma Arrokuda e torna-se Gulping Form, enquanto do contrário ele pega um Pikachu e adquire a Gorging Form. Ao ser atingido por um ataque, Cramorant atira sua presa no atacante, causando 25% de seu HP máximo como dano e aplicando um efeito dependendo da captura: Reduz em 1 estágio a Defesa do oponente se atingido por Arrokuda ou é afligido por Paralysis se atingido por Pikachu. Magic Guard previne o dano mas não o efeito secundário, enquanto Gastro Acid, Worry Seed, Simple Beam, Role Play, Skill Swap, Entrainment e Trace falham contra essa habilidade.",
+    "approved": true
   },
   {
     "name": "guts",
-    "ab_desc": "Increases Attack to 1.5× with a major status ailment."
+    "ab_desc": "Aumenta o Attack em 50% enquanto sob efeito de uma status condition, perdendo assim que a condição é curada. é imune ao efeito secundário de Burn.",
+    "approved": true
   },
   {
     "name": "hadron-engine",
-    "ab_desc": "Creates an Electric Terrain when entering battle, and boosts Special Attack while active."
+    "ab_desc": "Ativa o terreno Electric Terrain assim que o Pokémon entra em campo, aumentando seu Sp. Attack em 33% durante 5 turnos ou 8 se estendido através de Terrain Extender. Skill Swap, Trace, Role Play, Entrainment e Doodle falham se usadas em um alvo com essa habilidade, enquanto Simple Beam, Mummy e Lingering Aroma funcionam normalmente.",
+    "approved": true
   },
   {
     "name": "harvest",
-    "ab_desc": "Has a 50% chance of restoring a used Berry after each turn if the Pokémon has held no items in the meantime."
+    "ab_desc": "Após consumir uma Berry, há 50% de chance de produzir um fruto idêntico ao consumido. Durante o clima harsh sunlight/ensolarado, a chance aumenta para 100%. Pode copiar Berries consumidas através de Fling ou Natural Gift, mas não pode recuperar as transferidas para outro Pokémon, consumidas por Bug Bite e Pluck, destruídas por Incinerate ou roubadas por Knock Off. A habilidade só é ativada uma vez por turno. Não funciona caso o item consumido não seja uma berry, mesmo que anteriormente o Pokémon tivesse uma.",
+    "approved": true
   },
   {
     "name": "healer",
-    "ab_desc": "Has a 30% chance of curing each adjacent ally of any major status ailment after each turn."
+    "ab_desc": "Concede 30% de chance de curar uma status condition de um aliado ao final de cada turno. Com múltiplos aliados afetados, cada um tem 30% de chance de ser curado, com mais de um podendo receber a cura. A cura ocorre antes dos efeitos de status acontecerem.",
+    "approved": true
   },
   {
     "name": "heatproof",
-    "ab_desc": "Halves damage from Fire moves and burns."
+    "ab_desc": "Reduz pela metade o dano causado por movimentos Fire Type e por Burn.",
+    "approved": true
   },
   {
     "name": "heavy-metal",
-    "ab_desc": "Dobra o peso do Pokémon. Autotomize é aplicado antes de outros efeitos de modificação de peso, incluindo Heavy Metal. O peso de um Pokémon não pode exceder abaixo de 999,9 kg."
-  },
-  {
-    "name": "herbivore",
-    "ab_desc": ""
+    "ab_desc": "Dobra o peso do Pokémon. Autotomize é aplicado antes de outros efeitos de modificação de peso, incluindo Heavy Metal. O peso de um Pokémon não pode exceder abaixo de 999,9 kg.",
+    "approved": true
   },
   {
     "name": "honey-gather",
@@ -522,116 +540,144 @@
   },
   {
     "name": "hospitality",
-    "ab_desc": "When a Pokémon with Hospitality enters a battle, it restores HP for an ally by 25%."
+    "ab_desc": "Ao entrar em batalha, restaura 25% do HP máximo de um aliado.",
+    "approved": true
   },
   {
     "name": "huge-power",
-    "ab_desc": "Doubles Attack in battle."
+    "ab_desc": "Dobra o Attack do Pokémon.",
+    "approved": true
   },
   {
     "name": "hunger-switch",
-    "ab_desc": "Causes Morpeko to change its form each turn, alternating between Full Belly Mode and Hangry Mode"
+    "ab_desc": "Ao fim de cada turno, alterna Morpeko entre suas formas, alternando a tipagem de seu movimento Aura Wheel. Se a habilidade for bloqueada por outros efeitos, Morpeko permanecerá na forma vigente antes do bloqueio.",
+    "approved": true
   },
   {
     "name": "hustle",
-    "ab_desc": "Strengthens physical moves to inflict 1.5× damage, but decreases their accuracy to 0.8×."
+    "ab_desc": "Aumenta o Attack em 50%, mas reduz a precisão dos movimentos físicos em 20%.",
+    "approved": true
   },
   {
     "name": "hydration",
-    "ab_desc": "Cures any major status ailment after each turn during rain."
+    "ab_desc": "Enquanto o clima em campo for Rain, cura o Pokémon de qualquer condição de status, incluindo Yawn e Sleep, antes que essas condições ativem seus efeitos.",
+    "approved": true
   },
   {
     "name": "hyper-cutter",
-    "ab_desc": "Prevents Attack from being lowered by other Pokémon."
+    "ab_desc": "Impede a diminuição de seu Attack pelos movimentos e habilidades de Pokémon adversários, mas não os próprios. Power Swap, Heart Swap e Power Split não são impedidos por Hyper Cutter.",
+    "approved": true
   },
   {
     "name": "ice-body",
-    "ab_desc": "Heals for 1/16 max HP after each turn during hail.  Protects against hail damage."
+    "ab_desc": "Enquanto o clima em batalha for Hail ou Snow, recupera 1/16 do HP máximo a cada turno. Torna-se imune aos danos de Hail.",
+    "approved": true
   },
   {
     "name": "ice-face",
-    "ab_desc": "The Pokémon’s ice head can take a physical attack as a substitute, but the attack also changes the Pokémon’s appearance. The ice will be restored when it snows."
+    "ab_desc": "Quando Ice Face Form é atingido por um movimento físico, não sofre dano e muda para Noice Face form. Se os climas Hail ou Snow começarem no campo após a mudança de forma, Eiscue pode retornar a forma anterior, funcionando apenas nessa situação e apenas uma vez por batalha.",
+    "approved": true
   },
   {
     "name": "ice-scales",
-    "ab_desc": "Halves damage from Special moves."
+    "ab_desc": "Reduz pela metade o dano causado por golpes especiais que atingirem o Pokémon.",
+    "approved": true
   },
   {
     "name": "illuminate",
-    "ab_desc": "Doubles the wild encounter rate."
+    "ab_desc": "Reduz a Accuracy do adversário em um estágio. Fora de batalha, aumenta em 5 a quantidade de rolagens em qualquer bioma, não acumulativo com outros efeitos semelhantes.",
+    "approved": true
   },
   {
     "name": "illusion",
-    "ab_desc": "Takes the appearance of the last conscious party Pokémon upon being sent out until hit by a damaging move."
+    "ab_desc": "O Pokémon altera sua aparência para a de qualquer Pokémon já registado na Pokédex do treinador. Porém, se for um Pokémon Lendário ou de Evento, a ilusão não será perfeita. Esta habilidade também permite tomar a aparência de um humano, porém não pode assumir essa ilusão em batalha.",
+    "approved": true,
+    "adaptada": true
   },
   {
     "name": "immunity",
-    "ab_desc": "Prevents poison."
+    "ab_desc": "Previne envenenamento/Poison e impede o funcionamento de Berries que curam esse status.",
+    "approved": true
   },
   {
     "name": "imposter",
-    "ab_desc": "Transforms upon entering battle."
+    "ab_desc": "Transforma-se em uma cópia idêntica de seu oponente, copiando todas as suas informações, exceto HP. Não é ativada caso o oponente esteja sob efeito de Illusion ou atrás de Substitute.",
+    "approved": true
   },
   {
     "name": "incandescence",
     "ab_desc": "Quando o Pokémon é atingido por um golpe de contato, tem 30% de chance de reduzir a Accuracy do atacante em 1 estágio, ofuscado pelo clarão.",
-    "approved": false
+    "approved": true
   },
   {
     "name": "infiltrator",
-    "ab_desc": "Bypasses Light Screen, Reflect, and Safeguard."
+    "ab_desc": "Ignora os efeitos de Aurora Veil, Light Screen, Safeguard, Reflect, Substitute e Mist.",
+    "approved": true
   },
   {
     "name": "innards-out",
-    "ab_desc": "When this Pokémon faints from an opponent's move, that opponent takes damage equal to the HP this Pokémon had remaining."
+    "ab_desc": "Quando nocauteado através de um movimento adversário, causa como dano a ele a mesma quantidade de HP restante antes do nocaute. Future Sight e Doom Desire ativam Innards Out caso o usuário do movimento ainda esteja em batalha. Não é ativado por Core Enforcer.",
+    "approved": true
   },
   {
     "name": "inner-focus",
-    "ab_desc": "Prevents flinching."
+    "ab_desc": "Fornece imunidade a Flinch e a Intimidate.",
+    "approved": true
   },
   {
     "name": "insomnia",
-    "ab_desc": "Prevents sleep."
+    "ab_desc": "Fornece imunidade a Sleep e a utilização de Berries que curam essa condição de status. Não pode utilizar Rest.",
+    "approved": true
   },
   {
     "name": "intimidate",
-    "ab_desc": "Lowers opponents' Attack one stage upon entering battle."
+    "ab_desc": "Ao entrar em batalha, reduz o Attack de todos os Pokémon adversários em 1 estágio, incluindo aqueles que entrarem após o usuário. Essa habilidade não afeta alvos com Substitute e pode ativar Rattled.",
+    "approved": true
   },
   {
     "name": "intrepid-sword",
-    "ab_desc": "Boosts Attack in battle."
+    "ab_desc": "Ao entrar em campo pela primeira vez, aumenta o Attack em 1 estágio.",
+    "approved": true
   },
   {
     "name": "iron-barbs",
-    "ab_desc": "Damages attacking Pokémon for 1/8 their max HP on contact."
+    "ab_desc": "Causa 1/8 do HP máximo do adversário como dano quando atingido por um movimento de contato, ativando a cada acerto de golpe multi-hit.",
+    "approved": true
   },
   {
     "name": "iron-fist",
-    "ab_desc": "Strengthens punch-based moves to 1.2× their power."
+    "ab_desc": "Aumenta o poder de movimentos baseados em soco em 20%.",
+    "approved": true
   },
   {
     "name": "justified",
-    "ab_desc": "Raises Attack one stage upon taking damage from a Dark move."
+    "ab_desc": "Aumenta o Attack em 1 estágio quando atingido por um movimento Dark Type. Não fornece imunidade ou redução de dano e não ativa por meio de movimentos que atinjam Substitute. Golpes multi-hit ativam essa habilidade a cada golpe.",
+    "approved": true
   },
   {
     "name": "keen-eye",
-    "ab_desc": "Prevents accuracy from being lowered."
+    "ab_desc": "A Accuracy do Pokémon não pode ser reduzida, exceto movimentos que diminuam seus valores base, sem influenciar através de estágios. Ignora também estágios de Evasion do alvo. Fora de batalha, concede +1 rolagem em qualquer localização enquanto o Pokémon estiver na equipe principal.",
+    "approved": true
   },
   {
     "name": "klutz",
-    "ab_desc": "Prevents the Pokémon from using its held item in battle."
+    "ab_desc": "Impede o Pokémon de ser afetado por Held Itens, ocm exceção daqueles que influenciam diretamente efeitos de C$, Level, Happiness, EV, Mega Evolução e Z-Crystals. Klutz impede a utilização de Natural Gift e Fling, mas permite que Bug Bite e Pluck consumam Berries adversárias e adquiram seus efeitos. Poltergeist não afeta essa habilidade",
+    "approved": true
   },
   {
     "name": "leaf-guard",
-    "ab_desc": "Protects against major status ailments during strong sunlight."
+    "ab_desc": "Impede o Pokémon de ser afetado por condições de status, incluindo Rest, Yawn, Flame Orb e Toxic Orb enquanto o clima estiver sob efeito de Harsh Sunlight/Ensolarado.",
+    "approved": true
   },
   {
     "name": "levitate",
-    "ab_desc": "Evades Ground moves."
+    "ab_desc": "Torna-se imune a movimentos Ground Type - Exceto Thousand Arrows - e efeitos de campo. Usuários Poison Type deixam de remover Toxic Spikes ao sair do campo e as imunidades podem ser perdidas caso o Pokémon com Levitate seja afetado por Gravity, Smack Down, Thousand Arrows ou segurar uma Iron Ball,",
+    "approved": true
   },
   {
     "name": "libero",
-    "ab_desc": "Libero changes the Pokémon's type to that of its previously used attack."
+    "ab_desc": "Imediatamente antes de usar qualquer movimento (exceto Struggle), um Pokémon com Libero mudará seu type para o mesmo type do movimento que está usando. Sempre será type único. Libero é ativado antes da execução do movimento, assim o usuário recebe STAB em todos os movimentos (exceto  Struggle), e sempre acerta Toxic. Ao usar um movimento que chama outro (como Nature Power), o type do movimento chamado será o considerado. Ao usar um movimento que pode mudar de type ou se foi afetado por Electrify ou Ion Deluge, o tipo para o qual muda será considerado. Camouflage e outros movimentos que alteram a tipagem do usuário falham. A habilidade funciona apenas uma vez a cada momento que o Pokémon entra em batalha.",
+    "approved": true
   },
   {
     "name": "light-harbinger",
@@ -641,31 +687,38 @@
   },
   {
     "name": "light-metal",
-    "ab_desc": "Halves the Pokémon's weight."
+    "ab_desc": "Reduz metade do peso do Pokémon. Autotomize é aplicado antes de outros efeitos de modificação de peso, incluindo Light Metal. O peso de um Pokémon não pode ser reduzido abaixo de 0,1 kg.",
+    "approved": true
   },
   {
     "name": "lightning-harvest",
-    "ab_desc": "Enquanto Electric Terrain estiver ativo, movimentos do tipo Grass restauram HP igual a 30% do dano."
+    "ab_desc": "Enquanto Electric Terrain estiver ativo, movimentos do tipo Grass restauram HP igual a 30% do dano.",
+    "approved": true
   },
   {
     "name": "lightning-rod",
-    "ab_desc": "Redirects single-target Electric moves to this Pokémon where possible.  Absorbs Electric moves, raising Special Attack one stage."
+    "ab_desc": "Atrai todos os movimentos Electric Type de alvo único usados em batalha, incluindo por aliados, para o Pokémon com essa habilidade, tornando-o imune e aumentando seu Sp. Attack em 1 estágio a cada acerto. Golpes multi-hit e provindos de Parental Bond só ativam essa habilidade uma única vez. Movimentos passam a nunca errar e só podem ser redirecionados através de golpes como Follow Me e o item Battery deixa de funcionar enquanto a habilidade estiver ativa.",
+    "approved": true
   },
   {
     "name": "limber",
-    "ab_desc": "Prevents paralysis."
+    "ab_desc": "Torna-se imune a Paralysis enquanto a habilidade estiver ativa.",
+    "approved": true
   },
   {
     "name": "lingering-aroma",
-    "ab_desc": "Contact changes the attacker's Ability to Lingering Aroma."
+    "ab_desc": "Ao ser atingido por um movimento de contato, a habilidade do adversário torna-se Lingering Aroma, durando até ele ser trocado, desmaiado ou ao fim da batalha. Movimentos multi-hit ativam a habilidade no primeiro acerto, e movimentos de Recoil utilizados por Pokémon com Rock Head causam dano no Pokémon assim que sua habilidade é alterada.",
+    "approved": true
   },
   {
     "name": "liquid-ooze",
-    "ab_desc": "Damages opponents using leeching moves for as much as they would heal."
+    "ab_desc": "Faz com que movimentos de drenagem de HP danifiquem o adversário, ao invés de curá-lo. O dano equivale ao valor que seria originalmente curado pelo Pokémon.",
+    "approved": true
   },
   {
     "name": "liquid-voice",
-    "ab_desc": "Sound-based moves become Water-type."
+    "ab_desc": "Transforma em Water Type qualquer movimento utilizado baseado em som.",
+    "approved": true
   },
   {
     "name": "lonesome-rage",
@@ -674,11 +727,8 @@
   },
   {
     "name": "long-reach",
-    "ab_desc": "This Pokémon's moves do not make contact."
-  },
-  {
-    "name": "lullaby",
-    "ab_desc": ""
+    "ab_desc": "Movimentos não fazem contato com o alvo, impedindo ativação de habilidades ligadas a isso.",
+    "approved": true
   },
   {
     "name": "luminous-body",
@@ -687,20 +737,19 @@
     "original": true
   },
   {
-    "name": "lunchbox",
-    "ab_desc": ""
-  },
-  {
     "name": "maelstrom",
-    "ab_desc": "Movimentos do tipo água criam correntes violentas que prendem os alvos por 4-5 turnos."
+    "ab_desc": "Movimentos do tipo água criam correntes violentas que prendem os alvos por 4-5 turnos.",
+    "approved": true
   },
   {
     "name": "magic-bounce",
-    "ab_desc": "Reflects most non-damaging moves back at their user."
+    "ab_desc": "Reflete de volta ao usuário os mesmos movimentos bloqueados por Magic Coat, incluindo golpes de status que reduzem atributos (exceto Memento), causam condições de status, entry hazards, Taunt e Torment. Ela também devolve Z-Moves de status (sem os efeitos de Z-Power) e ataques acionados via Dancer ou Instruct, ativando-se mesmo que o golpe fosse falhar ou não surtir efeito no alvo (como Feather Dance em um Pokémon já com -6 de Ataque), embora o movimento refletido ainda possa errar. No caso específico de Parting Shot, o usuário original tem seus atributos reduzidos enquanto o Pokémon com Magic Bounce é trocado — e, se for Z-Parting Shot, o substituto não recupera HP. Em golpes de área, aqueles que atingem vários alvos individualmente (como Heal Block ou Growl) afetam normalmente quem não tem a habilidade, enquanto cada usuário de Magic Bounce os reflete de forma independente; já movimentos que atingem um lado inteiro do campo (como entry hazards) são anulados para toda a equipe e refletidos apenas uma vez, mesmo que haja mais de um Pokémon com a habilidade. Por fim, Magic Bounce não é ativada se o Pokémon estiver protegido, no turno semi-invulnerável de golpes como Fly, se for imune ao movimento por tipo ou espécie, se o ataque já tiver sido refletido por Magic Coat ou Magic Bounce, ou se o usuário possuir Mold Breaker, Teravolt ou Turboblaze.",
+    "approved": true
   },
   {
     "name": "magic-guard",
-    "ab_desc": "Protects against damage not directly caused by a move."
+    "ab_desc": "A habilidade Magic Guard impede que o Pokémon sofra qualquer dano indireto, embora não evite condições de status ou efeitos secundários, como ficar preso ou ter o Ataque reduzido por burn. Ela bloqueia danos de clima, poison, burn, Curse, Leech Seed, entry hazards, recuo (exceto de Struggle), colisão (crash damage), autodano de Mind Blown e Steel Beam, além do prejuízo da Life Orb (mantendo o bônus de poder) e do contra-ataque de Gulp Missile (sem impedir a queda de Defesa ou a paralisia). Também impede que alvos consumam e causem dano com Jaboca Berry (contra ataques físicos) ou Rowap Berry (contra especiais). No caso de envenenamento grave, o contador de turnos continua subindo normalmente, fazendo o Pokémon sofrer o dano acumulado caso a habilidade seja suprimida ou removida. Por fim, Magic Guard não protege contra dano de confusão, nocautes diretos (golpes que fazem o usuário desmaiar, Destiny Bond e Perish Song) nem modificações diretas de HP que não contam como dano, como Pain Split, Belly Drum, Substitute e o corte de vida de um tipo Fantasma ao usar Curse.",
+    "approved": true
   },
   {
     "name": "magician",
@@ -850,7 +899,7 @@
   },
   {
     "name": "orichalcum-pulse",
-    "ab_desc": "Ativa o efeito climático Harsh Sunlight/Ensolarado assim que o Pokémon entra m campo, aumentando seu Attack em 33% durante 5 turnos ou 8 se extendido através de Heat Rock. Skill Swap, Trace, Role Play, Entrainment e Doodle falham se usadas em um alvo com essa habilidade, enquanto Simple Beam, Mummy e Lingering Aroma funcionam normalmente.",
+    "ab_desc": "Ativa o efeito climático Harsh Sunlight/Ensolarado assim que o Pokémon entra em campo, aumentando seu Attack em 33% durante 5 turnos ou 8 se estendido através de Heat Rock. Skill Swap, Trace, Role Play, Entrainment e Doodle falham se usadas em um alvo com essa habilidade, enquanto Simple Beam, Mummy e Lingering Aroma funcionam normalmente.",
     "approved": true
   },
   {

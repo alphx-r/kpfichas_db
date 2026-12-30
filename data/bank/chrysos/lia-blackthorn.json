@@ -1,0 +1,39 @@
+{
+ "banco": "chrysos",
+ "nome": "Lia Blackthorn",
+ "saldo": 0,
+ "criada": "2036-12-30",
+ "movs": [],
+ "emp": null,
+ "inicial": {
+  "aqui": 0,
+  "resto": 0,
+  "total": 0
+ },
+ "principal": false,
+ "est": {
+  "ent": 0,
+  "sai": 0,
+  "tomado": 0,
+  "n": 0,
+  "pagas": 0,
+  "quitados": 0,
+  "multas": 0,
+  "mensal": {}
+ },
+ "cartoes": [
+  {
+   "id": "45a140a3",
+   "nome": "Cartão principal",
+   "final": "3967",
+   "cor": "ouro",
+   "tipo": "ambos",
+   "principal": true,
+   "bloqueado": false,
+   "criado": "2036-12-30"
+  }
+ ],
+ "caixinhas": [],
+ "faturas": [],
+ "cobrancas": []
+}

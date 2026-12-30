@@ -1,9 +1,17 @@
 {
  "banco": "nendo",
  "nome": "Axl Sterling Boone",
- "saldo": 3908,
+ "saldo": 4408,
  "criada": "2036-12-18",
  "movs": [
+  {
+   "id": "d412faea8e16",
+   "t": "Ajuste",
+   "i": "Dinheiro da ficha alterado",
+   "v": 500,
+   "data": "2036-12-30",
+   "ts": "2026-12-30T20:13:31.805Z"
+  },
   {
    "id": "cae1826a57e3",
    "t": "PokéMart",

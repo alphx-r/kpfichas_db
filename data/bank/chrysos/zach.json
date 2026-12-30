@@ -1,9 +1,17 @@
 {
  "banco": "chrysos",
  "nome": "Zach",
- "saldo": 45901,
+ "saldo": 42931,
  "criada": "2036-12-17",
  "movs": [
+  {
+   "id": "aed76176d035",
+   "t": "Do-Donut Shop",
+   "i": "Compra · Óbolo",
+   "v": -2970,
+   "data": "2036-12-29",
+   "ts": "2026-12-30T01:42:54.275Z"
+  },
   {
    "id": "55b0255a4836",
    "t": "Premiação",
@@ -66,16 +74,16 @@
  "principal": true,
  "est": {
   "ent": 201,
-  "sai": 300,
+  "sai": 3270,
   "tomado": 0,
-  "n": 6,
+  "n": 7,
   "pagas": 0,
   "quitados": 0,
   "multas": 0,
   "mensal": {
    "2036-12": {
     "e": 201,
-    "s": 300
+    "s": 3270
    }
   }
  },

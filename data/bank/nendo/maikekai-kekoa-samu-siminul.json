@@ -1,9 +1,18 @@
 {
  "banco": "nendo",
  "nome": "Maikekai Kekoa Samu Siminul",
- "saldo": 3272,
+ "saldo": 4122,
  "criada": "2037-01-02",
  "movs": [
+  {
+   "id": "ed56a431aea0",
+   "t": "Depósito",
+   "i": "Dinheiro adicionado",
+   "v": 850,
+   "data": "2037-01-02",
+   "msg": "Evento: Ovos da Blissey",
+   "ts": "2027-01-02T18:02:28.317Z"
+  },
   {
    "t": "Saldo inicial",
    "i": "Dinheiro que já estava no banco",
@@ -21,14 +30,19 @@
  },
  "principal": true,
  "est": {
-  "ent": 0,
+  "ent": 850,
   "sai": 0,
   "tomado": 0,
-  "n": 0,
+  "n": 1,
   "pagas": 0,
   "quitados": 0,
   "multas": 0,
-  "mensal": {}
+  "mensal": {
+   "2037-01": {
+    "e": 850,
+    "s": 0
+   }
+  }
  },
  "cartoes": [],
  "caixinhas": [],

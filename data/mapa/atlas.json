@@ -118,6 +118,28 @@
    "rev": "myet4edmdcpd"
   }
  },
- "pontos": {},
- "atualizado_em": "2027-01-02T19:20:50.122Z"
+ "pontos": {
+  "koencity": [
+   {
+    "id": "pmyetb320pw3b",
+    "nome": "First Blossom Sanctuary",
+    "tipo": "marco",
+    "resumo": "Santuário da cerejeira ancestral e da memória de Ryukura.",
+    "desc": "Considerado um dos patrimônios culturais mais antigos de Koen City, o First Blossom Sanctuary foi estabelecido ao redor de uma imponente cerejeira ancestral, popularmente reconhecida como a primeira sakura de Nendo.\nAntigas tradições associam suas raízes à lenda de Ryukura, um enigmático Pokémon cujo desaparecimento teria precedido o surgimento das cerejeiras na região. Embora a veracidade desses relatos permaneça desconhecida, o santuário tornou-se um símbolo de renovação, equilíbrio e respeito à natureza.\nO local desempenha um importante papel durante o Festival da Flor-Rósea, recebendo visitantes que prestam homenagens, depositam mensagens de esperança e contemplam a floração da árvore.",
+    "imagem": "https://i.imgur.com/tWTcLG0.png",
+    "galeria": [
+     {
+      "url": "https://i.imgur.com/s5YYk3l.png",
+      "titulo": "Santuário de Ryukura"
+     },
+     {
+      "url": "https://i.imgur.com/fTuIQnn.png",
+      "titulo": "Festival da Flor Rósea"
+     }
+    ],
+    "rev": "myetcy8rwv33"
+   }
+  ]
+ },
+ "atualizado_em": "2027-01-02T19:27:29.115Z"
 }

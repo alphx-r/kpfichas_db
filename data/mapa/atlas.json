@@ -228,8 +228,17 @@
     "desc": "Reconhecido por suas pesquisas climatológicas, o Seaflor Institute é uma instituição científica de Koen City dedicada à compreensão dos fenômenos naturais e das relações entre os Pokémon e o ambiente.\n\nSob a liderança da Professora Louise Seaflor, o Instituto desenvolve estudos voltados à meteorologia, às variações climáticas, às transformações sazonais e à influência que determinadas espécies de Pokémon exercem sobre as condições ambientais de Nendo.\n\nSua estrutura reúne laboratórios especializados, estações de monitoramento atmosférico, ambientes de observação e espaços destinados à realização de pesquisas em condições controladas. Seus pesquisadores também participam de expedições científicas, coletando informações sobre os diferentes ecossistemas da região e investigando fenômenos naturais ainda pouco compreendidos.\n\nAlém de suas atividades científicas, o Instituto oferece oportunidades de aprendizado e desenvolvimento para estudantes, pesquisadores e treinadores interessados nas ciências naturais.\n\nIntegrando o mesmo complexo científico, o Seaflor Lab atua como uma unidade especializada no estudo e acompanhamento dos Pokémon, complementando as pesquisas ambientais desenvolvidas pelo Instituto.",
     "imagem": "https://i.imgur.com/kGaOCQQ.png",
     "rev": "myetot4ct2ul"
+   },
+   {
+    "id": "pmyetrw28l7rm",
+    "nome": "Seaflor Lab",
+    "tipo": "ponto",
+    "resumo": "Unidade científica do Seaflor Institute, liderada pela Prof. Marise Seaflor, dedicada ao estudo, acompanhamento e preparação de Pokémon, tradicionalmente associada ao início da jornada dos treinadores de Nendo.",
+    "desc": "Integrante do complexo científico do Seaflor Institute, o Seaflor Lab é um laboratório especializado no estudo da biologia, do comportamento e do desenvolvimento dos Pokémon.\n\nSob a responsabilidade da Professora Marise Seaflor, o Laboratório dedica-se ao acompanhamento de diferentes espécies, investigando suas características, necessidades, capacidades de adaptação e as relações que estabelecem com os seres humanos.\n\nDurante muitos anos, o Seaflor Lab representou o ponto de partida da jornada de inúmeros treinadores de Nendo, sendo responsável pela preparação e entrega de seus primeiros parceiros Pokémon. Essa tradição permanece como uma importante parte de sua identidade e de sua contribuição para a formação de novas gerações de treinadores.\n\nSuas instalações dispõem de ambientes destinados à observação, ao acompanhamento e à pesquisa de Pokémon, permitindo que seus profissionais realizem estudos em condições adequadas às particularidades de cada espécie.\n\nTrabalhando em colaboração com o Seaflor Institute, o Laboratório contribui para a compreensão de como os Pokémon se desenvolvem, adaptam-se às condições ambientais e constroem vínculos com seus treinadores, aproximando o conhecimento científico das experiências vivenciadas ao longo de uma jornada Pokémon.",
+    "imagem": "https://i.imgur.com/KtZf3IH.png",
+    "rev": "myetq2hfks8x"
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:36:42.349Z"
+ "atualizado_em": "2027-01-02T19:37:41.139Z"
 }

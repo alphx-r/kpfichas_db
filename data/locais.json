@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "mapa": 4,
- "atualizado_em": "2027-01-02T15:01:01.797Z",
+ "atualizado_em": "2027-01-02T15:04:53.862Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -608,7 +608,7 @@
    "clima": {
     "weathercast": true,
     "camada": "superficie",
-    "altitude": 649,
+    "altitude": 650,
     "zona": ""
    },
    "rolador": {
@@ -621,7 +621,7 @@
    },
    "origem": "mapa",
    "criado_em": "2027-01-02T04:35:25.247Z",
-   "atualizado_em": "2027-01-02T15:01:01.797Z"
+   "atualizado_em": "2027-01-02T15:04:53.852Z"
   },
   {
    "id": "neotechland",

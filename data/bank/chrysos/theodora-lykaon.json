@@ -55,11 +55,11 @@
    "tipo": "travada",
    "prazo": 12,
    "taxa": 0.03,
-   "saldo": 2000,
+   "saldo": 2060,
    "criada": "2036-12-22",
    "libera": "2037-12-22",
-   "ult": "2036-12",
-   "rend": 0
+   "ult": "2037-01",
+   "rend": 60
   }
  ],
  "faturas": [],

@@ -201,8 +201,17 @@
     "desc": "Acompanhando parte da costa de Koen, Seabreeze Promenade oferece caminhos pavimentados, bancos, iluminação pública e áreas de contemplação voltadas para o oceano. O calçadão é utilizado para caminhadas, atividades físicas e passeios, apresentando diferentes atmosferas conforme as condições marítimas e os períodos do dia.",
     "imagem": "https://i.imgur.com/IFsoR1z.png",
     "rev": "myetjnyh5a7v"
+   },
+   {
+    "id": "pmyetm5aoxi51",
+    "nome": "Keon Public Library",
+    "tipo": "casa",
+    "resumo": "Espaço de leitura, estudo e memória local.",
+    "desc": "A biblioteca municipal de Koen reúne publicações literárias, científicas e históricas, oferecendo espaços de leitura e estudo à população. Parte de seu acervo é dedicada à preservação da memória cultural da cidade e das antigas tradições das Planícies Meridionais.",
+    "imagem": "https://i.imgur.com/HLCX25j.png",
+    "rev": "myetkekyrlme"
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:32:42.377Z"
+ "atualizado_em": "2027-01-02T19:33:16.882Z"
 }

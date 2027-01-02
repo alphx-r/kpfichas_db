@@ -137,6 +137,7 @@
      "condicao": "Parcialmente Nublado"
     },
     "https://i.imgur.com/tzFXxLv.png": {
+     "titulo": "Hanami Riverside",
      "categoria": "ponto",
      "estacao": "primavera",
      "periodo": "amanhecer",
@@ -287,7 +288,7 @@
      "texto": "Complexo destinado à prática de atividades físicas e recreativas, com espaços de treinamento e convivência para os habitantes de Koen."
     }
    ],
-   "rev": "myev9ssv532d"
+   "rev": "myevdgyxu1dn"
   }
  },
  "pontos": {
@@ -434,5 +435,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T20:21:01.327Z"
+ "atualizado_em": "2027-01-02T20:23:52.617Z"
 }

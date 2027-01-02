@@ -214,10 +214,11 @@
     "id": "pmyetm5aoxi51",
     "nome": "Keon Public Library",
     "tipo": "casa",
+    "rotulo": "Biblioteca Municipal",
     "resumo": "Espaço de leitura, estudo e memória local.",
     "desc": "A biblioteca municipal de Koen reúne publicações literárias, científicas e históricas, oferecendo espaços de leitura e estudo à população. Parte de seu acervo é dedicada à preservação da memória cultural da cidade e das antigas tradições das Planícies Meridionais.",
     "imagem": "https://i.imgur.com/HLCX25j.png",
-    "rev": "myetkekyrlme"
+    "rev": "myeu9i5xy3k4"
    },
    {
     "id": "pmyetn8i844ig",
@@ -248,5 +249,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:52:35.751Z"
+ "atualizado_em": "2027-01-02T19:52:47.925Z"
 }

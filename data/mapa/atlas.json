@@ -173,10 +173,11 @@
     "id": "pmyetitpgcbi0",
     "nome": "Rosé Square",
     "tipo": "marco",
+    "rotulo": "Praça Pública",
     "resumo": "Praça central de comércio e convivência.",
     "desc": "Localizada na região central de Koen, Rosé Square reúne jardins ornamentais, espaços de convivência e alguns dos estabelecimentos comerciais mais tradicionais da cidade. Frequentada por moradores, estudantes e visitantes, a praça também recebe feiras, apresentações culturais e parte das celebrações do Festival da Flor-Rósea.",
     "imagem": "https://i.imgur.com/Pgyropm.png",
-    "rev": "myeth2v7vpco"
+    "rev": "myeu7luzj5dm"
    },
    {
     "id": "pmyetjj6fq5d4",
@@ -243,5 +244,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:51:02.313Z"
+ "atualizado_em": "2027-01-02T19:51:19.403Z"
 }

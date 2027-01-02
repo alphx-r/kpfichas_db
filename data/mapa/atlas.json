@@ -156,8 +156,17 @@
     "desc": "Situada na costa ocidental de Koen City, Southern Cove é uma pequena enseada que preserva características naturais do litoral meridional. Suas formações rochosas, vegetação resistente à maresia e poças de maré compõem um ambiente distinto da movimentada praia urbana. O local oferece oportunidades de contemplação da paisagem, observação da vida costeira e exploração de pequenos ambientes revelados pelas mudanças das marés.",
     "imagem": "https://i.imgur.com/iKWNS93.png",
     "rev": "myetfm1btm4u"
+   },
+   {
+    "id": "mmydzzrri3h9v",
+    "nome": "Koen City Beach",
+    "tipo": "marco",
+    "resumo": "Praia de areia clara na orla sudeste.",
+    "desc": "Localizada na costa sudeste de Koen City, a praia acompanha a extensão da orla urbana, oferecendo aos moradores e visitantes um espaço de lazer junto ao oceano. Sua faixa de areia clara e a proximidade com os caminhos arborizados da cidade fazem dela um cenário de encontros, atividades recreativas e momentos de descanso. Sua atmosfera se transforma de acordo com as estações e as condições marítimas, alternando entre a movimentação dos dias quentes e a tranquilidade dos períodos mais frios.",
+    "imagem": "https://i.imgur.com/lRcDSgy.png",
+    "rev": "myetg63pno51"
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:29:33.263Z"
+ "atualizado_em": "2027-01-02T19:29:59.269Z"
 }

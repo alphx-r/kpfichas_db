@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "mapa": 4,
- "atualizado_em": "2027-01-02T04:35:41.786Z",
+ "atualizado_em": "2027-01-02T05:26:10.356Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -603,8 +603,8 @@
    "apelidos": [],
    "tipo": "especial",
    "pai": "",
-   "x": 44.53,
-   "y": 74.34,
+   "x": 44.56,
+   "y": 74.83,
    "clima": {
     "weathercast": true,
     "camada": "superficie",
@@ -621,7 +621,7 @@
    },
    "origem": "mapa",
    "criado_em": "2027-01-02T04:35:25.247Z",
-   "atualizado_em": "2027-01-02T04:35:41.786Z"
+   "atualizado_em": "2027-01-02T05:26:10.341Z"
   },
   {
    "id": "neotechland",

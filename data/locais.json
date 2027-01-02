@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "mapa": 4,
- "atualizado_em": "2027-01-02T04:35:08.178Z",
+ "atualizado_em": "2027-01-02T04:35:25.247Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -595,6 +595,32 @@
    },
    "origem": "mapa",
    "criado_em": "2026-12-20T01:13:44.088Z"
+  },
+  {
+   "id": "mthanami",
+   "nome": "Mt. Hanami",
+   "sigla": "MTH",
+   "apelidos": [],
+   "tipo": "",
+   "pai": "",
+   "x": null,
+   "y": null,
+   "clima": {
+    "weathercast": true,
+    "camada": "superficie",
+    "altitude": null,
+    "zona": ""
+   },
+   "rolador": {
+    "ativo": false,
+    "grupo": ""
+   },
+   "npc": {
+    "emoji": "",
+    "cor": ""
+   },
+   "origem": "mapa",
+   "criado_em": "2027-01-02T04:35:25.247Z"
   },
   {
    "id": "neotechland",

@@ -194,10 +194,11 @@
     "id": "pmyetkiyfxr2w",
     "nome": "Petal Street",
     "tipo": "ponto",
+    "rotulo": "Distrito Comercial",
     "resumo": "Rua de pequenas lojas e estabelecimentos familiares.",
     "desc": "Uma das áreas comerciais de Koen, Petal Street é caracterizada por suas pequenas lojas, cafeterias, livrarias e estabelecimentos familiares. Suas calçadas arborizadas e atmosfera acolhedora tornam a rua um espaço frequentado tanto por moradores quanto por viajantes.",
     "imagem": "https://i.imgur.com/fmoLO4D.png",
-    "rev": "myetippnrggy"
+    "rev": "myeu8pyguzmr"
    },
    {
     "id": "pmyetlcs4kz03",
@@ -246,5 +247,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:51:57.661Z"
+ "atualizado_em": "2027-01-02T19:52:11.368Z"
 }

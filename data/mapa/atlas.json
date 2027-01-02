@@ -147,8 +147,17 @@
     "desc": "Acompanhando parte do percurso do Hanami River pela cidade, Hanami Riverside constitui um espaço de convivência entre a natureza e o ambiente urbano. Suas margens arborizadas, caminhos de caminhada, pequenas pontes e jardins oferecem aos visitantes um local de descanso, contemplação e lazer. Durante a primavera, a floração das cerejeiras transforma a paisagem ribeirinha, enquanto as demais estações revelam diferentes cores e atmosferas ao longo de suas águas.",
     "imagem": "https://i.imgur.com/tzFXxLv.png",
     "rev": "myetescbp74b"
+   },
+   {
+    "id": "mmydzzag2x9co",
+    "nome": "Southern Cove",
+    "tipo": "natureza",
+    "resumo": "Refúgio rochoso na costa ocidental.",
+    "desc": "Situada na costa ocidental de Koen City, Southern Cove é uma pequena enseada que preserva características naturais do litoral meridional. Suas formações rochosas, vegetação resistente à maresia e poças de maré compõem um ambiente distinto da movimentada praia urbana. O local oferece oportunidades de contemplação da paisagem, observação da vida costeira e exploração de pequenos ambientes revelados pelas mudanças das marés.",
+    "imagem": "https://i.imgur.com/iKWNS93.png",
+    "rev": "myetfm1btm4u"
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:28:54.779Z"
+ "atualizado_em": "2027-01-02T19:29:33.263Z"
 }

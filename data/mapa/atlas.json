@@ -184,10 +184,11 @@
     "id": "pmyetjj6fq5d4",
     "nome": "Bloomfield Botanical Garden",
     "tipo": "ponto",
+    "rotulo": "Jardim Botânico",
     "resumo": "Jardins dedicados à flora meridional",
     "desc": "Dedicado à preservação e à contemplação da flora regional, Bloomfield Botanical Garden abriga diferentes variedades de cerejeiras, plantas ornamentais e espécies vegetais das Planícies Meridionais. Seus jardins e espaços de cultivo proporcionam aos visitantes a oportunidade de acompanhar as transformações da vegetação ao longo das estações.",
     "imagem": "https://i.imgur.com/xzf51I9.png",
-    "rev": "myeti2mbk6mt"
+    "rev": "myeu8fdpvr4z"
    },
    {
     "id": "pmyetkiyfxr2w",
@@ -245,5 +246,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:51:40.735Z"
+ "atualizado_em": "2027-01-02T19:51:57.661Z"
 }

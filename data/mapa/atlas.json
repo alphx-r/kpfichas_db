@@ -128,6 +128,128 @@
     "patrimonio",
     "pesquisa"
    ],
+   "galeria": {
+    "https://i.imgur.com/nZvbK7I.png": {
+     "titulo": "A Cidade de Koen",
+     "categoria": "panorama",
+     "estacao": "verao",
+     "periodo": "manha",
+     "condicao": "Parcialmente Nublado"
+    },
+    "https://i.imgur.com/tzFXxLv.png": {
+     "categoria": "ponto",
+     "estacao": "primavera",
+     "periodo": "amanhecer",
+     "condicao": "Neblina",
+     "ponto": "mmydzyu3m8inc"
+    },
+    "https://i.imgur.com/61mn89s.jpeg": {
+     "titulo": "Campos de Flores",
+     "categoria": "panorama",
+     "estacao": "primavera",
+     "periodo": "entardecer",
+     "condicao": "Céu Limpo"
+    },
+    "https://i.imgur.com/iKWNS93.png": {
+     "categoria": "ponto",
+     "estacao": "inverno",
+     "periodo": "tarde",
+     "condicao": "Ventania",
+     "ponto": "mmydzzag2x9co"
+    },
+    "https://i.imgur.com/lRcDSgy.png": {
+     "categoria": "ponto",
+     "estacao": "verao",
+     "periodo": "tarde",
+     "condicao": "Céu Limpo",
+     "ponto": "mmydzzrri3h9v"
+    },
+    "https://i.imgur.com/tWTcLG0.png": {
+     "categoria": "panorama",
+     "estacao": "primavera",
+     "periodo": "manha",
+     "condicao": "Nublado",
+     "ponto": "pmyetb320pw3b"
+    },
+    "https://i.imgur.com/s5YYk3l.png": {
+     "titulo": "Memorial de Ryukura",
+     "categoria": "panorama",
+     "estacao": "outono",
+     "periodo": "tarde",
+     "condicao": "Nublado"
+    },
+    "https://i.imgur.com/KtZf3IH.png": {
+     "categoria": "panorama",
+     "estacao": "primavera",
+     "periodo": "tarde",
+     "condicao": "Céu Limpo",
+     "ponto": "pmyetrw28l7rm"
+    },
+    "https://i.imgur.com/fTuIQnn.png": {
+     "titulo": "Festival da Flor Rósea",
+     "categoria": "panorama",
+     "estacao": "primavera",
+     "periodo": "noite",
+     "condicao": "Céu Limpo"
+    },
+    "https://i.imgur.com/Pgyropm.png": {
+     "categoria": "ponto",
+     "estacao": "outono",
+     "condicao": "Parcialmente Nublado",
+     "ponto": "pmyetitpgcbi0"
+    },
+    "https://i.imgur.com/xzf51I9.png": {
+     "categoria": "ponto",
+     "estacao": "verao",
+     "condicao": "Chuva",
+     "ponto": "pmyetjj6fq5d4"
+    },
+    "https://i.imgur.com/xxb1JoZ.png": {
+     "categoria": "panorama",
+     "estacao": "inverno",
+     "periodo": "amanhecer",
+     "condicao": "Neve"
+    },
+    "https://i.imgur.com/fmoLO4D.png": {
+     "categoria": "panorama",
+     "estacao": "outono",
+     "periodo": "noite",
+     "condicao": "Garoa",
+     "ponto": "pmyetkiyfxr2w"
+    },
+    "https://i.imgur.com/IFsoR1z.png": {
+     "estacao": "primavera",
+     "periodo": "entardecer",
+     "condicao": "Parcialmente Nublado",
+     "ponto": "pmyetlcs4kz03"
+    },
+    "https://i.imgur.com/O8i3nNw.png": {
+     "categoria": "panorama",
+     "estacao": "inverno",
+     "periodo": "entardecer",
+     "condicao": "Neve"
+    },
+    "https://i.imgur.com/HLCX25j.png": {
+     "categoria": "interno",
+     "estacao": "outono",
+     "periodo": "tarde",
+     "ponto": "pmyetm5aoxi51"
+    },
+    "https://i.imgur.com/kGaOCQQ.png": {
+     "categoria": "panorama",
+     "estacao": "primavera",
+     "periodo": "tarde",
+     "condicao": "Céu Limpo",
+     "ponto": "pmyetpmwg9sv8"
+    },
+    "https://i.imgur.com/nMZjX0o.png": {
+     "categoria": "panorama",
+     "estacao": "primavera",
+     "periodo": "amanhecer",
+     "condicao": "Parcialmente Nublado",
+     "ponto": "pmyeurx2c47rc"
+    }
+   },
    "menores": [
     {
      "nome": "Sweet Kiss Confeitaria",
@@ -165,7 +287,7 @@
      "texto": "Complexo destinado à prática de atividades físicas e recreativas, com espaços de treinamento e convivência para os habitantes de Koen."
     }
    ],
-   "rev": "myeux7pt26lt"
+   "rev": "myev9ssv532d"
   }
  },
  "pontos": {
@@ -312,5 +434,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T20:11:14.129Z"
+ "atualizado_em": "2027-01-02T20:21:01.327Z"
 }

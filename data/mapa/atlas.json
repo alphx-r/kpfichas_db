@@ -165,8 +165,17 @@
     "desc": "Localizada na costa sudeste de Koen City, a praia acompanha a extensão da orla urbana, oferecendo aos moradores e visitantes um espaço de lazer junto ao oceano. Sua faixa de areia clara e a proximidade com os caminhos arborizados da cidade fazem dela um cenário de encontros, atividades recreativas e momentos de descanso. Sua atmosfera se transforma de acordo com as estações e as condições marítimas, alternando entre a movimentação dos dias quentes e a tranquilidade dos períodos mais frios.",
     "imagem": "https://i.imgur.com/lRcDSgy.png",
     "rev": "myetg63pno51"
+   },
+   {
+    "id": "pmyetitpgcbi0",
+    "nome": "Rosé Square",
+    "tipo": "marco",
+    "resumo": "Praça central de comércio e convivência.",
+    "desc": "Localizada na região central de Koen, Rosé Square reúne jardins ornamentais, espaços de convivência e alguns dos estabelecimentos comerciais mais tradicionais da cidade. Frequentada por moradores, estudantes e visitantes, a praça também recebe feiras, apresentações culturais e parte das celebrações do Festival da Flor-Rósea.",
+    "imagem": "https://i.imgur.com/Pgyropm.png",
+    "rev": "myeth2v7vpco"
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:29:59.269Z"
+ "atualizado_em": "2027-01-02T19:30:41.731Z"
 }

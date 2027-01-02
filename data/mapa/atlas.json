@@ -204,10 +204,11 @@
     "id": "pmyetlcs4kz03",
     "nome": "Seabreeze Promenade",
     "tipo": "ponto",
+    "rotulo": "Calçadão Maritmo",
     "resumo": "Passeio costeiro voltado para o oceano",
     "desc": "Acompanhando parte da costa de Koen, Seabreeze Promenade oferece caminhos pavimentados, bancos, iluminação pública e áreas de contemplação voltadas para o oceano. O calçadão é utilizado para caminhadas, atividades físicas e passeios, apresentando diferentes atmosferas conforme as condições marítimas e os períodos do dia.",
     "imagem": "https://i.imgur.com/IFsoR1z.png",
-    "rev": "myetjnyh5a7v"
+    "rev": "myeu91ip20yy"
    },
    {
     "id": "pmyetm5aoxi51",
@@ -247,5 +248,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:52:11.368Z"
+ "atualizado_em": "2027-01-02T19:52:26.353Z"
 }

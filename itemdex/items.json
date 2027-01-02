@@ -15831,9 +15831,9 @@
   },
   {
     "name": "Mental Herb",
-    "category": null,
+    "category": "Forage",
     "item_desc": "CONSUMÍVEL. Uma erva pequena. É ingerido automaticamente se o usuário estiver Infatuated ou afetado por Taunt, Encore, Torment ou Disable, curando os efeitos.",
-    "sprite": "/sprites/items/mental-herb.png?v=myak0397",
+    "sprite": "/sprites/items/mental-herb.png?v=myesh0tg",
     "flags": {
       "conquista": {
         "enabled": false,
@@ -31546,6 +31546,36 @@
       },
       "consumivel": {
         "enabled": true
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
+    "name": "White Herb",
+    "category": "Forage",
+    "item_desc": "CONSUMÍVEL. Uma erva pequena. Quando ingerido restaura qualquer Stats do Pokémon que tenha sido rebaixado em batalha, os deixando neutros novamente.",
+    "sprite": "/sprites/items/forage/white-herb.png?v=myeshlsm",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": true
+      },
+      "evento": {
+        "enabled": false
       }
     },
     "price": null,

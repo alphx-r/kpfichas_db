@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "mapa": 4,
- "atualizado_em": "2027-01-02T04:35:33.031Z",
+ "atualizado_em": "2027-01-02T04:35:41.786Z",
  "locais": [
   {
    "id": "ambrosiaacademy",
@@ -601,7 +601,7 @@
    "nome": "Mt. Hanami",
    "sigla": "MTH",
    "apelidos": [],
-   "tipo": "",
+   "tipo": "especial",
    "pai": "",
    "x": 44.53,
    "y": 74.34,
@@ -621,7 +621,7 @@
    },
    "origem": "mapa",
    "criado_em": "2027-01-02T04:35:25.247Z",
-   "atualizado_em": "2027-01-02T04:35:33.031Z"
+   "atualizado_em": "2027-01-02T04:35:41.786Z"
   },
   {
    "id": "neotechland",

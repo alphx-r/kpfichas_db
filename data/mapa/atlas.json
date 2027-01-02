@@ -1,0 +1,123 @@
+{
+ "versao": 1,
+ "nucleos": [
+  {
+   "id": "planicies-meridionais",
+   "nome": "Planícies Meridionais",
+   "descricao": ""
+  },
+  {
+   "id": "cadeia-ocidental",
+   "nome": "Cadeia Montanhosa Ocidental",
+   "descricao": ""
+  },
+  {
+   "id": "bacia-central",
+   "nome": "Bacia Hidrográfica Central",
+   "descricao": ""
+  },
+  {
+   "id": "bosques-pantanos",
+   "nome": "Bosques e Pântanos",
+   "descricao": ""
+  },
+  {
+   "id": "vulcanica-desertica",
+   "nome": "Região Vulcânica e Desértica",
+   "descricao": ""
+  },
+  {
+   "id": "florestal-oriental",
+   "nome": "Região Florestal Oriental",
+   "descricao": ""
+  },
+  {
+   "id": "extremo-norte",
+   "nome": "Extremo Norte",
+   "descricao": ""
+  },
+  {
+   "id": "maritima-insular",
+   "nome": "Região Marítima e Insular",
+   "descricao": ""
+  }
+ ],
+ "atividades": [
+  {
+   "id": "trilhas",
+   "nome": "Trilhas naturais",
+   "icone": "trilha"
+  },
+  {
+   "id": "observacao-pokemon",
+   "nome": "Observação Pokémon",
+   "icone": "binoculo"
+  },
+  {
+   "id": "fotografia",
+   "nome": "Contemplação e fotografia",
+   "icone": "camera"
+  },
+  {
+   "id": "flora",
+   "nome": "Observação da flora",
+   "icone": "flor"
+  },
+  {
+   "id": "pesca",
+   "nome": "Pesca",
+   "icone": "peixe"
+  },
+  {
+   "id": "agricultura",
+   "nome": "Atividades agrícolas",
+   "icone": "trigo"
+  },
+  {
+   "id": "montanhismo",
+   "nome": "Exploração montanhosa",
+   "icone": "montanha"
+  },
+  {
+   "id": "comercio",
+   "nome": "Comércio",
+   "icone": "loja"
+  },
+  {
+   "id": "turismo",
+   "nome": "Turismo",
+   "icone": "mala"
+  },
+  {
+   "id": "agua-doce",
+   "nome": "Ambientes de água doce",
+   "icone": "gota"
+  },
+  {
+   "id": "maritimas",
+   "nome": "Atividades marítimas",
+   "icone": "onda"
+  },
+  {
+   "id": "patrimonio",
+   "nome": "Patrimônio histórico",
+   "icone": "templo"
+  },
+  {
+   "id": "pesquisa",
+   "nome": "Pesquisa científica",
+   "icone": "frasco"
+  }
+ ],
+ "locais": {
+  "koencity": {
+   "nucleo": "planicies-meridionais",
+   "alt_min": 0,
+   "alt_max": 80,
+   "clima": "Temperado",
+   "rev": "myet4edmdcpd"
+  }
+ },
+ "pontos": {},
+ "atualizado_em": "2027-01-02T19:20:50.122Z"
+}

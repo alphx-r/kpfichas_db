@@ -14912,6 +14912,36 @@
     ]
   },
   {
+    "name": "Lucky Amulet",
+    "category": "Trainer Items",
+    "item_desc": "Um amuleto que atrai boa sorte. Dobra as recompensas obtidas pelo Pokémon que o carrega ao participar de atividades recompensadas.",
+    "sprite": "/sprites/items/trainer-items/lucky-amulet.png?v=myethzei",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": false
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
     "name": "Lucky Egg",
     "category": "Trainer Items",
     "item_desc": "É um ovo da sorte que adiciona +2 lados (passa a ter a rolagem #1d22) à rolagem de check-in semanal. Não acumulativo. Pode ser consumido para anular o efeito de uma Everstone.",
@@ -19718,6 +19748,36 @@
     ]
   },
   {
+    "name": "Purple Nectar",
+    "category": "Snacks",
+    "item_desc": "CONSUMÍVEL. Um néctar de sete pétalas roxas por um pâtissier. Quando consumido altera a forma de Oricorio para Sensu Style.",
+    "sprite": "/sprites/items/snacks/purple-nectar.png?v=myeu5kdo",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": true
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
     "name": "Pyroarite",
     "category": "Alpha Items",
     "item_desc": "EVENTO. Uma variedade das misteriosas Mega Stones. Quando segurada por determinado Pokémon, esta pedra permite que ele Mega Evolua.",
@@ -20373,6 +20433,36 @@
       },
       "consumivel": {
         "enabled": true
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
+    "name": "Red Nectar",
+    "category": "Snacks",
+    "item_desc": "CONSUMÍVEL. Um néctar de sete pétalas rosas por um pâtissier. Quando consumido altera a forma de Oricorio para Pa'U Style.",
+    "sprite": "/sprites/items/snacks/red-nectar.png?v=myeu68yn",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": true
+      },
+      "evento": {
+        "enabled": false
       }
     },
     "price": null,

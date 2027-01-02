@@ -18438,6 +18438,36 @@
     "lojas": []
   },
   {
+    "name": "Pink Nectar",
+    "category": "Snacks",
+    "item_desc": "CONSUMÍVEL. Um néctar de sete pétalas rosas por um pâtissier ou de forma natural. Quando consumido altera a forma de Oricorio para Pa'U Style.",
+    "sprite": "/sprites/items/snacks/pink-nectar.png?v=myeu6omb",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": true
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
     "name": "Pinsirite",
     "category": "Alpha Items",
     "item_desc": "EVENTO. Uma variedade das misteriosas Mega Stones. Quando segurada por determinado Pokémon, esta pedra permite que ele Mega Evolua.",
@@ -19750,7 +19780,7 @@
   {
     "name": "Purple Nectar",
     "category": "Snacks",
-    "item_desc": "CONSUMÍVEL. Um néctar de sete pétalas roxas por um pâtissier. Quando consumido altera a forma de Oricorio para Sensu Style.",
+    "item_desc": "CONSUMÍVEL. Um néctar de sete pétalas roxas por um pâtissier ou de forma natural. Quando consumido altera a forma de Oricorio para Sensu Style.",
     "sprite": "/sprites/items/snacks/purple-nectar.png?v=myeu5kdo",
     "flags": {
       "conquista": {
@@ -20441,8 +20471,8 @@
   {
     "name": "Red Nectar",
     "category": "Snacks",
-    "item_desc": "CONSUMÍVEL. Um néctar de sete pétalas rosas por um pâtissier. Quando consumido altera a forma de Oricorio para Pa'U Style.",
-    "sprite": "/sprites/items/snacks/red-nectar.png?v=myeu68yn",
+    "item_desc": "CONSUMÍVEL. Um néctar de sete pétalas vermelhas por um pâtissier ou de forma natural. Quando consumido altera a forma de Oricorio para Baile Style.",
+    "sprite": "/sprites/items/snacks/red-nectar.png?v=myeu70qj",
     "flags": {
       "conquista": {
         "enabled": false,
@@ -31702,6 +31732,36 @@
     "lojas": []
   },
   {
+    "name": "White Nectar",
+    "category": "Snacks",
+    "item_desc": "CONSUMÍVEL. Um néctar de sete pétalas brancas por um pâtissier ou de forma natural. Quando consumido altera a forma de Oricorio para Egeu Style.",
+    "sprite": "/sprites/items/snacks/white-nectar.png?v=myeubw9k",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": true
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
     "name": "Wide Lens",
     "category": "Hold Items",
     "item_desc": "Um item para ser entregue a um pokémon. Lentes de aumento que aumentam a precisão de movimentos em 10%.",
@@ -31942,6 +32002,36 @@
       },
       "consumivel": {
         "enabled": true
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
+    "name": "Yellow Nectar",
+    "category": "Snacks",
+    "item_desc": "CONSUMÍVEL. Um néctar de sete pétalas amarelas por um pâtissier ou de forma natural. Quando consumido altera a forma de Oricorio para Pom-Pom Style.",
+    "sprite": "/sprites/items/snacks/yellow-nectar.png?v=myeu7l7v",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": true
+      },
+      "evento": {
+        "enabled": false
       }
     },
     "price": null,

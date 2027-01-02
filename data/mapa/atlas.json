@@ -141,8 +141,7 @@
      "categoria": "ponto",
      "estacao": "primavera",
      "periodo": "amanhecer",
-     "condicao": "Neblina",
-     "ponto": "mmydzyu3m8inc"
+     "condicao": "Neblina"
     },
     "https://i.imgur.com/61mn89s.jpeg": {
      "titulo": "Campos de Flores",
@@ -152,25 +151,25 @@
      "condicao": "Céu Limpo"
     },
     "https://i.imgur.com/iKWNS93.png": {
+     "titulo": "Southern Cove",
      "categoria": "ponto",
      "estacao": "inverno",
      "periodo": "tarde",
-     "condicao": "Ventania",
-     "ponto": "mmydzzag2x9co"
+     "condicao": "Ventania"
     },
     "https://i.imgur.com/lRcDSgy.png": {
+     "titulo": "Koen City Beach",
      "categoria": "ponto",
      "estacao": "verao",
      "periodo": "tarde",
-     "condicao": "Céu Limpo",
-     "ponto": "mmydzzrri3h9v"
+     "condicao": "Céu Limpo"
     },
     "https://i.imgur.com/tWTcLG0.png": {
+     "titulo": "First Blossom Sanctuary",
      "categoria": "panorama",
      "estacao": "primavera",
      "periodo": "manha",
-     "condicao": "Nublado",
-     "ponto": "pmyetb320pw3b"
+     "condicao": "Nublado"
     },
     "https://i.imgur.com/s5YYk3l.png": {
      "titulo": "Memorial de Ryukura",
@@ -180,11 +179,11 @@
      "condicao": "Nublado"
     },
     "https://i.imgur.com/KtZf3IH.png": {
+     "titulo": "Seaflor Lab",
      "categoria": "panorama",
      "estacao": "primavera",
      "periodo": "tarde",
-     "condicao": "Céu Limpo",
-     "ponto": "pmyetrw28l7rm"
+     "condicao": "Céu Limpo"
     },
     "https://i.imgur.com/fTuIQnn.png": {
      "titulo": "Festival da Flor Rósea",
@@ -194,61 +193,63 @@
      "condicao": "Céu Limpo"
     },
     "https://i.imgur.com/Pgyropm.png": {
+     "titulo": "Rosé Square",
      "categoria": "ponto",
      "estacao": "outono",
-     "condicao": "Parcialmente Nublado",
-     "ponto": "pmyetitpgcbi0"
+     "condicao": "Parcialmente Nublado"
     },
     "https://i.imgur.com/xzf51I9.png": {
+     "titulo": "Bloomfield Botanical Garden",
      "categoria": "ponto",
      "estacao": "verao",
-     "condicao": "Chuva",
-     "ponto": "pmyetjj6fq5d4"
+     "condicao": "Chuva"
     },
     "https://i.imgur.com/xxb1JoZ.png": {
+     "titulo": "Willow District",
      "categoria": "panorama",
      "estacao": "inverno",
      "periodo": "amanhecer",
      "condicao": "Neve"
     },
     "https://i.imgur.com/fmoLO4D.png": {
+     "titulo": "Petal Street",
      "categoria": "panorama",
      "estacao": "outono",
      "periodo": "noite",
-     "condicao": "Garoa",
-     "ponto": "pmyetkiyfxr2w"
+     "condicao": "Garoa"
     },
     "https://i.imgur.com/IFsoR1z.png": {
+     "titulo": "Seabreeze Promenade",
      "estacao": "primavera",
      "periodo": "entardecer",
-     "condicao": "Parcialmente Nublado",
-     "ponto": "pmyetlcs4kz03"
+     "condicao": "Parcialmente Nublado"
     },
     "https://i.imgur.com/O8i3nNw.png": {
+     "titulo": "A Cidade de Koen",
      "categoria": "panorama",
      "estacao": "inverno",
      "periodo": "entardecer",
      "condicao": "Neve"
     },
     "https://i.imgur.com/HLCX25j.png": {
+     "titulo": "Koen Public Library",
      "categoria": "interno",
      "estacao": "outono",
-     "periodo": "tarde",
-     "ponto": "pmyetm5aoxi51"
+     "periodo": "tarde"
     },
     "https://i.imgur.com/kGaOCQQ.png": {
+     "titulo": "Seaflor Institute",
      "categoria": "panorama",
      "estacao": "primavera",
      "periodo": "tarde",
-     "condicao": "Céu Limpo",
-     "ponto": "pmyetpmwg9sv8"
+     "condicao": "Céu Limpo"
     },
     "https://i.imgur.com/nMZjX0o.png": {
+     "titulo": "Ginásio de Koen City",
      "categoria": "panorama",
      "estacao": "primavera",
      "periodo": "amanhecer",
-     "condicao": "Parcialmente Nublado",
-     "ponto": "pmyeurx2c47rc"
+     "condicao": "Parcialmente Nublado"
     }
    },
    "menores": [
@@ -288,7 +289,7 @@
      "texto": "Complexo destinado à prática de atividades físicas e recreativas, com espaços de treinamento e convivência para os habitantes de Koen."
     }
    ],
-   "rev": "myevdgyxu1dn"
+   "rev": "myevgiubngwg"
   }
  },
  "pontos": {
@@ -435,5 +436,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T20:23:52.617Z"
+ "atualizado_em": "2027-01-02T20:26:15.011Z"
 }

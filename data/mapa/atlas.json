@@ -192,8 +192,17 @@
     "desc": "Uma das áreas comerciais de Koen, Petal Street é caracterizada por suas pequenas lojas, cafeterias, livrarias e estabelecimentos familiares. Suas calçadas arborizadas e atmosfera acolhedora tornam a rua um espaço frequentado tanto por moradores quanto por viajantes.",
     "imagem": "https://i.imgur.com/fmoLO4D.png",
     "rev": "myetippnrggy"
+   },
+   {
+    "id": "pmyetlcs4kz03",
+    "nome": "Seabreeze Promenade",
+    "tipo": "ponto",
+    "resumo": "Passeio costeiro voltado para o oceano",
+    "desc": "Acompanhando parte da costa de Koen, Seabreeze Promenade oferece caminhos pavimentados, bancos, iluminação pública e áreas de contemplação voltadas para o oceano. O calçadão é utilizado para caminhadas, atividades físicas e passeios, apresentando diferentes atmosferas conforme as condições marítimas e os períodos do dia.",
+    "imagem": "https://i.imgur.com/IFsoR1z.png",
+    "rev": "myetjnyh5a7v"
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:31:57.995Z"
+ "atualizado_em": "2027-01-02T19:32:42.377Z"
 }

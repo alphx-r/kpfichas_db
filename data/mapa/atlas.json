@@ -174,8 +174,17 @@
     "desc": "Localizada na região central de Koen, Rosé Square reúne jardins ornamentais, espaços de convivência e alguns dos estabelecimentos comerciais mais tradicionais da cidade. Frequentada por moradores, estudantes e visitantes, a praça também recebe feiras, apresentações culturais e parte das celebrações do Festival da Flor-Rósea.",
     "imagem": "https://i.imgur.com/Pgyropm.png",
     "rev": "myeth2v7vpco"
+   },
+   {
+    "id": "pmyetjj6fq5d4",
+    "nome": "Bloomfield Botanical Garden",
+    "tipo": "ponto",
+    "resumo": "Jardins dedicados à flora meridional",
+    "desc": "Dedicado à preservação e à contemplação da flora regional, Bloomfield Botanical Garden abriga diferentes variedades de cerejeiras, plantas ornamentais e espécies vegetais das Planícies Meridionais. Seus jardins e espaços de cultivo proporcionam aos visitantes a oportunidade de acompanhar as transformações da vegetação ao longo das estações.",
+    "imagem": "https://i.imgur.com/xzf51I9.png",
+    "rev": "myeti2mbk6mt"
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:30:41.731Z"
+ "atualizado_em": "2027-01-02T19:31:28.067Z"
 }

@@ -138,8 +138,17 @@
      }
     ],
     "rev": "myetcy8rwv33"
+   },
+   {
+    "id": "mmydzyu3m8inc",
+    "nome": "Hanami Riverside",
+    "tipo": "natureza",
+    "resumo": "Parque linear às margens do Hanami River.",
+    "desc": "Acompanhando parte do percurso do Hanami River pela cidade, Hanami Riverside constitui um espaço de convivência entre a natureza e o ambiente urbano. Suas margens arborizadas, caminhos de caminhada, pequenas pontes e jardins oferecem aos visitantes um local de descanso, contemplação e lazer. Durante a primavera, a floração das cerejeiras transforma a paisagem ribeirinha, enquanto as demais estações revelam diferentes cores e atmosferas ao longo de suas águas.",
+    "imagem": "https://i.imgur.com/tzFXxLv.png",
+    "rev": "myetescbp74b"
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:27:29.115Z"
+ "atualizado_em": "2027-01-02T19:28:54.779Z"
 }

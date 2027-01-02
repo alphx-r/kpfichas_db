@@ -31735,7 +31735,7 @@
     "name": "White Nectar",
     "category": "Snacks",
     "item_desc": "CONSUMÍVEL. Um néctar de sete pétalas brancas por um pâtissier ou de forma natural. Quando consumido altera a forma de Oricorio para Egeu Style.",
-    "sprite": "/sprites/items/snacks/white-nectar.png?v=myeubw9k",
+    "sprite": "/sprites/items/snacks/ambrosia-nectar.png?v=myevxwm8",
     "flags": {
       "conquista": {
         "enabled": false,

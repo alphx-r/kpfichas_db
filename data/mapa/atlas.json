@@ -115,7 +115,57 @@
    "alt_min": 0,
    "alt_max": 80,
    "clima": "Temperado",
-   "rev": "myet4edmdcpd"
+   "atividades": [
+    "trilhas",
+    "observacao-pokemon",
+    "fotografia",
+    "flora",
+    "pesca",
+    "comercio",
+    "turismo",
+    "agua-doce",
+    "maritimas",
+    "patrimonio",
+    "pesquisa"
+   ],
+   "menores": [
+    {
+     "nome": "Sweet Kiss Confeitaria",
+     "tipo": "Gastronomia",
+     "texto": "Situada na praça principal de Koen, a Sweet Kiss é uma confeitaria de tradição familiar, dedicada à produção de doces, sobremesas e guloseimas inspiradas nos diversos sabores do mundo Pokémon."
+    },
+    {
+     "nome": "Cherubi's Restaurant",
+     "tipo": "Gastronomia",
+     "texto": "Reconhecido em diferentes partes de Nendo por seus pratos e iguarias, o Cherubi’s Restaurant integra o conjunto de estabelecimentos da praça principal de Koen, oferecendo aos moradores e viajantes um espaço de convivência e apreciação gastronômica."
+    },
+    {
+     "nome": "Sweetheart Boutique",
+     "tipo": "Comércio",
+     "texto": "Localizada na região central de Koen, a Sweetheart Boutique apresenta as criações de uma estilista estabelecida em Nendo. Suas peças são desejadas por muitos moradores e visitantes, tornando o estabelecimento uma referência local de moda."
+    },
+    {
+     "nome": "Pokémon Center",
+     "tipo": "Serviços Pokémon",
+     "texto": "Unidade de atendimento dedicada à saúde e à recuperação dos Pokémon, oferecendo assistência aos treinadores que vivem em Koen ou estão de passagem pela cidade."
+    },
+    {
+     "nome": "Poké Mart",
+     "tipo": "Comércio",
+     "texto": "Estabelecimento comercial voltado às necessidades dos treinadores Pokémon, oferecendo suprimentos e equipamentos para suas jornadas."
+    },
+    {
+     "nome": "Mercado Municipal",
+     "tipo": "Comércio",
+     "texto": "Espaço comercial que reúne produtores locais e comerciantes das Planícies Meridionais. Suas bancas oferecem frutas, vegetais, flores e produtos provenientes das propriedades rurais próximas, especialmente de Blossom Village."
+    },
+    {
+     "nome": "Centro Esportivo",
+     "tipo": "Lazer",
+     "texto": "Complexo destinado à prática de atividades físicas e recreativas, com espaços de treinamento e convivência para os habitantes de Koen."
+    }
+   ],
+   "rev": "myeux7pt26lt"
   }
  },
  "pontos": {
@@ -262,5 +312,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T20:07:49.399Z"
+ "atualizado_em": "2027-01-02T20:11:14.129Z"
 }

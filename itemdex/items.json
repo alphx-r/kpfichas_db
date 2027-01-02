@@ -18786,6 +18786,36 @@
     "lojas": []
   },
   {
+    "name": "Poké Flute",
+    "category": "Trainer Items",
+    "item_desc": "Uma pequena flauta capaz de produzir uma melodia especial que desperta Pokémon adormecidos. Também pode ser utilizada para atrair a atenção de Pokémon nas proximidades. Garante +1 encontro se utilizado em cena de captura.",
+    "sprite": "/sprites/items/trainer-items/poke-flute.png?v=myeskx7p",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": false
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
     "name": "PokéBall",
     "category": "PokéBall",
     "item_desc": "CONSUMÍVEL Um dispositivo para captura e armazenamento de Pokémon.",

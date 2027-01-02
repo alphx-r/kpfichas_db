@@ -219,8 +219,17 @@
     "desc": "Bairro residencial caracterizado por ruas arborizadas, pequenas praças e jardins particulares. Distante da movimentação dos principais centros comerciais, Willow District representa uma das áreas mais tranquilas de Koen, revelando aspectos cotidianos da vida de seus habitantes.",
     "imagem": "https://i.imgur.com/xxb1JoZ.png",
     "rev": "myetlg0gcunk"
+   },
+   {
+    "id": "pmyetpmwg9sv8",
+    "nome": "Seaflor Institute",
+    "tipo": "ponto",
+    "resumo": "Instituição científica liderada pela Prof. Louise Seaflor, dedicada ao estudo do clima, dos fenômenos naturais e das relações entre os Pokémon e o ambiente na região de Nendo.",
+    "desc": "Reconhecido por suas pesquisas climatológicas, o Seaflor Institute é uma instituição científica de Koen City dedicada à compreensão dos fenômenos naturais e das relações entre os Pokémon e o ambiente.\n\nSob a liderança da Professora Louise Seaflor, o Instituto desenvolve estudos voltados à meteorologia, às variações climáticas, às transformações sazonais e à influência que determinadas espécies de Pokémon exercem sobre as condições ambientais de Nendo.\n\nSua estrutura reúne laboratórios especializados, estações de monitoramento atmosférico, ambientes de observação e espaços destinados à realização de pesquisas em condições controladas. Seus pesquisadores também participam de expedições científicas, coletando informações sobre os diferentes ecossistemas da região e investigando fenômenos naturais ainda pouco compreendidos.\n\nAlém de suas atividades científicas, o Instituto oferece oportunidades de aprendizado e desenvolvimento para estudantes, pesquisadores e treinadores interessados nas ciências naturais.\n\nIntegrando o mesmo complexo científico, o Seaflor Lab atua como uma unidade especializada no estudo e acompanhamento dos Pokémon, complementando as pesquisas ambientais desenvolvidas pelo Instituto.",
+    "imagem": "https://i.imgur.com/kGaOCQQ.png",
+    "rev": "myetot4ct2ul"
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:34:05.392Z"
+ "atualizado_em": "2027-01-02T19:36:42.349Z"
 }

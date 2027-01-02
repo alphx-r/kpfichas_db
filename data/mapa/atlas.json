@@ -163,10 +163,11 @@
     "id": "mmydzzrri3h9v",
     "nome": "Koen City Beach",
     "tipo": "marco",
+    "rotulo": "Praia Urbana",
     "resumo": "Praia de areia clara na orla sudeste.",
     "desc": "Localizada na costa sudeste de Koen City, a praia acompanha a extensão da orla urbana, oferecendo aos moradores e visitantes um espaço de lazer junto ao oceano. Sua faixa de areia clara e a proximidade com os caminhos arborizados da cidade fazem dela um cenário de encontros, atividades recreativas e momentos de descanso. Sua atmosfera se transforma de acordo com as estações e as condições marítimas, alternando entre a movimentação dos dias quentes e a tranquilidade dos períodos mais frios.",
     "imagem": "https://i.imgur.com/lRcDSgy.png",
-    "rev": "myetg63pno51"
+    "rev": "myeu78o92lf5"
    },
    {
     "id": "pmyetitpgcbi0",
@@ -242,5 +243,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:50:53.572Z"
+ "atualizado_em": "2027-01-02T19:51:02.313Z"
 }

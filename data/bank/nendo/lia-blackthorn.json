@@ -1,9 +1,18 @@
 {
  "banco": "nendo",
  "nome": "Lia Blackthorn",
- "saldo": 1019,
+ "saldo": 1269,
  "criada": "2036-12-30",
  "movs": [
+  {
+   "id": "43e3b5119bc6",
+   "t": "Depósito",
+   "i": "Dinheiro adicionado",
+   "v": 250,
+   "data": "2037-01-02",
+   "msg": "Batalha contra NPC",
+   "ts": "2027-01-02T18:47:42.533Z"
+  },
   {
    "t": "Saldo inicial",
    "i": "Dinheiro que já estava no banco",
@@ -21,14 +30,19 @@
  },
  "principal": true,
  "est": {
-  "ent": 0,
+  "ent": 250,
   "sai": 0,
   "tomado": 0,
-  "n": 0,
+  "n": 1,
   "pagas": 0,
   "quitados": 0,
   "multas": 0,
-  "mensal": {}
+  "mensal": {
+   "2037-01": {
+    "e": 250,
+    "s": 0
+   }
+  }
  },
  "cartoes": [],
  "caixinhas": [],

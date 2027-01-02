@@ -1,9 +1,17 @@
 {
  "banco": "nendo",
  "nome": "Lia Blackthorn",
- "saldo": 1269,
+ "saldo": 269,
  "criada": "2036-12-30",
  "movs": [
+  {
+   "id": "903a3e7498de",
+   "t": "Caixinha · Rendimento",
+   "i": "Guardado",
+   "v": -1000,
+   "data": "2037-01-02",
+   "ts": "2027-01-02T18:49:15.169Z"
+  },
   {
    "id": "43e3b5119bc6",
    "t": "Depósito",
@@ -45,7 +53,20 @@
   }
  },
  "cartoes": [],
- "caixinhas": [],
+ "caixinhas": [
+  {
+   "id": "54e3af67",
+   "nome": "Rendimento",
+   "tipo": "livre",
+   "prazo": 0,
+   "taxa": 0.005,
+   "saldo": 1000,
+   "criada": "2037-01-02",
+   "libera": "",
+   "ult": "2037-01",
+   "rend": 0
+  }
+ ],
  "faturas": [],
  "cobrancas": []
 }

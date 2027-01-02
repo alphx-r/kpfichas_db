@@ -8730,6 +8730,36 @@
     "lojas": []
   },
   {
+    "name": "Exp. Share",
+    "category": "Trainer Items",
+    "item_desc": "Permite compartilhar experiências entre os Pokémon da equipe. O Pokémon que segura o item recebe integralmente a EXP da interação, enquanto uma quantidade equivalente é distribuída igualmente entre os demais Pokémon da equipe.",
+    "sprite": "/sprites/items/trainer-items/exp-share.png?v=myes6aja",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": false
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
     "name": "Expert Belt",
     "category": "Hold Items",
     "item_desc": "Um item para ser entregue a um pokémon. É um cinturão gasto que aumenta o poder de movimentos superefetivo em 20%.",
@@ -15800,6 +15830,36 @@
     ]
   },
   {
+    "name": "Mental Herb",
+    "category": null,
+    "item_desc": "CONSUMÍVEL. Uma erva pequena. É ingerido automaticamente se o usuário estiver Infatuated ou afetado por Taunt, Encore, Torment ou Disable, curando os efeitos.",
+    "sprite": "/sprites/items/mental-herb.png?v=myak0397",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": true
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
+  },
+  {
     "name": "Meowcaradium Z",
     "category": "Alpha Items",
     "item_desc": "EVENTO. Um Z-Crystal especial de Decidueye, que transforma o Move Flower Trick no Z Move exclusivo Trickster Illusion.",
@@ -19149,6 +19209,36 @@
     "lojas": [
       "pokemart"
     ]
+  },
+  {
+    "name": "Power Herb",
+    "category": "Forage",
+    "item_desc": "CONSUMÍVEL. Uma pequena erva que é ingerida automaticamente quando o usuário utiliza determinados movimentos, anulando as penalidades aplicadas ao próprio usuário. Funciona com Fissure, Horn Drill e Guillotine.",
+    "sprite": "/sprites/items/forage/power-herb.png?v=myesdf6x",
+    "flags": {
+      "conquista": {
+        "enabled": false,
+        "tipo": "insignia"
+      },
+      "pokemart": {
+        "enabled": false
+      },
+      "venda": {
+        "enabled": false
+      },
+      "pickup": {
+        "enabled": false,
+        "numeros": []
+      },
+      "consumivel": {
+        "enabled": true
+      },
+      "evento": {
+        "enabled": false
+      }
+    },
+    "price": null,
+    "lojas": []
   },
   {
     "name": "Premier Ball",

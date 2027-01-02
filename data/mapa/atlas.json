@@ -183,8 +183,17 @@
     "desc": "Dedicado à preservação e à contemplação da flora regional, Bloomfield Botanical Garden abriga diferentes variedades de cerejeiras, plantas ornamentais e espécies vegetais das Planícies Meridionais. Seus jardins e espaços de cultivo proporcionam aos visitantes a oportunidade de acompanhar as transformações da vegetação ao longo das estações.",
     "imagem": "https://i.imgur.com/xzf51I9.png",
     "rev": "myeti2mbk6mt"
+   },
+   {
+    "id": "pmyetkiyfxr2w",
+    "nome": "Petal Street",
+    "tipo": "ponto",
+    "resumo": "Rua de pequenas lojas e estabelecimentos familiares.",
+    "desc": "Uma das áreas comerciais de Koen, Petal Street é caracterizada por suas pequenas lojas, cafeterias, livrarias e estabelecimentos familiares. Suas calçadas arborizadas e atmosfera acolhedora tornam a rua um espaço frequentado tanto por moradores quanto por viajantes.",
+    "imagem": "https://i.imgur.com/fmoLO4D.png",
+    "rev": "myetippnrggy"
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:31:28.067Z"
+ "atualizado_em": "2027-01-02T19:31:57.995Z"
 }

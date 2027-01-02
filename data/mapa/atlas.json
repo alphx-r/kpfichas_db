@@ -224,10 +224,11 @@
     "id": "pmyetn8i844ig",
     "nome": "Willow District",
     "tipo": "ponto",
+    "rotulo": "Bairro Residencial",
     "resumo": "Ruas tranquilas e jardins particulares.",
     "desc": "Bairro residencial caracterizado por ruas arborizadas, pequenas praças e jardins particulares. Distante da movimentação dos principais centros comerciais, Willow District representa uma das áreas mais tranquilas de Koen, revelando aspectos cotidianos da vida de seus habitantes.",
     "imagem": "https://i.imgur.com/xxb1JoZ.png",
-    "rev": "myetlg0gcunk"
+    "rev": "myeu9rkpjnfd"
    },
    {
     "id": "pmyetpmwg9sv8",
@@ -249,5 +250,5 @@
    }
   ]
  },
- "atualizado_em": "2027-01-02T19:52:47.925Z"
+ "atualizado_em": "2027-01-02T19:53:00.121Z"
 }
